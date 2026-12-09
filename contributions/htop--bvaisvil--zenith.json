@@ -1,0 +1,10 @@
+{
+  "project": "htop",
+  "name": "zenith",
+  "url": "https://github.com/bvaisvil/zenith",
+  "status": "alternative",
+  "note": "Terminal system monitor in Rust with zoomable CPU, memory, network and disk charts, a sortable process list, and GPU stats on NVIDIA; its interface differs from htop's.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}
