@@ -874,5 +874,3177 @@
   "zstd": {
     "source": "https://raw.githubusercontent.com/facebook/zstd/dev/doc/images/zstd_logo86.png",
     "sha256": "0361792ed7247fd0061ed0a8265a915d973fe5209fdc9ee1aebe31ad2bacca1b"
+  },
+  "syncthing": {
+    "source": "https://github.com/syncthing.png?size=96",
+    "sha256": "6d923aa655f8a32fe7cab5691fb571ad66f76a45d512d92387f7eb9ea4d87b68"
+  },
+  "obs-studio": {
+    "source": "https://github.com/obsproject.png?size=96",
+    "sha256": "ae7ad9547da5158d5e1f1c46d60498ed848aabf0c1cc9a8dad812146f445f84d"
+  },
+  "yt-dlp": {
+    "source": "https://github.com/yt-dlp.png?size=96",
+    "sha256": "7ff3f4a169f79ed85f9bea25e3a1d1b016e018a3378307583d069b48773ad7c2"
+  },
+  "excalidraw": {
+    "source": "https://github.com/excalidraw.png?size=96",
+    "sha256": "cc00fa74d33398b0a7528399be7a986b65947ead79f590f24df809b9d7c21c31"
+  },
+  "immich": {
+    "source": "https://github.com/immich-app.png?size=96",
+    "sha256": "35a96ed2d47c21795f88ae8a0cfafde2fcdf3993941afcc48f90d9a77322d3ea"
+  },
+  "d3": {
+    "source": "https://github.com/d3.png?size=96",
+    "sha256": "ffb28b10a07f49fad5a9d7bc41a8fe7571bb09ba3510321b9b76fed44b876922"
+  },
+  "home-assistant-core": {
+    "source": "https://github.com/home-assistant.png?size=96",
+    "sha256": "2d15b64a41697e740b7a073fc59c11da760fbc96bef1b93325624996987f6599"
+  },
+  "opencv": {
+    "source": "https://github.com/opencv.png?size=96",
+    "sha256": "ee4abfabfa20145892ac333ff77254d721b91f208c2b44df0c8c569b93bcfa59"
+  },
+  "docling": {
+    "source": "https://github.com/docling-project.png?size=96",
+    "sha256": "2eb9699ecb70821b99b5a9a2ea167021f5970a0f30463cd250dc0f81f2fbc1f9"
+  },
+  "scikit-learn": {
+    "source": "https://github.com/scikit-learn.png?size=96",
+    "sha256": "849d83017d29cd647036f89082acd746b281da4e612429f462a82705e05f42f2"
+  },
+  "marktext": {
+    "source": "https://github.com/marktext.png?size=96",
+    "sha256": "2d1a83f3ee607b77e8eb2ad77739feb66cc07208c7c463a5a9912776ad7f4f24"
+  },
+  "jellyfin": {
+    "source": "https://github.com/jellyfin.png?size=96",
+    "sha256": "6117c4dafbe5c77de9b2b6c6f5d664c60587b9930353cad9bda114baa91bca4b"
+  },
+  "typst": {
+    "source": "https://github.com/typst.png?size=96",
+    "sha256": "c6f8bae874f99e6910e30caf9cab1b7650c40ec13d63341408650472719687b1"
+  },
+  "tldraw": {
+    "source": "https://github.com/tldraw.png?size=96",
+    "sha256": "793acaf2ad4d1d98c054097c9c782a3e03be09cc8dbbf88f706ac362e3708cd1"
+  },
+  "tmux": {
+    "source": "https://github.com/tmux.png?size=96",
+    "sha256": "5151da11539da409ae2253d0149845cd347448b95d3a430f7db06b7b04d2e898"
+  },
+  "metabase": {
+    "source": "https://github.com/metabase.png?size=96",
+    "sha256": "d902c3fb6aa960e90a9cf1eb44fc441cec66cbe9d4c430f79f1f4f92cdb2c754"
+  },
+  "pandas": {
+    "source": "https://github.com/pandas-dev.png?size=96",
+    "sha256": "8bb71905875cc365e2565a3d97f2740c4d6769166bd155427e42b52c6fb25f4f"
+  },
+  "paperless-ngx": {
+    "source": "https://github.com/paperless-ngx.png?size=96",
+    "sha256": "a3624a6eb1a869102a981b4063b3e662e95e186a6aaa6cd75a5a37748692ef30"
+  },
+  "mitmproxy": {
+    "source": "https://github.com/mitmproxy.png?size=96",
+    "sha256": "780f222dfe0f2d66166eb4584d7cf18964b93d8855b19055dbd16855fc276121"
+  },
+  "helix-editor": {
+    "source": "https://github.com/helix-editor.png?size=96",
+    "sha256": "0cb64e8c0cad8e9e5288baf4d3eaaae227e9f614144a1f8772b48f190b04b831"
+  },
+  "leaflet": {
+    "source": "https://github.com/leaflet.png?size=96",
+    "sha256": "adc98d92c93a7e7d7e54a1a7dae10581d1353f255117214ba0523e73c5308862"
+  },
+  "logseq": {
+    "source": "https://github.com/logseq.png?size=96",
+    "sha256": "a4cc6ccb791ffbf35db6de86aaeb7d4569a80d7ab92d98e333a2bc425007f128"
+  },
+  "duckdb": {
+    "source": "https://github.com/duckdb.png?size=96",
+    "sha256": "a35257c900b39f93254406e182cb4252a6705094cfa34f90af9a36c3a952c727"
+  },
+  "aseprite": {
+    "source": "https://github.com/aseprite.png?size=96",
+    "sha256": "edc75ff8b0c04be069698ff98fbe6bbbf3d230815570936dab6f38c6d8bf835c"
+  },
+  "styled-components": {
+    "source": "https://github.com/styled-components.png?size=96",
+    "sha256": "06100f3d148d67ffe4ac456c81dfb5c2c099acfd3e1c95629b5f2ccb25106d4d"
+  },
+  "mattermost": {
+    "source": "https://github.com/mattermost.png?size=96",
+    "sha256": "e8ea4a0146f104562675fb749bb37475ea0589290abca0e6c081841b4bb4aa4e"
+  },
+  "mpv": {
+    "source": "https://github.com/mpv-player.png?size=96",
+    "sha256": "70da97fdb2ecc366312f2c38722ecd1443eab47ffa54a8b1e89a802c177df606"
+  },
+  "textual": {
+    "source": "https://github.com/textualize.png?size=96",
+    "sha256": "6f41117577547e8e5d1ba12969ffa898af1bb8457c783f708d7166fc058dcf36"
+  },
+  "nextcloud-server": {
+    "source": "https://github.com/nextcloud.png?size=96",
+    "sha256": "528813043271055f3dea2958499a1e87d656e531eae6904bc8f0c9318a9d683b"
+  },
+  "freecad": {
+    "source": "https://github.com/freecad.png?size=96",
+    "sha256": "990479603c9359fc490303910e4eeda51a680758d30188264b2a5b53c2974574"
+  },
+  "ocrmypdf": {
+    "source": "https://github.com/ocrmypdf.png?size=96",
+    "sha256": "89bb8176fc9a8d83622cb392a11f2828a40c84a9c2a2387887ba55078483f254"
+  },
+  "numpy": {
+    "source": "https://github.com/numpy.png?size=96",
+    "sha256": "c7c21eda440a0e72f0e2b2232fec901710c0f6377bb4d0c26c61f9851ea7bb98"
+  },
+  "anki": {
+    "source": "https://github.com/ankitects.png?size=96",
+    "sha256": "9f5edda35a29bf8893e35606410c680cea118dc701ad69229c1a6550a392c996"
+  },
+  "koreader": {
+    "source": "https://github.com/koreader.png?size=96",
+    "sha256": "10a46c9ae81aae5ed37a028151d97abb6115e0f236b711af3c9f11f886c4b72f"
+  },
+  "actual-budget": {
+    "source": "https://github.com/actualbudget.png?size=96",
+    "sha256": "8573cd915e87287ffe54f2d7acbd88647ceb7c765f5f72b23954b3728f36cd91"
+  },
+  "micro": {
+    "source": "https://github.com/micro-editor.png?size=96",
+    "sha256": "9a86f21e58e8221c07cae91096dffbf6149d3dcbaa7c3cb4be75ecf0a3d96141"
+  },
+  "openwrt": {
+    "source": "https://github.com/openwrt.png?size=96",
+    "sha256": "f37312a7dc0c32c821f7aced111e0e053b89cb46eabb29952efe10815a2926ac"
+  },
+  "niri": {
+    "source": "https://github.com/niri-wm.png?size=96",
+    "sha256": "ddf014ccd028b0aa11b495f4b4ce688dcfe5a214b326c4a5f4c85887af86ad28"
+  },
+  "koodo-reader": {
+    "source": "https://github.com/koodo-reader.png?size=96",
+    "sha256": "f3ef40e33d5a1cc6ec09c5a53dfea40ce3babd942bd8573dc0dbd8d83ced1c58"
+  },
+  "tree-sitter": {
+    "source": "https://github.com/tree-sitter.png?size=96",
+    "sha256": "39d7b982984c7e9b6d102941f4db41f8076c9c75e46f19b1c9630283f307701a"
+  },
+  "zulip": {
+    "source": "https://github.com/zulip.png?size=96",
+    "sha256": "fb9d25ab2c49edc76c9c191b071052e52814913b2be0b45d93be2aebf8f87a5f"
+  },
+  "firefly-iii": {
+    "source": "https://github.com/firefly-iii.png?size=96",
+    "sha256": "ad80eb814fefd5a4efe6278f82962eadb657135d55cb36fc51a3b508ef2622a1"
+  },
+  "handbrake": {
+    "source": "https://github.com/handbrake.png?size=96",
+    "sha256": "58058a509167fac2de8e5800e2e4da1423a8791ee7dc3a692f68442db5bc512b"
+  },
+  "slint": {
+    "source": "https://github.com/slint-ui.png?size=96",
+    "sha256": "8a75cbd3715ebec895bed1c3c3e53d747a94ed0434c0b457f51451002a9b4ec9"
+  },
+  "matplotlib": {
+    "source": "https://github.com/matplotlib.png?size=96",
+    "sha256": "06f730f2d8c2a32a768130ec322b1b6d30539d4cdb341c8275b67b052c197ae6"
+  },
+  "jaeger": {
+    "source": "https://github.com/jaegertracing.png?size=96",
+    "sha256": "9f22b9df41da19a1023a93f240cecf01fecbda0fd5028324f1064a5e81177093"
+  },
+  "mocha": {
+    "source": "https://github.com/mochajs.png?size=96",
+    "sha256": "1c300ba56675f0603171abf7241c1cbef141e8a3b90610cb3834551432cd2942"
+  },
+  "svgo": {
+    "source": "https://github.com/svg.png?size=96",
+    "sha256": "3861698cb44cdfa175c5961eb1b8239dfdc281cd718faba443d593b7a13228e8"
+  },
+  "dark-reader": {
+    "source": "https://github.com/darkreader.png?size=96",
+    "sha256": "b22065450a1c218774ff235d5c6055105ab64b54d9ecb5f2996de1584fae912c"
+  },
+  "mkdocs": {
+    "source": "https://github.com/mkdocs.png?size=96",
+    "sha256": "a0052f34968f93c58c493a20a1259c6fed485530f182041a5941c493d5b90906"
+  },
+  "github-desktop": {
+    "source": "https://github.com/desktop.png?size=96",
+    "sha256": "fdf13ae94e7cfc2de095c396bfc5e89bf3b05d57f61d53627edbd888ecab8c05"
+  },
+  "kodi": {
+    "source": "https://github.com/xbmc.png?size=96",
+    "sha256": "c3531cabae622b408d5d335ae2861335173684049842519c9d26152bdbac6ea9"
+  },
+  "bitwarden-server": {
+    "source": "https://github.com/bitwarden.png?size=96",
+    "sha256": "4dc4a1dfa7cdb8a59eec2fafac03df41b3492ecc410c111505fcce2cd49361d9"
+  },
+  "katex": {
+    "source": "https://github.com/katex.png?size=96",
+    "sha256": "e97e85b400a9a8e4a762286cdce892e3df51ce5a5c07586d753a0e80d8c0f2f8"
+  },
+  "bokeh": {
+    "source": "https://github.com/bokeh.png?size=96",
+    "sha256": "ff9d5a26fda1317eb9b1fe9fb1600f6c916b472004da9b9f21422af31d7a4c67"
+  },
+  "activitywatch": {
+    "source": "https://github.com/activitywatch.png?size=96",
+    "sha256": "baad2cc4a07db72a82b8f9824cae4b58dbef3d712e26754d7b4d66353b66c3ad"
+  },
+  "audacity": {
+    "source": "https://github.com/audacity.png?size=96",
+    "sha256": "70e749549a32782d436bb3083d5a68e6e66f3c01cbe9e67a5693a512b4a5f345"
+  },
+  "fail2ban": {
+    "source": "https://github.com/fail2ban.png?size=96",
+    "sha256": "f54179211f539e1d06aa4cf9edc5d0fcf8af2f375b9b7cd5d05a79ec8f16b941"
+  },
+  "kivy": {
+    "source": "https://github.com/kivy.png?size=96",
+    "sha256": "0d98ebffec140a03f4d1a621e165717fb302c55f0ad371fda05ccdf4a2f8d6bf"
+  },
+  "imagemagick": {
+    "source": "https://github.com/imagemagick.png?size=96",
+    "sha256": "e28e1488f84d76c656e501475540d9dc53996562778d64a912cf01626fc31e87"
+  },
+  "asciinema": {
+    "source": "https://github.com/asciinema.png?size=96",
+    "sha256": "d7cc950dcf8715586a9c299dd8da4518ec498ade37c269e51097dc3f761fcfcd"
+  },
+  "openra": {
+    "source": "https://github.com/openra.png?size=96",
+    "sha256": "d0210d7f42e4cda25180d28a1382ef48cbabbd5ebfd93b3f5b6d046a30e1f15a"
+  },
+  "a-frame": {
+    "source": "https://github.com/aframevr.png?size=96",
+    "sha256": "50280a02a86d61f7052eb6c581e2176c951269495642b4c4ad7c0332c1f5c5e5"
+  },
+  "networkx": {
+    "source": "https://github.com/networkx.png?size=96",
+    "sha256": "0d6b7d19382b870408df6eaa0ee764db81d8cc12907597afef57accaa155b1dd"
+  },
+  "orcaslicer": {
+    "source": "https://github.com/orcaslicer.png?size=96",
+    "sha256": "afd4f82ce8204ce9aff1a1e3ff3c58d9421ff9ecf1da888bca9397bea038b932"
+  },
+  "tinymce": {
+    "source": "https://github.com/tinymce.png?size=96",
+    "sha256": "2e7d829aefc919856fac05fcce6f9bb74ea46cfab09f8f82c48efc8dddf6753d"
+  },
+  "organic-maps": {
+    "source": "https://github.com/organicmaps.png?size=96",
+    "sha256": "645473f28618f82875aae717d86ef1a3528e12321df8d29ef12596efb624195d"
+  },
+  "pcsx2": {
+    "source": "https://github.com/pcsx2.png?size=96",
+    "sha256": "9551bfe7a72b53691b753d986f57de17eedc9f59e7324d08c7784bb68359e0bf"
+  },
+  "zotero": {
+    "source": "https://github.com/zotero.png?size=96",
+    "sha256": "9ebdfca3814f4d30f274072ec71f76610d67fd5b3c0a9caf5e20aaecd916b655"
+  },
+  "dolphin-emulator": {
+    "source": "https://github.com/dolphin-emu.png?size=96",
+    "sha256": "a702391a287ca840a316119ce802b189905cf4c9a53f42f67c7315f91f80d358"
+  },
+  "xournalpp": {
+    "source": "https://github.com/xournalpp.png?size=96",
+    "sha256": "202479cbac3f7721a32b3c018bae7143fd57940eae884d4e4691e9081ad7b018"
+  },
+  "direnv": {
+    "source": "https://github.com/direnv.png?size=96",
+    "sha256": "8488e4e17971150ff9424315bb0279ed7b82f37556a4c130fc522d566c4cf4e0"
+  },
+  "musescore": {
+    "source": "https://github.com/musescore.png?size=96",
+    "sha256": "cae0bcab05dde4ab56a78be7bb2a2291fa82c1f0954929484b84d97d868d6b57"
+  },
+  "languagetool": {
+    "source": "https://github.com/languagetool-org.png?size=96",
+    "sha256": "b64e3a4e0e59d6c00a2c1c80a1c219a033e52689c8c19969d9ff364ea18c0f4c"
+  },
+  "scipy": {
+    "source": "https://github.com/scipy.png?size=96",
+    "sha256": "008eb4eaeb75a068098bd451dea2115fd06d886da8135d31721b6f85ca02df52"
+  },
+  "duplicati": {
+    "source": "https://github.com/duplicati.png?size=96",
+    "sha256": "fade3c79ee1dd991a764e1764c6d9f3375e14fc59221109858f6e202417159ab"
+  },
+  "sympy": {
+    "source": "https://github.com/sympy.png?size=96",
+    "sha256": "911c2bfeb479df4380646cc713b52554c200f17e94a91d179f59524d55e6388a"
+  },
+  "optuna": {
+    "source": "https://github.com/optuna.png?size=96",
+    "sha256": "c528f5f6f7338d92eb0698b5a117572f83d80f197e567e1e14f07eeb7a27fde0"
+  },
+  "pyodide": {
+    "source": "https://github.com/pyodide.png?size=96",
+    "sha256": "9eef3e016bc872821add827a1c65ed13b0fe2675706d9ae1ab14a109451c78aa"
+  },
+  "qgis": {
+    "source": "https://github.com/qgis.png?size=96",
+    "sha256": "f3e94b07e3f4396acb4d2f878a9b98ddc4751a60beaa291f0aa8aef2af476b64"
+  },
+  "bullet-physics": {
+    "source": "https://github.com/bulletphysics.png?size=96",
+    "sha256": "7f1761be16da8623e2d321e1773e5a5113b0501654b4dc4e79653d91a6edfd41"
+  },
+  "emdash-cms": {
+    "source": "https://github.com/emdash-cms.png?size=96",
+    "sha256": "26ef5a09fce4015cb95a058625da42ea25111f50a7305d5ecb452caf6b92f2e1"
+  },
+  "thunderbird-android": {
+    "source": "https://github.com/thunderbird.png?size=96",
+    "sha256": "93804a019fca9ff4941a44d68eca148c9eabb53dca8e28f86f77e2c0a847bc97"
+  },
+  "memcached": {
+    "source": "https://github.com/memcached.png?size=96",
+    "sha256": "46ade2acc5b30d4cb5cba0785c72590bc65ab8bd19a083c8c8e3595a7ab7d9ae"
+  },
+  "mealie": {
+    "source": "https://github.com/mealie-recipes.png?size=96",
+    "sha256": "26b2714175d91548eef7111eb5bc3b72c392be9eb867ab66e194b7a5d74aac9b"
+  },
+  "prometheus-node-exporter": {
+    "source": "https://github.com/prometheus.png?size=96",
+    "sha256": "79c29d0417228a16ca61e1cfab34068effc0f6285a26e83e815a5ef72b73320c"
+  },
+  "zettlr": {
+    "source": "https://github.com/zettlr.png?size=96",
+    "sha256": "d65916f5bef27e15f33843190b1d8a1cfba2bb24835458a8268e57d9efaaa8b6"
+  },
+  "dask": {
+    "source": "https://github.com/dask.png?size=96",
+    "sha256": "850652b470a58bd3731ca196dab126850a7c73a4f2b8c9f98d5e9a0e01154ff7"
+  },
+  "sql-js": {
+    "source": "https://github.com/sql-js.png?size=96",
+    "sha256": "f6967c4420e652dd8b1c9134f991349203c769d118d8e0608208ac47ea3c2aa8"
+  },
+  "darktable": {
+    "source": "https://github.com/darktable-org.png?size=96",
+    "sha256": "ad7330b39901cd5b2e68b793a2242ed5d8143bca4fc4709594f735fb7530e683"
+  },
+  "jupyter-notebook": {
+    "source": "https://github.com/jupyter.png?size=96",
+    "sha256": "0a192071c3fe1aa3f06a05415967061cbee00e982373dbd7ebfa936c17bbeaea"
+  },
+  "plantuml": {
+    "source": "https://github.com/plantuml.png?size=96",
+    "sha256": "9db24e06350c8d713975ea4ce99b00b1fc52e286642cd610f63650d040407de1"
+  },
+  "assimp": {
+    "source": "https://github.com/assimp.png?size=96",
+    "sha256": "319773ae51687f7d9e1b5210da6546a32f7b7941420f7442b091fdeecd85f9b9"
+  },
+  "capnproto": {
+    "source": "https://github.com/capnproto.png?size=96",
+    "sha256": "d5ea3dd0e38e8767606e1c40dc5248eb5438622221a154d8a276addaa137114f"
+  },
+  "piskel": {
+    "source": "https://github.com/piskelapp.png?size=96",
+    "sha256": "e55a039eb27959204a3130c52d1c8920285037f4095b0031bf52d88c44b1c820"
+  },
+  "sqlalchemy": {
+    "source": "https://github.com/sqlalchemy.png?size=96",
+    "sha256": "a8918fac8a6d878b752a377bd4081f4f8f3ac43c82e19d575406824179b4ef30"
+  },
+  "sonic-pi": {
+    "source": "https://github.com/sonic-pi-net.png?size=96",
+    "sha256": "b06ce91d1d625ce687eaf2b0eb04b8661f28b34637d025e154dcdf12d4f8c10c"
+  },
+  "maplibre-gl-js": {
+    "source": "https://github.com/maplibre.png?size=96",
+    "sha256": "f3653822d1834233dff4425e534c154d5cd30ac8241341d805d1c5659224d359"
+  },
+  "esphome": {
+    "source": "https://github.com/esphome.png?size=96",
+    "sha256": "2fc1b44a2ca6bf2abdd4714eff1bfd1c92d85b3b3eb4e74b0ea3f0c87874ca13"
+  },
+  "kepler-gl": {
+    "source": "https://github.com/keplergl.png?size=96",
+    "sha256": "3c02926c180963861d63383179a35fcfe1f0760535308cb30fdd59a2e16964e6"
+  },
+  "cytoscape-js": {
+    "source": "https://github.com/cytoscape.png?size=96",
+    "sha256": "ac44fcb1a2f2f2f62f3e30c21a207f7318ac73cccd8206fcf03a4b3001e90458"
+  },
+  "jemalloc": {
+    "source": "https://github.com/jemalloc.png?size=96",
+    "sha256": "3a8b5a48789fa17e6ae653774cbe036694ebeb32ce5bfcc99a4d4c8b9b8db6de"
+  },
+  "openscad": {
+    "source": "https://github.com/openscad.png?size=96",
+    "sha256": "043dc2cede0d207ff203c53be49c861cc1515131fef20ccc895cab223274512a"
+  },
+  "mame": {
+    "source": "https://github.com/mamedev.png?size=96",
+    "sha256": "616545c30480f3eae0d6a3d630706f93dcf6a1e73ee483c90a43a193486dcf08"
+  },
+  "python-prompt-toolkit": {
+    "source": "https://github.com/prompt-toolkit.png?size=96",
+    "sha256": "3748c956526c980806a6a73ee25bf81ed97cf076070ca71c4cba7b187b1fc01b"
+  },
+  "healthchecks": {
+    "source": "https://github.com/healthchecks.png?size=96",
+    "sha256": "5829a0eff8b41fdda90b0607251bc983ef203b34e61528bf36ec72bb384afb17"
+  },
+  "pypdf": {
+    "source": "https://github.com/py-pdf.png?size=96",
+    "sha256": "7d1cf5d5f1b258120a1e33ce2d95c3359d960c44e8e4d2b944bca4e2219c44c6"
+  },
+  "stellarium": {
+    "source": "https://github.com/stellarium.png?size=96",
+    "sha256": "80ebe8e6a5a74d6de7713fedf1fcd11b5c12ca1c215e0ea0eaf46f2543af2ec3"
+  },
+  "hypothesis": {
+    "source": "https://github.com/hypothesisworks.png?size=96",
+    "sha256": "f7de2f2c5cf3b67b0a58cc0a3b5967e74b06f2839a889c7c9a3b43d943f8fcd8"
+  },
+  "juce": {
+    "source": "https://github.com/juce-framework.png?size=96",
+    "sha256": "d47c5860d7cc08215ed4334557afc9d5a4c9057ede8401b77a14c39b20395710"
+  },
+  "rawgraphs": {
+    "source": "https://github.com/rawgraphs.png?size=96",
+    "sha256": "410be387e9808b1dcb45dd5d620f725705e5b14fbdfc3d9331a054f0d722c8b3"
+  },
+  "pygame": {
+    "source": "https://github.com/pygame.png?size=96",
+    "sha256": "92c6a2b9b929a62dfe829a1f8699c2cb98deec205ceaf41b62a895d3690d4808"
+  },
+  "libresprite": {
+    "source": "https://github.com/libresprite.png?size=96",
+    "sha256": "0387d5ccd056f3a91e60fc414c44827720302c624855f9ccf02726549fe60c93"
+  },
+  "tandoor-recipes": {
+    "source": "https://github.com/tandoorrecipes.png?size=96",
+    "sha256": "dd9d9b561e074fbae7cf66c4f64c9d96132269af6fac78e184ed3f7c3538c508"
+  },
+  "tiddlywiki": {
+    "source": "https://github.com/tiddlywiki.png?size=96",
+    "sha256": "4b57a61e44e53cbfcded99443495d406093f6c8585087a8f9ffe3b9246b87f4a"
+  },
+  "mopidy": {
+    "source": "https://github.com/mopidy.png?size=96",
+    "sha256": "8cb4511312db0215f806b0a50a159c1dc0fd48dc92aef0ede2465442aa69e318"
+  },
+  "openttd": {
+    "source": "https://github.com/openttd.png?size=96",
+    "sha256": "f2bc86ed11153de65812e42de03df31c6a5f556ee3a193cadafcf7cd379df7a8"
+  },
+  "opentoonz": {
+    "source": "https://github.com/opentoonz.png?size=96",
+    "sha256": "c5dfbee9d1ad57e00afa1c19508b580982d3e962a24af0d9f2c4cc366e504492"
+  },
+  "antennapod": {
+    "source": "https://github.com/antennapod.png?size=96",
+    "sha256": "ba49ae275a1b1985b019cbfbac174e0ac6e48877350e95af9cd19677b6357f11"
+  },
+  "chai": {
+    "source": "https://github.com/chaijs.png?size=96",
+    "sha256": "6f8487e3280070fd822d015e124e8dc50b583432aea3cefa163092b75317eeda"
+  },
+  "pixieditor": {
+    "source": "https://github.com/pixieditor.png?size=96",
+    "sha256": "629f9cee523e4386b6ab32da42dfbbe275c5e678cea21456dc3bb2b458e01832"
+  },
+  "fontforge": {
+    "source": "https://github.com/fontforge.png?size=96",
+    "sha256": "cca758da00b38df9583c52b647148790159dc76f896dd515fab32ed6fa4daf3b"
+  },
+  "logisim-evolution": {
+    "source": "https://github.com/logisim-evolution.png?size=96",
+    "sha256": "a58033f20db46733d55d83ce0d9d7d07400491c911eb8685d62e254ac4ef7699"
+  },
+  "tabulator": {
+    "source": "https://github.com/tabulator-tables.png?size=96",
+    "sha256": "abd7812dc09f882eaee047a92688febb3cae44320a346ab96f06c92b9e2781e9"
+  },
+  "mgba": {
+    "source": "https://github.com/mgba-emu.png?size=96",
+    "sha256": "addaa4fa5d69453a965d06920733859943d446f2c4081ac27c3574a797a2be03"
+  },
+  "mixxx": {
+    "source": "https://github.com/mixxxdj.png?size=96",
+    "sha256": "ae68a7f274906def7f7edf0d82d6bef8390440abb8489f066c8024f3519c0c39"
+  },
+  "metricsgraphics": {
+    "source": "https://github.com/metricsgraphics.png?size=96",
+    "sha256": "37fcd0db989b16bfc1505bc3875b3dff9fea70c04ecb6a3d98d7d8113fd03805"
+  },
+  "jrnl": {
+    "source": "https://github.com/jrnl-org.png?size=96",
+    "sha256": "3b3dafe7e90035e390f58fd02d0e08b49c8318bae493c0c12669039404f1e668"
+  },
+  "jupytext": {
+    "source": "https://github.com/jupytext.png?size=96",
+    "sha256": "00ded88966a812176af14bbd90bac8b53c04b4b66d9432704247ea5b97f2ca7a"
+  },
+  "magit": {
+    "source": "https://github.com/magit.png?size=96",
+    "sha256": "5d9a1463b8528009b611f39b3faadd72db1c83f914e366f878fccfc36f33c899"
+  },
+  "renpy": {
+    "source": "https://github.com/renpy.png?size=96",
+    "sha256": "4b022c387a8e2ef05969be41dbf324a81f48da78066cfba7cfd01e43663b159f"
+  },
+  "ultimaker-cura": {
+    "source": "https://github.com/ultimaker.png?size=96",
+    "sha256": "0674c1a77e749ec1ef1afeecc2c5d2c3a7054cc420f5396216d90eb27bd3dbd9"
+  },
+  "wesnoth": {
+    "source": "https://github.com/wesnoth.png?size=96",
+    "sha256": "b3c27dfe0d274da37c1706812721e76fe6b15ce3d1ae5c40ee21c384d2d65e39"
+  },
+  "supercollider": {
+    "source": "https://github.com/supercollider.png?size=96",
+    "sha256": "c425546932bf64b61091bc7fae01949904cc62c61a141164699773c86b5726a5"
+  },
+  "graphhopper": {
+    "source": "https://github.com/graphhopper.png?size=96",
+    "sha256": "25901be326f6e7be04ce3524de1adab624c259e5c6fcbba4170c68edd1a64c81"
+  },
+  "open-meteo": {
+    "source": "https://github.com/open-meteo.png?size=96",
+    "sha256": "c1bd4417d5d96edb6596579c99a46aabb41b2a36b239b3e9f64af547c056fd4b"
+  },
+  "quartz-scheduler": {
+    "source": "https://github.com/quartz-scheduler.png?size=96",
+    "sha256": "c860f7861bd48ffa11d26eb256aaf5f1e648dc15b787969e0f2a0d1763d2bf02"
+  },
+  "standard-notes": {
+    "source": "https://github.com/standardnotes.png?size=96",
+    "sha256": "98fe0ee655125fc6dea5b51e8f7d220bfba375995730d78b5a67c6a41b9e5127"
+  },
+  "gephi": {
+    "source": "https://github.com/gephi.png?size=96",
+    "sha256": "f7f05ae25e7c37b530327fe65eaa9bc6669b5ff813f9421b7da001cef69ad27a"
+  },
+  "ibis": {
+    "source": "https://github.com/ibis-project.png?size=96",
+    "sha256": "0be42ced90f04e0c019e8512205129a3c2857bba79831513fe6b707cf64270b3"
+  },
+  "librecad": {
+    "source": "https://github.com/librecad.png?size=96",
+    "sha256": "881b4940d76ba98fd50468ea9fd637db9db85c42ea384481741fefea1e97dd84"
+  },
+  "opendronemap-odm": {
+    "source": "https://github.com/opendronemap.png?size=96",
+    "sha256": "fe3510e3a7a1361ff6011b6224382473b35afba383b4ea2f40714d88eb470ba6"
+  },
+  "scikit-image": {
+    "source": "https://github.com/scikit-image.png?size=96",
+    "sha256": "99f20ad0c237bf20422415c48cd020e15c4fc17b0e62d0c860869e61043ba9cc"
+  },
+  "photoview": {
+    "source": "https://github.com/photoview.png?size=96",
+    "sha256": "5cd3e250cbfe6e450327f0283052c167f99355a750384ba0a327f0a0ab5e805a"
+  },
+  "valhalla-routing": {
+    "source": "https://github.com/valhalla.png?size=96",
+    "sha256": "1252020ba22d7fb210d89bc4d16e310898d9eb44c7ca6c2098c451547819bacb"
+  },
+  "beancount": {
+    "source": "https://github.com/beancount.png?size=96",
+    "sha256": "5d7aa9136789325a2214f51fee9c2f1135b99aaef0a2d04d5a53cd08b5e56435"
+  },
+  "harfbuzz": {
+    "source": "https://github.com/harfbuzz.png?size=96",
+    "sha256": "14430ba89e93695094696c0de2cf66cdf501b9b34361d55ef5a5ed4c33d1a6a7"
+  },
+  "quarto": {
+    "source": "https://github.com/quarto-dev.png?size=96",
+    "sha256": "8ad9e9c60220debb116d6e9a2b9de2425f32072601245100802ae90c172fdb1f"
+  },
+  "overtone": {
+    "source": "https://github.com/overtone.png?size=96",
+    "sha256": "6c7b750120be4149440c05f6b085e8dd768fe80741668c99621d8e9b0792c82e"
+  },
+  "luau": {
+    "source": "https://github.com/luau-lang.png?size=96",
+    "sha256": "26e0db3979510e6922841ed7fd7bb78fa43cde24f134b74c1126556ac1ec509f"
+  },
+  "todo-txt-cli": {
+    "source": "https://github.com/todotxt.png?size=96",
+    "sha256": "80d2befcdb3728f0f9800227309b21352995b2bb98d0c26bfff1190798081366"
+  },
+  "weblate": {
+    "source": "https://github.com/weblateorg.png?size=96",
+    "sha256": "ca22e7baeb0eb9cac7fa6b748eecb8db2bd4a4444acdfe39ce93015b2ef3c558"
+  },
+  "osmand": {
+    "source": "https://github.com/osmandapp.png?size=96",
+    "sha256": "0f36ee02e203b2fce00ae02e363baafe76619c436a20510c1f025ad021e72a0e"
+  },
+  "jellyfin-desktop": {
+    "source": "https://github.com/jellyfin.png?size=96",
+    "sha256": "6117c4dafbe5c77de9b2b6c6f5d664c60587b9930353cad9bda114baa91bca4b"
+  },
+  "lark": {
+    "source": "https://github.com/lark-parser.png?size=96",
+    "sha256": "78e0ad0a0e1da9c86486a36dca030546e7eeda9cb315c58c9bff8875d3265193"
+  },
+  "prometheus-blackbox-exporter": {
+    "source": "https://github.com/prometheus.png?size=96",
+    "sha256": "79c29d0417228a16ca61e1cfab34068effc0f6285a26e83e815a5ef72b73320c"
+  },
+  "voila": {
+    "source": "https://github.com/voila-dashboards.png?size=96",
+    "sha256": "72fef2d9830e4b7b1eef3f7587403a15079f347bdc4685b0e7228dfffd3e8c1c"
+  },
+  "armbian": {
+    "source": "https://github.com/armbian.png?size=96",
+    "sha256": "981ba4df76e313e5d1581b841798891d72672e713b24172f5ffbe8b3bfbca454"
+  },
+  "vega-lite": {
+    "source": "https://github.com/vega.png?size=96",
+    "sha256": "db39881c006853d13b8bf9e151d6a50bf113eaf90d621f7ff2508063e6e8b0af"
+  },
+  "supertuxkart": {
+    "source": "https://github.com/supertuxkart.png?size=96",
+    "sha256": "02cc66090ee6fdc1f2bea3c43cb366864fbb1c290a8b4f2b8f078452c645fde3"
+  },
+  "ardour": {
+    "source": "https://github.com/ardour.png?size=96",
+    "sha256": "d6a73d6f2bda393b05e45b6c20c702988b2aca651b829c4fa6684c023b07779f"
+  },
+  "astropy": {
+    "source": "https://github.com/astropy.png?size=96",
+    "sha256": "7dfb92b8f0165df556466b9b6e003055be0b3f3f0526505d4d5e0840e843fb84"
+  },
+  "fonttools": {
+    "source": "https://github.com/fonttools.png?size=96",
+    "sha256": "91782f7ce8ac114c6e10e6ce352dfbc30912352b3c46eaf1286d17a870520884"
+  },
+  "geopandas": {
+    "source": "https://github.com/geopandas.png?size=96",
+    "sha256": "2e5f0802a0f743e40bf378ac9cd0d3a9a46965ca5285d098bde1ef8a596bc480"
+  },
+  "librum-reader": {
+    "source": "https://github.com/librum-reader.png?size=96",
+    "sha256": "e8d31426ad2fcc3aa6949e2be94fdcfbf8a5afcfbe00619a845dc1beb0f6b005"
+  },
+  "lxc": {
+    "source": "https://github.com/lxc.png?size=96",
+    "sha256": "e3cc935ae5c5a4b79232f1306aa2d8f58cb02c7b5b8c513e5c2170aa3b34eda0"
+  },
+  "biopython": {
+    "source": "https://github.com/biopython.png?size=96",
+    "sha256": "ee43c7bbc195fb44dac1d071162c6be711ab4031210359ad0daa13f90db2cac4"
+  },
+  "asciidoctor": {
+    "source": "https://github.com/asciidoctor.png?size=96",
+    "sha256": "82423d2779fbf456a6ae8edc8fc57cfc47736f26f1034e735084b6f242e749a5"
+  },
+  "argilla": {
+    "source": "https://github.com/argilla-io.png?size=96",
+    "sha256": "387b2b2f275636f0b3e552964c7fc39aeb23d9c2d2113f47f018b30336f4718c"
+  },
+  "streetcomplete": {
+    "source": "https://github.com/streetcomplete.png?size=96",
+    "sha256": "3531ec6d157d7e801ba93197c59bc8f2b72e10819b59ca59ebc4af8f09532d1f"
+  },
+  "f3d": {
+    "source": "https://github.com/f3d-app.png?size=96",
+    "sha256": "3cf3f1a9a0d6f2ed3f4567bb5452abbccb188f328090e1855c29c9b761c7b9f2"
+  },
+  "flatpak": {
+    "source": "https://github.com/flatpak.png?size=96",
+    "sha256": "42220b47e4c8af676bc3ae5bed0a2d40a4272f8b56acb006caa668e6f9c10898"
+  },
+  "arduino-cli": {
+    "source": "https://github.com/arduino.png?size=96",
+    "sha256": "d31a2623d924bc7ebdf463bdcf4a174a46d8622ad03a13acc2e6041931c19716"
+  },
+  "jabref": {
+    "source": "https://github.com/jabref.png?size=96",
+    "sha256": "3ae46f25b65a0ec8971c8460241fb5e42dfd2a5de523ac6ac58e9c39eea66b44"
+  },
+  "jupyterlite": {
+    "source": "https://github.com/jupyterlite.png?size=96",
+    "sha256": "e8b17ab1afe1e8cae60cfbbf0c9311a62b3f02e4d0831c9c97e2358bde96fa83"
+  },
+  "cloudcompare": {
+    "source": "https://github.com/cloudcompare.png?size=96",
+    "sha256": "204aecfb634f297dabd884f764adeabb04e9d13f7ba47de06894fd27fdabb7b0"
+  },
+  "fritzing": {
+    "source": "https://github.com/fritzing.png?size=96",
+    "sha256": "4233b37e4f7638c98f1d812c540049a07636223fa319273f1c12b6ebec81344c"
+  },
+  "hledger": {
+    "source": "https://github.com/hledgerorg.png?size=96",
+    "sha256": "f94f7b058182b632a35bb42054d2033834cb6006f39a31eba5174a7162f73e61"
+  },
+  "bespoke-synth": {
+    "source": "https://github.com/bespokesynth.png?size=96",
+    "sha256": "8b79b3c65ae71b5ac76b40e1ce2d0fbbbcdd790df636b2c4592854c050e7bf40"
+  },
+  "libreoffice": {
+    "source": "https://github.com/libreoffice.png?size=96",
+    "sha256": "ea85010a804631d07de7b63c176bba90a4dd1ca0c0094b21393012178d7c7391"
+  },
+  "freertos": {
+    "source": "https://github.com/freertos.png?size=96",
+    "sha256": "95a6817ddc596ac3d0d5f0032ec98fbbd0f34d89407c206668a02b2d58156f6e"
+  },
+  "freeplane": {
+    "source": "https://github.com/freeplane.png?size=96",
+    "sha256": "394874518143f879b3927507559b4d0af3654eb3a56aee263e762683113266e9"
+  },
+  "network-ups-tools": {
+    "source": "https://github.com/networkupstools.png?size=96",
+    "sha256": "8fca646c48ca1accdff016bf311f895b5f262f7a20dcae403b54f069a0bde745"
+  },
+  "geoserver": {
+    "source": "https://github.com/geoserver.png?size=96",
+    "sha256": "37265bceef025c19c26fc1ec1950e37b24889ad18869ab8eb0f1e18130eae1ff"
+  },
+  "libjpeg-turbo": {
+    "source": "https://github.com/libjpeg-turbo.png?size=96",
+    "sha256": "dfc9ba940c2a2436c4a2c533a3a5f936ebe886b3fb8b88764fd7d29f95e90b98"
+  },
+  "gnucash": {
+    "source": "https://github.com/gnucash.png?size=96",
+    "sha256": "df24010012d8f3492513abc2ce2dd1fa646575f35b13bcfbc5df65a515854655"
+  },
+  "beyond-all-reason": {
+    "source": "https://github.com/beyond-all-reason.png?size=96",
+    "sha256": "d52b68f455a532f33660446b8d50ed06f76dd0f37d111fa20ae256130e712838"
+  },
+  "rawtherapee": {
+    "source": "https://github.com/rawtherapee.png?size=96",
+    "sha256": "02a2b598fbf251d04a921e004e0610761d870cc0b789494ea3d24ccbf8685c5e"
+  },
+  "solvespace": {
+    "source": "https://github.com/solvespace.png?size=96",
+    "sha256": "ec65562b78b6cb5084681187726639c1d121693c18868c85e5116712f238ff06"
+  },
+  "fwupd": {
+    "source": "https://github.com/fwupd.png?size=96",
+    "sha256": "541047908775e11262057d39321c49f6ba279fe39cbc1553069b4d6f2690cec5"
+  },
+  "strawberry": {
+    "source": "https://github.com/strawberrymusicplayer.png?size=96",
+    "sha256": "8bc7471e795b5f455142a37987f5349fd4ee1bfadbb7739d61b0d5ff4e90e358"
+  },
+  "urllib3": {
+    "source": "https://github.com/urllib3.png?size=96",
+    "sha256": "b8297b5eac947456e43da402f076dee2f18bdbfe533fbcd94c15a61d52c258c3"
+  },
+  "openbsd": {
+    "source": "https://github.com/openbsd.png?size=96",
+    "sha256": "dfb1d1ba5da003ecf8877d4f314d21233ba02e5abbf93bb512ec9159d15a089b"
+  },
+  "feedbin": {
+    "source": "https://github.com/feedbin.png?size=96",
+    "sha256": "3dfd6d94fac9785cffba95cbe13ae6f542bd97b66e448f49565954fd199d6b9d"
+  },
+  "grafana-alloy": {
+    "source": "https://github.com/grafana.png?size=96",
+    "sha256": "54b6b242ce87bb33e3d02bd3cc11dafae653e8a439de0fc0b777d7030d66e0b9"
+  },
+  "gqrx": {
+    "source": "https://github.com/gqrx-sdr.png?size=96",
+    "sha256": "dbdaf48dc375a5a9c0ebd2a2c6e43e6f1cfded6242742670fc669fd4b906e060"
+  },
+  "rdkit": {
+    "source": "https://github.com/rdkit.png?size=96",
+    "sha256": "38986f5100dd447ca2c1e40e1cbaaf3750ba948406a0730e9db78e2c63bd315a"
+  },
+  "bqplot": {
+    "source": "https://github.com/bqplot.png?size=96",
+    "sha256": "456cb91acd10e6a4f416c89ce9100dad0cc227a070b12ca76c8b79a086a1189f"
+  },
+  "slic3r": {
+    "source": "https://github.com/slic3r.png?size=96",
+    "sha256": "e43890231fa581e916532b1b77fbf5042601587f480ea578d30c9cd61b98f499"
+  },
+  "alicevision": {
+    "source": "https://github.com/alicevision.png?size=96",
+    "sha256": "23c706e62229719c06ef5617d084a12f4d1d32a2b7f8ea65e991d7a533f1a025"
+  },
+  "common-voice": {
+    "source": "https://github.com/common-voice.png?size=96",
+    "sha256": "8dcfda461f11fa0cb9e52dec8f1e1a90737287942a62a8f1778bf8f102d9ba23"
+  },
+  "msgpack-c": {
+    "source": "https://github.com/msgpack.png?size=96",
+    "sha256": "26aff2b11e95e5ecf5d712bc8b64b8f93e6cd75663cc8d47134c826056adeb45"
+  },
+  "virt-manager": {
+    "source": "https://github.com/virt-manager.png?size=96",
+    "sha256": "2d5ed0720ea5ac0a62f6f1ae55ba8da32dc020a0dbcef80b1b787d04a3ddd101"
+  },
+  "gramps": {
+    "source": "https://github.com/gramps-project.png?size=96",
+    "sha256": "765b05700d6619b1ba7f45de7798a4baf1f89c190c0c57db78cb211dea18440f"
+  },
+  "phoronix-test-suite": {
+    "source": "https://github.com/phoronix-test-suite.png?size=96",
+    "sha256": "1b2a376f54f1109786d3095ca8cb5d864449e1bea083926a14db82bb46ff5caf"
+  },
+  "opensc": {
+    "source": "https://github.com/opensc.png?size=96",
+    "sha256": "4860ea0a4815a4016b1867d43f33ae3e6d49f49476206beb9da0ba8a89ac390f"
+  },
+  "lxml": {
+    "source": "https://github.com/lxml.png?size=96",
+    "sha256": "da79479b0e23d5a1df32e0f36318c469e30a6eaa4c6338c262052b9896e804e9"
+  },
+  "strongswan": {
+    "source": "https://github.com/strongswan.png?size=96",
+    "sha256": "635ea314f1a37b8f5caba1323050ccf4a941427b36bd63c427929815ea040ea3"
+  },
+  "librepcb": {
+    "source": "https://github.com/librepcb.png?size=96",
+    "sha256": "3e21480e6bb019ba0f865a63a0359ae081a3d1167921e827b698362ce8c0ce0f"
+  },
+  "lmdb": {
+    "source": "https://github.com/lmdb.png?size=96",
+    "sha256": "dd59ed16f7b1c4314d036b42d83d3d37f72392a9bcce03b986d463996f323d20"
+  },
+  "salsa-incremental": {
+    "source": "https://github.com/salsa-rs.png?size=96",
+    "sha256": "e1a26ab09b03f109a586f26cd5e58a4adb4ca22cecea4984dbc0265f2d7a8500"
+  },
+  "ccache": {
+    "source": "https://github.com/ccache.png?size=96",
+    "sha256": "fc16f7e04dd34a100e9b5d5194732e0616fed80b0d2ffbeac93cdbfbad8176ba"
+  },
+  "mypaint": {
+    "source": "https://github.com/mypaint.png?size=96",
+    "sha256": "fb4a6bb504121719fb0da41b390cb44a7c05e3d0b2b355ad87ca377a1e599ed1"
+  },
+  "trenchbroom": {
+    "source": "https://github.com/trenchbroom.png?size=96",
+    "sha256": "4695c02f0daa79ec01adf46e766fc8f1ceb877b1105640b75289f7f42f4142d6"
+  },
+  "chdb": {
+    "source": "https://github.com/chdb-io.png?size=96",
+    "sha256": "716da9c3e9a998c0130539293a488fc5930a6c17a501064a0846d4f2e36f2eb0"
+  },
+  "mathquill": {
+    "source": "https://github.com/mathquill.png?size=96",
+    "sha256": "6d710ede8923cbbcc210f3c8a758fca37111bec98cfce00c0c6fe3d84f574a83"
+  },
+  "opentripplanner": {
+    "source": "https://github.com/opentripplanner.png?size=96",
+    "sha256": "10fbbc463886dd26d38b8a3ad5290e5f8c2e29d3bda6756b3ae02e707e7031ef"
+  },
+  "qalculate": {
+    "source": "https://github.com/qalculate.png?size=96",
+    "sha256": "0376af738104ad1c91bcbe6ab366b73a513e2827bb05a78dd3c6142ab247c2ef"
+  },
+  "sagemath": {
+    "source": "https://github.com/sagemath.png?size=96",
+    "sha256": "53e37f1f4831c28d2b7d729e9ae6500e86bfae1d7cbe0deed8293670f1d8a84c"
+  },
+  "python-dateutil": {
+    "source": "https://github.com/dateutil.png?size=96",
+    "sha256": "cc9b422d89443b0f8d92ef2e7c8dd3530243cabd03fdd33d41acce3dad66ebd7"
+  },
+  "pyomo": {
+    "source": "https://github.com/pyomo.png?size=96",
+    "sha256": "3335aa708b2e8a82175a462f9346dfaad55fc2c554ef57f202c6671751319108"
+  },
+  "synfig": {
+    "source": "https://github.com/synfig.png?size=96",
+    "sha256": "2ec5d31b4f56f94a3b32f7426edea4ca0591ed2bcc1e8abac636d9379702aad9"
+  },
+  "celestia": {
+    "source": "https://github.com/celestiaproject.png?size=96",
+    "sha256": "95aef78cba6b7af33c7757b8282935b1e43d15040e1f1074cb2174e004755f2a"
+  },
+  "mpld3": {
+    "source": "https://github.com/mpld3.png?size=96",
+    "sha256": "16db0be55310f703b081a26c6e2ef2881f6a63d45acc6bc2791fcf00cab0c337"
+  },
+  "geogebra": {
+    "source": "https://github.com/geogebra.png?size=96",
+    "sha256": "606ee2b0d81002c81a941436980b9ea1c9fa64bab0d70696f820c117fd99e7b1"
+  },
+  "color-js": {
+    "source": "https://github.com/color-js.png?size=96",
+    "sha256": "38f875fc5f81ad8d688176611214d93a12ad175768e333f803c1c43c7b88e64f"
+  },
+  "moneymanagerex": {
+    "source": "https://github.com/moneymanagerex.png?size=96",
+    "sha256": "3b7aa6471e9e8d7aa07704eb5f99bf5c7eba8cd5c74d9c6deec73753b84db3c0"
+  },
+  "gaphor": {
+    "source": "https://github.com/gaphor.png?size=96",
+    "sha256": "e5eefacdd89bd80af6e04d0e2cf2ff3c2dcdb131795d858dac6e843daf108ba5"
+  },
+  "goldencheetah": {
+    "source": "https://github.com/goldencheetah.png?size=96",
+    "sha256": "344f92c54a14430078666f454027ca8db37c7e4d6b1423282db1ff9a7bd450a7"
+  },
+  "cage": {
+    "source": "https://github.com/cage-kiosk.png?size=96",
+    "sha256": "2c15fe05f0792910f57b3234495b56345185c44d1908c27fe280ac92d83520a1"
+  },
+  "milkytracker": {
+    "source": "https://github.com/milkytracker.png?size=96",
+    "sha256": "606ec0129a6fc1eec4fffa0d1ff9af1ca15f5721bbf32d83bffb053913fbcb3b"
+  },
+  "pure-data": {
+    "source": "https://github.com/pure-data.png?size=96",
+    "sha256": "ac1543b8a97001e14ac98146e5307eff291eae8287862eadeeab5bea7e7a5e1b"
+  },
+  "mountebank": {
+    "source": "https://github.com/mountebank-testing.png?size=96",
+    "sha256": "27bdf162e72aec2430e8b226c1b7af6b8bd57989a436e7fbfc0377b2b7b14a4a"
+  },
+  "internet-in-a-box": {
+    "source": "https://github.com/iiab.png?size=96",
+    "sha256": "116cdf441f479c9508f5cd5ad042b354bd3698dc594c1bda350173fd14fb81eb"
+  },
+  "simdutf": {
+    "source": "https://github.com/simdutf.png?size=96",
+    "sha256": "215e115a00618d8e87c84d1a32aa42a9f64e6b2d13b18d2b6b3f798bccf8ac3b"
+  },
+  "praat": {
+    "source": "https://github.com/praat.png?size=96",
+    "sha256": "ea3043094bd908abfc7e2735169c0f0371a05ed56e1244eaa44c3eff6a6288ce"
+  },
+  "nu-html-checker": {
+    "source": "https://github.com/validator.png?size=96",
+    "sha256": "b149987b9c8887dab194cd28d9b792863b995283567b55789de2dee5433452c3"
+  },
+  "vienna-rss": {
+    "source": "https://github.com/viennarss.png?size=96",
+    "sha256": "ff76b225ea2f923064ba37b8fe980e4066199286707d27d5797202e105d93af9"
+  },
+  "openrc": {
+    "source": "https://github.com/openrc.png?size=96",
+    "sha256": "22ae4dc94038e0b430ab54a86320e47b861049cd60c07f9d9892d2d5a9d92c96"
+  },
+  "pencil2d": {
+    "source": "https://github.com/pencil2d.png?size=96",
+    "sha256": "8771cb18e0cf81ee58c0327e4f665061fd6b10c65882eede30e854e3e3f97efd"
+  },
+  "audiokit-synth-one": {
+    "source": "https://github.com/audiokit.png?size=96",
+    "sha256": "48b958a09e7b37c54aedec21ccf79d31ba53b15fec5cafef038e0ddad3fda20c"
+  },
+  "read-aloud": {
+    "source": "https://github.com/read-aloud.png?size=96",
+    "sha256": "7558d1c9a6f1a335e0466bd6710f19e52299c76084f732c9b1a781d00e3a50cb"
+  },
+  "quod-libet": {
+    "source": "https://github.com/quodlibet.png?size=96",
+    "sha256": "84f10231766c82b3b26c0921e5ad6d412334c60d8a74f0b9f0886020c35c802e"
+  },
+  "openfarm": {
+    "source": "https://github.com/openfarmcc.png?size=96",
+    "sha256": "6e94451366b7e2f5734fed325bfa40274f78c645d4db03e90c4e2cc8b7ddac6e"
+  },
+  "mdanalysis": {
+    "source": "https://github.com/mdanalysis.png?size=96",
+    "sha256": "ce277893927ffc76409ff9a411b40b9a4b56ff8cf1a415ab9a47ea02f616baa2"
+  },
+  "backuppc": {
+    "source": "https://github.com/backuppc.png?size=96",
+    "sha256": "ffd4de3b7639c796aab2b8a14bafe7416903805190b71f1bf2023a7c4a7166c8"
+  },
+  "libssh2": {
+    "source": "https://github.com/libssh2.png?size=96",
+    "sha256": "a58c965194ff735f2037ecca6ad23108483813c75d3e51cdc4b171f9870cbe56"
+  },
+  "kiwix-desktop": {
+    "source": "https://github.com/kiwix.png?size=96",
+    "sha256": "2419c6749a4973ac7cf047ae7e437cffc650a04ce83a8d44eea63d1a87b52e85"
+  },
+  "avahi": {
+    "source": "https://github.com/avahi.png?size=96",
+    "sha256": "9f10cbfc3ab24050890941f16c58396705e8a56864f087680e18d5ee3fc72575"
+  },
+  "opencpn": {
+    "source": "https://github.com/opencpn.png?size=96",
+    "sha256": "f72de88d6232c85bee0362b0aad76bb1dd561a3581436c04c56b0b9a819edaed"
+  },
+  "smartmontools": {
+    "source": "https://github.com/smartmontools.png?size=96",
+    "sha256": "3d257c25039a4bc683d485ba7c7e3e4dd647f9776a0fc42aa5a271964dcc646d"
+  },
+  "iodide": {
+    "source": "https://github.com/iodide-project.png?size=96",
+    "sha256": "b3e8c188a14101ea200f6d327de3f41c960a3ce71da8f90ca2fb7bc6826afa87"
+  },
+  "yasm": {
+    "source": "https://github.com/yasm.png?size=96",
+    "sha256": "624fd8ec345d766aa953159812dc0c8f889d6e603e70537e32f849ec83a9b3a0"
+  },
+  "tracktion-engine": {
+    "source": "https://github.com/tracktion.png?size=96",
+    "sha256": "091c7e97f71ec9e29badd9ea1f0c6e5898f97b53756a8cd2866831f57056b102"
+  },
+  "yacreader": {
+    "source": "https://github.com/yacreader.png?size=96",
+    "sha256": "5e3cdbb50a0bdcbe615fd632b0a9e62a03b2a6d0c2b090bcc4b227b6c761bc14"
+  },
+  "inkstitch": {
+    "source": "https://github.com/inkstitch.png?size=96",
+    "sha256": "449d5c6d4d563409323f357e8cd2069e0a334cdc8c8fa8f5cd16114326da7db6"
+  },
+  "openbabel": {
+    "source": "https://github.com/openbabel.png?size=96",
+    "sha256": "cd0f59bb590c84b14648757bf28fa6f069bc71866c6050ff93a9c3aaf75f0baa"
+  },
+  "pcre2": {
+    "source": "https://github.com/pcre2project.png?size=96",
+    "sha256": "52216d5466e98af0d1df240ebac7960a34523678d2c02c25a59dbc8d551e8ae8"
+  },
+  "ldc": {
+    "source": "https://github.com/ldc-developers.png?size=96",
+    "sha256": "20cd78d03f599cb8a8b91a335369034b925dc650815fec03ab06994a66f499c9"
+  },
+  "hydrogen": {
+    "source": "https://github.com/hydrogen-music.png?size=96",
+    "sha256": "e46045f87539ddee1bdb7864ddf315007e1fbc12feb9397b1fd597d5c1df0cda"
+  },
+  "drawpile": {
+    "source": "https://github.com/drawpile.png?size=96",
+    "sha256": "e446c255cdb9a243a5eb72301077bc4580084ab7ba04397ccbb71e8831d40ef1"
+  },
+  "obspy": {
+    "source": "https://github.com/obspy.png?size=96",
+    "sha256": "16357f62723a1ed9d9c0cad58542e8d6c54e92e599424cedf3057d050e478330"
+  },
+  "qucs": {
+    "source": "https://github.com/qucs.png?size=96",
+    "sha256": "96592d4fc87638f484736250728d26e6317202d55a981a3e40a463344839c028"
+  },
+  "horizon-eda": {
+    "source": "https://github.com/horizon-eda.png?size=96",
+    "sha256": "e23077f6af39c743832bd0f319092141c7934cb34b817b29d5dfdb29aae6f622"
+  },
+  "emoncms": {
+    "source": "https://github.com/emoncms.png?size=96",
+    "sha256": "8fc65f0ee57434a5bf6c035dad35c9998f544e79960efaa3de34d5b0a9b1b311"
+  },
+  "bareos": {
+    "source": "https://github.com/bareos.png?size=96",
+    "sha256": "06cfd2fcfac1c45153fea0be542c5e7fd9e2d53fba359712b75ced01b25662b9"
+  },
+  "fenics": {
+    "source": "https://github.com/fenics.png?size=96",
+    "sha256": "9a0a2e6fb6902fbd6efc24f57e24e79b1003561fef9d820ec498ce35e55c21e7"
+  },
+  "scikit-bio": {
+    "source": "https://github.com/scikit-bio.png?size=96",
+    "sha256": "6e6725723b2eec85f63f423ba92d6669e0cff384c53eda92af26140339a9555d"
+  },
+  "diez-design-tokens": {
+    "source": "https://github.com/diez.png?size=96",
+    "sha256": "f9317b5d77a67f32aa13792a082ff2f1f676ffc0143e232a147afa925f29aaf2"
+  },
+  "mapserver": {
+    "source": "https://github.com/mapserver.png?size=96",
+    "sha256": "8367d8fb6741156e726c56e89e4015a00722128fc70e26d79db3ab271c3b4ce3"
+  },
+  "open-food-facts-server": {
+    "source": "https://github.com/openfoodfacts.png?size=96",
+    "sha256": "15aac61c614570ed7b84846959af2d988d305d804acc39dfc5062e27dfa7a6e4"
+  },
+  "weewx": {
+    "source": "https://github.com/weewx.png?size=96",
+    "sha256": "6ed4b7e10fd8c71c77a823714af0824090fb1f614aa5a3e0adcd4351b875a648"
+  },
+  "calamari-ocr": {
+    "source": "https://github.com/calamari-ocr.png?size=96",
+    "sha256": "494d563e1570736dd986e8e05dff931b26ae187a9a146a7abd989c69ab7711b4"
+  },
+  "lxcfs": {
+    "source": "https://github.com/lxc.png?size=96",
+    "sha256": "e3cc935ae5c5a4b79232f1306aa2d8f58cb02c7b5b8c513e5c2170aa3b34eda0"
+  },
+  "deepskystacker": {
+    "source": "https://github.com/deepskystacker.png?size=96",
+    "sha256": "35a06b7d92c8d3f43c0a5ce52c8ffaab164499ffbcbcffb5263acd46293a174c"
+  },
+  "dspace": {
+    "source": "https://github.com/dspace.png?size=96",
+    "sha256": "7056e5f5853287f1056253267162ea9f82bec476490fcb32e1c8f93bfd825130"
+  },
+  "quiterss": {
+    "source": "https://github.com/quiterss.png?size=96",
+    "sha256": "1dc9c76fdfb8cab7bbdcebc5f177be8169979faf1aae8c7a988dfb41636df7be"
+  },
+  "sunpy": {
+    "source": "https://github.com/sunpy.png?size=96",
+    "sha256": "10335fdf7e02ad229e33b69ee4892c076bc3c5d9079a4b8210bfff042eb45a5d"
+  },
+  "netbsd": {
+    "source": "https://github.com/netbsd.png?size=96",
+    "sha256": "f5ea04ea6e2492086ab818b45a120116e31e8b7395844d629cddfaa8ca093eb9"
+  },
+  "libgd": {
+    "source": "https://github.com/libgd.png?size=96",
+    "sha256": "857b0d33439772948881e6d552a8a4982bddd9aaec3a9008e67523bc4e758441"
+  },
+  "frescobaldi": {
+    "source": "https://github.com/frescobaldi.png?size=96",
+    "sha256": "142a7096a0b7cc5af2eced149af66af266f612ce6cd714347a590ea27f93740b"
+  },
+  "sonic-visualiser": {
+    "source": "https://github.com/sonic-visualiser.png?size=96",
+    "sha256": "ab21d96cbc2dd7fc62d6898119cab320b1253bb661671fd1f38757dcdb04b10d"
+  },
+  "orocos-kdl": {
+    "source": "https://github.com/orocos.png?size=96",
+    "sha256": "db3ed17023cd8008f7a8077b27ae975e284f94bb7194fec987a455c0f1bb067a"
+  },
+  "fontra": {
+    "source": "https://github.com/fontra.png?size=96",
+    "sha256": "30e2be0e193d59e9af7fc7fa96e71f88ddd5295f48ecf62001e3eca685c9f830"
+  },
+  "librespeed-cli": {
+    "source": "https://github.com/librespeed.png?size=96",
+    "sha256": "a3c3464a22b9d17c6d0638bce5a82ed66982214918278c6d051db8fd17cd9483"
+  },
+  "koreader-sync-server": {
+    "source": "https://github.com/koreader.png?size=96",
+    "sha256": "10a46c9ae81aae5ed37a028151d97abb6115e0f236b711af3c9f11f886c4b72f"
+  },
+  "miracle-wm": {
+    "source": "https://github.com/miracle-wm-org.png?size=96",
+    "sha256": "f5576362fecde31fa344bee6e56833e35f0bd58672c006b4c0d412eac552dedf"
+  },
+  "breathe-doc": {
+    "source": "https://github.com/breathe-doc.png?size=96",
+    "sha256": "b04da432a888582a2fffe732944617f2ca4cdc3beb10a28c6ad5aeea7156bf23"
+  },
+  "sssd": {
+    "source": "https://github.com/sssd.png?size=96",
+    "sha256": "5975f4d4002294e40a19a99d591ae060f9832f740834bd06a05470aec52e3e3a"
+  },
+  "nodebox3": {
+    "source": "https://github.com/nodebox.png?size=96",
+    "sha256": "6f4d9c80f30d7e2c8b955768982ecfc304da77a419869b6ae8d60de66f69761e"
+  },
+  "rockbox": {
+    "source": "https://github.com/rockbox.png?size=96",
+    "sha256": "a43f9e908ade96e08df4c2b6dbaa73efeb92fe8c3ffe0f3d005a8562d203489a"
+  },
+  "aide": {
+    "source": "https://github.com/aide.png?size=96",
+    "sha256": "a2239f0d566dc45ab4e823f3d07b168feb43351ee019fc11163ed56b4a2f7e28"
+  },
+  "cboard": {
+    "source": "https://github.com/cboard-org.png?size=96",
+    "sha256": "7b5cc4dfbfbdd6580b0621cd4164f20b16ebec8255736eb842bc943c605d1a01"
+  },
+  "cytoscape": {
+    "source": "https://github.com/cytoscape.png?size=96",
+    "sha256": "ac44fcb1a2f2f2f62f3e30c21a207f7318ac73cccd8206fcf03a4b3001e90458"
+  },
+  "lilypond": {
+    "source": "https://github.com/lilypond.png?size=96",
+    "sha256": "389d341d7ba5b992d59b0468fb3272f792301a060ef19026e4eddf7456c9c052"
+  },
+  "dialect": {
+    "source": "https://github.com/dialect-app.png?size=96",
+    "sha256": "aebbc824641e0d166da6264a7100fad68ef04dcb0e10c0f24c896bd6e95ba08c"
+  },
+  "luminance-hdr": {
+    "source": "https://github.com/luminancehdr.png?size=96",
+    "sha256": "259f332deca7f9873e86a3da2ad94e5999c5e50dcbf8e16a1906814c15c538ea"
+  },
+  "qelectrotech": {
+    "source": "https://github.com/qelectrotech.png?size=96",
+    "sha256": "a84bff12e46ee4916c3ca59eb9718e545dacba1a292c8fba98247b0f4bb7c3db"
+  },
+  "scribus": {
+    "source": "https://github.com/scribusproject.png?size=96",
+    "sha256": "ed69005c821e288becbb797abb4d20bc706c126e547f668acb0d25adc4566c38"
+  },
+  "cyrus-imapd": {
+    "source": "https://github.com/cyrusimap.png?size=96",
+    "sha256": "278c0aa8a0099a97ffe5bdf797cb8ca3a5cb13c6a240c6938bf635790264536e"
+  },
+  "embroidermodder": {
+    "source": "https://github.com/embroidermodder.png?size=96",
+    "sha256": "c0ddd09520fb71b782c75e6f5224c05a5be779a324e515c63f12e8bb2111f27b"
+  },
+  "pika-backup": {
+    "source": "https://github.com/pika-backup.png?size=96",
+    "sha256": "dab01adc612eec40d0eaee4eca29b1c0ce7d7d976d53f0cfd60404e44a38a12e"
+  },
+  "stipple-effect": {
+    "source": "https://github.com/stipple-effect.png?size=96",
+    "sha256": "1db9e42159f4f5f8783d3c6c3a2873632d3ec2afd966d4dcabf9519f1bf3c3ef"
+  },
+  "chemistry-development-kit": {
+    "source": "https://github.com/cdk.png?size=96",
+    "sha256": "e1b6c2561550ca1e9425ed20ce01555240c59878e0f4fb840d78e4574c407691"
+  },
+  "mnemosyne": {
+    "source": "https://github.com/mnemosyne-proj.png?size=96",
+    "sha256": "eb1e36b60fc6795ecf346f84b1ea8b231424a223410a14130d3a4f318c258a5c"
+  },
+  "getting-things-gnome": {
+    "source": "https://github.com/getting-things-gnome.png?size=96",
+    "sha256": "6ef37c45edeccb6d7e30d2e3cd8029b3b3fa99eb42809d8535f9d0ac5f6a852e"
+  },
+  "koha": {
+    "source": "https://github.com/koha-community.png?size=96",
+    "sha256": "377d13cb5a88316d5643442ab21d6fc7280a7b469eaf3f04482a73bd669e68ee"
+  },
+  "ogmo-editor-3": {
+    "source": "https://github.com/ogmo-editor-3.png?size=96",
+    "sha256": "b0543e4b9f1df38386a3218ca4785f3f7f9c4754a2c9512956e5d43f9dbfc912"
+  },
+  "opensmtpd": {
+    "source": "https://github.com/opensmtpd.png?size=96",
+    "sha256": "06adca0f80d4bb6a4b792aa1b4a82f47c4e12f092a1255a2cfa3a6ad3eea2068"
+  },
+  "omeka-classic": {
+    "source": "https://github.com/omeka.png?size=96",
+    "sha256": "d308054e5a2d19bb53420d5de9d6adc5bf0f5861f7beed9c926fbd0ce108b726"
+  },
+  "gpsbabel": {
+    "source": "https://github.com/gpsbabel.png?size=96",
+    "sha256": "97110636680d6f1186dfe88c3a631ea5044c4ea00f270cfd26f3bd890bf951bc"
+  },
+  "processing": {
+    "source": "https://github.com/processing.png?size=96",
+    "sha256": "351f8d685ad2b41f59415d1ee1e21fd1d30efaeec232deac1d36ed78dee73a97"
+  },
+  "sqlrooms": {
+    "source": "https://github.com/sqlrooms.png?size=96",
+    "sha256": "5dc237f119541fe0021bfd62500f759f70071f1037047db94ce042955d4a19aa"
+  },
+  "numactl": {
+    "source": "https://github.com/numactl.png?size=96",
+    "sha256": "e250d99b4fb055aa48866606b0e7fd96e4be2c2260bc7b9cb5a1e5d5ea299417"
+  },
+  "photoflare": {
+    "source": "https://github.com/photoflare.png?size=96",
+    "sha256": "5df8db194eb82c1ba65bd2cd95ceef45da5eb89153881186f5d5e4f446818b18"
+  },
+  "growstuff": {
+    "source": "https://github.com/growstuff.png?size=96",
+    "sha256": "d44a1eeaa01f782d8e4728049f10044793929574ae138f3eb1560862e4cf906e"
+  },
+  "josm": {
+    "source": "https://github.com/josm.png?size=96",
+    "sha256": "fce5be0d7c8c62d6797edd626b2770258c88abf8d052a5a04bbf52b2901f2f99"
+  },
+  "dawvert": {
+    "source": "https://github.com/dawvert.png?size=96",
+    "sha256": "6f89862010c7ae6a6de41d59803e78a2913d63f7b1b27a9cb756256a8384a2bf"
+  },
+  "flowmapblue": {
+    "source": "https://github.com/flowmapblue.png?size=96",
+    "sha256": "0be4016a1cb5d7d007d67719e811dbed8ff3f424ca012ada4994cb574e65d714"
+  },
+  "geneweb": {
+    "source": "https://github.com/geneweb.png?size=96",
+    "sha256": "1ca45f9c401980af54cf848596d9d2fff59872bb4ac765d2c9c5974df22ca28f"
+  },
+  "mergin-maps-mobile": {
+    "source": "https://github.com/merginmaps.png?size=96",
+    "sha256": "f9224e0f3d9f3703f7551dd9ac6f98d5cc8823eca7d9fb42091f1f69927cb050"
+  },
+  "morse-simulator": {
+    "source": "https://github.com/morse-simulator.png?size=96",
+    "sha256": "4a752ea422feb8da7f335d7cc06f69d4651c51eac5abaa94af6ab24a59121377"
+  },
+  "spookyghost": {
+    "source": "https://github.com/spookyghost2d.png?size=96",
+    "sha256": "6871bb2dc4f6bc4e95718a6c24bc8c69af5d9cab2cb8145319e5018218616ebf"
+  },
+  "glyphr-studio": {
+    "source": "https://github.com/glyphr-studio.png?size=96",
+    "sha256": "066033baddfa77b85a5f14ae52c1bd0cbfd8f19448f3807999133498e485e431"
+  },
+  "wisemapping": {
+    "source": "https://github.com/wisemapping.png?size=96",
+    "sha256": "b9d28367e78c74a241f841a5018bf06ae1d001563a7333ff668cb113ce30a02a"
+  },
+  "scratch": {
+    "source": "https://github.com/scratchfoundation.png?size=96",
+    "sha256": "eb4c510b09465e91c0049c99be3cc489fa3816fc3627dfe9a14df0c34fdcef4d"
+  },
+  "tcsh": {
+    "source": "https://github.com/tcsh-org.png?size=96",
+    "sha256": "12ea94ca91f41a853eb04f21faf9ee1dceec517d5f96775b1d51b1777e9306ac"
+  },
+  "exfatprogs": {
+    "source": "https://github.com/exfatprogs.png?size=96",
+    "sha256": "a4cf0e66ba98384c8254c4fc47bd4fc5f2aa1e085a025697a7305913ff147771"
+  },
+  "thunderbird-desktop": {
+    "source": "https://github.com/thunderbird.png?size=96",
+    "sha256": "93804a019fca9ff4941a44d68eca148c9eabb53dca8e28f86f77e2c0a847bc97"
+  },
+  "slicerjupyter": {
+    "source": "https://github.com/slicer.png?size=96",
+    "sha256": "512067a286148f7bd7a69c5280a7b43ae05347a4360942060ff6560338d1f428"
+  },
+  "xastir": {
+    "source": "https://github.com/xastir.png?size=96",
+    "sha256": "132d7ef925493456bb5d03eee0207356519ca7732278f6fdccd5f298ab6317cf"
+  },
+  "onebusaway": {
+    "source": "https://github.com/onebusaway.png?size=96",
+    "sha256": "2984230ad5176176d39645054a5cda3cbec21faf3209f679d8f5a9e2bb7d58ae"
+  },
+  "jupytercad": {
+    "source": "https://github.com/jupytercad.png?size=96",
+    "sha256": "66edc28992713d39693232882b0ac9a86174a869786403ae0134601f39fa5df6"
+  },
+  "mybatis-migrations": {
+    "source": "https://github.com/mybatis.png?size=96",
+    "sha256": "936a814919636666911b7f6a4cf587892b9ab78c2b78cb63ebc34842df451937"
+  },
+  "gibbon": {
+    "source": "https://github.com/gibboncode.png?size=96",
+    "sha256": "a365743784d27c8c6bcc3a72a7f7bf0ec7f2d989e695c136e1140f83c0c9892a"
+  },
+  "notmuch": {
+    "source": "https://github.com/notmuch.png?size=96",
+    "sha256": "56ee4e0dab774b278e3f8008d127e718877c076422dfa75940fa8f0834da6ad9"
+  },
+  "mfekglif": {
+    "source": "https://github.com/mfek.png?size=96",
+    "sha256": "f7215089094704c0ce2f969550230e40a419f5134cb50b82411c4b2ffe044da7"
+  },
+  "varnish-modules": {
+    "source": "https://github.com/varnish.png?size=96",
+    "sha256": "c2911a044d759fec2ce7900d7091dccceb0d4844f1340b46bf035312ef879a10"
+  },
+  "sylpheed": {
+    "source": "https://github.com/sylpheed-mail.png?size=96",
+    "sha256": "23feb6f065230b7574b64ee295ea20af5354cf4918bc5dc9b6c6d5918f757f28"
+  },
+  "reateam-jsfx": {
+    "source": "https://github.com/reateam.png?size=96",
+    "sha256": "883b13485ea8cbcd5c1ae749d7fdab68f9505edf2e626495630d560977cd8f13"
+  },
+  "grisbi": {
+    "source": "https://github.com/grisbi.png?size=96",
+    "sha256": "8fbd5b78d98a92656439e20ef933a5fd99410ee624399755486673f1135f3980"
+  },
+  "processing-sound": {
+    "source": "https://github.com/processing.png?size=96",
+    "sha256": "351f8d685ad2b41f59415d1ee1e21fd1d30efaeec232deac1d36ed78dee73a97"
+  },
+  "evergreen-ils": {
+    "source": "https://github.com/evergreen-library-system.png?size=96",
+    "sha256": "9397681caf4600dac6a1217717953f2ff1e67cdd8d677a9bb91e84510746ad82"
+  },
+  "gplates": {
+    "source": "https://github.com/gplates.png?size=96",
+    "sha256": "aa6cb6b5e51b97bf53729f4dc49eee91dd135476ed4b7e7a8fa0621acb72d49b"
+  },
+  "web-origami": {
+    "source": "https://github.com/weborigami.png?size=96",
+    "sha256": "a4fbcf570c082c88330c6059b84b3444425ad9aa73721cb2ecf155ada66e8d05"
+  },
+  "voyant-tools": {
+    "source": "https://github.com/voyanttools.png?size=96",
+    "sha256": "3def8363112a07643cc569850d8e747f8e9971ba7d609873e715b044851c2efe"
+  },
+  "gpgme1.0": {
+    "source": "https://github.com/gpg.png?size=96",
+    "sha256": "ef8c13b33052098627465dacc08acfa5cfe1387a097387b56a4e1555fe2a2ed3"
+  },
+  "arduino-app-lab": {
+    "source": "https://github.com/arduino.png?size=96",
+    "sha256": "d31a2623d924bc7ebdf463bdcf4a174a46d8622ad03a13acc2e6041931c19716"
+  },
+  "open-foris-collect": {
+    "source": "https://github.com/openforis.png?size=96",
+    "sha256": "bdc5738df0f047e51f55796c2fe1615f2fe71c95de4217f5562a09a47d5a1540"
+  },
+  "astro-datalab-client": {
+    "source": "https://github.com/astro-datalab.png?size=96",
+    "sha256": "a9b91409f8345e28ac37825514cad957570eb88fc77db89b7c8da4e2c4ed1934"
+  },
+  "sparkfun-kicad-panelizer": {
+    "source": "https://github.com/sparkfun.png?size=96",
+    "sha256": "6d37d7b17ed62d0d1e26d852b5d56f5781b4541b4f56f0057d7196acbce48a68"
+  },
+  "arm-trusted-firmware": {
+    "source": "https://github.com/trustedfirmware-a.png?size=96",
+    "sha256": "502bcaa4fdf2bb0127c4af94495855ea454cba95b9b162b61f397725bd3a5248"
+  },
+  "dasher": {
+    "source": "https://github.com/dasher-project.png?size=96",
+    "sha256": "8d0a8da3be34f629464a1e6e14a36f2ced21e3bd6153afffb3020bd243a559e1"
+  },
+  "binaryen": {
+    "source": "https://raw.githubusercontent.com/WebAssembly/binaryen/main/media/logo.svg",
+    "sha256": "db6370be488b7fa346ea3077350e2c058cf0f34d661574815cbb6e35ebd3c2e6"
+  },
+  "wabt": {
+    "source": "https://raw.githubusercontent.com/WebAssembly/wabt/main/docs/demo/favicon.ico",
+    "sha256": "3ed97907f15f5397644877a1866f2a70938f1dd6890cc8620ba0f2bd9709a881"
+  },
+  "viztracer": {
+    "source": "https://raw.githubusercontent.com/gaogaotiantian/viztracer/master/src/viztracer/web_dist/v59.1-2d65f7369/assets/logo-128.png",
+    "sha256": "5e2b42d2eb13d14eef109059c1a7b6e7b18ac98ef99b9ebfdba1628b69a79caa"
+  },
+  "websocketpp": {
+    "source": "http://www.zaphoyd.com/apple-touch-icon.png",
+    "sha256": "59a85e8679bfa6660fa34636cc9301480b0a7b20aaf11361f2408d1a2ad68271"
+  },
+  "publii": {
+    "source": "https://raw.githubusercontent.com/GetPublii/Publii/master/app/back-end/assets/icon.png",
+    "sha256": "5704c2cfb86480a776fe625f3db83bd117b91eb09598e7036126d3ba5159ff36"
+  },
+  "folium": {
+    "source": "https://raw.githubusercontent.com/python-visualization/folium/main/docs/_static/favicon.ico",
+    "sha256": "823d3ba0696a33de4882168b8e14159a206ab71188d7876d8cfdbc979e66f950"
+  },
+  "ggplot2": {
+    "source": "https://raw.githubusercontent.com/tidyverse/ggplot2/main/man/figures/logo.png",
+    "sha256": "4f32f62c70899d2c31d43e12650beb71729be7c33d527efa5925c304a1875045"
+  },
+  "suricata": {
+    "source": "https://github.com/oisf.png?size=96",
+    "sha256": "9533e1613c2c42c6381b189612873a9f9d733f3d9cd179c37435d78c1a0a396d"
+  },
+  "python-isort": {
+    "source": "https://raw.githubusercontent.com/PyCQA/isort/main/art/logo.png",
+    "sha256": "ed0a917e0e1309134226018ab5a54fbb48c87bc4d85676b94347d59b8e164de1"
+  },
+  "perfetto": {
+    "source": "https://www.perfetto.dev/assets/favicon.png",
+    "sha256": "7f7fd3cb1a517c332b6d297a55bf01deafaec88b67505e77242bd069570032d9"
+  },
+  "box3d": {
+    "source": "https://raw.githubusercontent.com/erincatto/box3d/main/docs/images/logo.svg",
+    "sha256": "9fd567ef86c441266af40a360c99b5ff11672c83a11f5520d93b0d0fbf3c165c"
+  },
+  "letos": {
+    "source": "https://letos.org/img/letos.png",
+    "sha256": "4d0ce35f91c76566a820392bae32372a96abf5aeb7cb91480e57176f280d9e10"
+  },
+  "speedscope": {
+    "source": "https://raw.githubusercontent.com/jlfwong/speedscope/main/assets/favicon-32x32.png",
+    "sha256": "9ea6e6d13b7b8064187866deba1e8674d8ba25071279ba7b15f34b54df2508d0"
+  },
+  "h3": {
+    "source": "https://raw.githubusercontent.com/uber/h3/master/website/static/favicon.ico",
+    "sha256": "da7b9c9be67c8be3833c9e77f2b7a666c6d4716a7687356f6276bcc49c4fe162"
+  },
+  "calibre-web-automated": {
+    "source": "https://raw.githubusercontent.com/crocodilestick/Calibre-Web-Automated/main/cps/static/icon.png",
+    "sha256": "a89911c7ef4fa0db1d1a1a26096e9038dea40b70f1dde41adf6207f2e2240d99"
+  },
+  "tic-80": {
+    "source": "https://raw.githubusercontent.com/nesbox/TIC-80/main/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "dab2424a39fa24bede6ef6f089dfbd6c8f935687bba71b6d5a1de0c539220dd1"
+  },
+  "digital-logic-simulator": {
+    "source": "https://raw.githubusercontent.com/hneemann/Digital/master/src/main/resources/icons/icon128.png",
+    "sha256": "7a35a03adf22778051543b534e941e5f2af722eb31efc2994bb6f1653b967999"
+  },
+  "taskwarrior": {
+    "source": "https://taskwarrior.org/images/favicon.ico",
+    "sha256": "d6581f92903197f3671a1cde86eab7b6ee878b3c07126cdb9669be0503ed7599"
+  },
+  "gdal": {
+    "source": "https://raw.githubusercontent.com/OSGeo/gdal/master/doc/images/gdalicon_big.png",
+    "sha256": "b6fdb0e95d0410c71d84420ada4ccb5209199042fc397d22eefd6b7ccaca2dfe"
+  },
+  "basic-pitch": {
+    "source": "https://basicpitch.io/favicon.ico",
+    "sha256": "a0692f6aa5b3b2575300470a4e7f69da43022f727ce0331af6d5ed7e52d461d5"
+  },
+  "pixel-art-to-css": {
+    "source": "https://raw.githubusercontent.com/jvalen/pixel-art-react/master/src/assets/apple-touch-icon.png",
+    "sha256": "233aa3ae925d83099b1745bbed045bd3b667bdac4ea8af24a3713510037c8040"
+  },
+  "mergerfs": {
+    "source": "https://raw.githubusercontent.com/trapexit/mergerfs/master/mkdocs/docs/logo.png",
+    "sha256": "f85f4929e2a71d28ebfdd32d6dc93bd3030afa23e0e7eee869e2f835f745c3ad"
+  },
+  "meshlab": {
+    "source": "https://raw.githubusercontent.com/cnr-isti-vclab/meshlab/main/src/meshlab/images/eye64.png",
+    "sha256": "3df3908e1481f722c0120a0d13a1f77df335d7dece57c11c4041828ff4360ae4"
+  },
+  "entr": {
+    "source": "http://eradman.com/favicon.ico",
+    "sha256": "96ad9eaa9f39a0c107c53906bd40bf60f887da19bf66cae9cf279299a82cc9af"
+  },
+  "remark42": {
+    "source": "https://raw.githubusercontent.com/umputun/remark42/master/site/static/apple-touch-icon.png",
+    "sha256": "db60e18f36442f70c5a0359129afc05212f9bbd8feb0184b446a3b5bdd3e1c21"
+  },
+  "armorpaint": {
+    "source": "https://raw.githubusercontent.com/armory3d/armory/main/paint/icon.png",
+    "sha256": "24c0736b5409a54f2c26c185ce983df51e6e761c8accc9867c72483ada3591d1"
+  },
+  "musicbrainz-picard": {
+    "source": "https://raw.githubusercontent.com/metabrainz/picard/master/resources/images/128x128/macos_icon.png",
+    "sha256": "36bfa881ba3b4b15e19feaf7f1a141655e207860febd7a58e8852f63ecb03c5f"
+  },
+  "facebook-rebound": {
+    "source": "https://raw.githubusercontent.com/facebookarchive/rebound/master/rebound-android-example/src/main/res/drawable-xxhdpi/rebound_icon.png",
+    "sha256": "0b66786ed7f17aad95e22f3149925132e81065d33f681db267f9712eda4a2869"
+  },
+  "katago": {
+    "source": "https://katagotraining.org/static/images/favicons/favicon.png",
+    "sha256": "0401be4f8a72d5c88b96ac1fcaec395288b31a034bc44ca0902afc2b51b86685"
+  },
+  "ldtk": {
+    "source": "https://raw.githubusercontent.com/deepnight/ldtk/master/app/assets/appIcon.png",
+    "sha256": "a613ad3e519d7d52db3dd90d15ea01bee5e891ad5c87502bf028380b0648ac52"
+  },
+  "terrain3d": {
+    "source": "https://raw.githubusercontent.com/TokisanGames/Terrain3D/main/project/icon.png",
+    "sha256": "554fdeb089137829dc8852559bc2f9c65059a7effd12f10edbc4e84651ae3a79"
+  },
+  "ghostwriter": {
+    "source": "https://raw.githubusercontent.com/KDE/ghostwriter/master/resources/icons/sc-apps-ghostwriter.svg",
+    "sha256": "28693b7143c083a78dd773e52d76350c48fcee2caacfbfb4acdcd61cd7fee890"
+  },
+  "jo-json": {
+    "source": "https://raw.githubusercontent.com/jpmens/jo/master/tests/jo-logo.png",
+    "sha256": "c23c858c595694f6a543324d7a0253c88fd4e1dbd6c66db497004258d949f7a3"
+  },
+  "plotnine": {
+    "source": "https://raw.githubusercontent.com/has2k1/plotnine/main/doc/images/logo-512.png",
+    "sha256": "55c59768a704b5720659af694e9ae1bdd57c972f17b9441568a2a23e1f0ab1ec"
+  },
+  "pdns": {
+    "source": "https://raw.githubusercontent.com/PowerDNS/pdns/master/docs/_static/favicon.ico",
+    "sha256": "64a84eda02beafdc521c8a30387e3cfe4f25b49d008e649448e32511a9bf2207"
+  },
+  "swiftfin": {
+    "source": "https://raw.githubusercontent.com/jellyfin/Swiftfin/main/Resources/AppIcons/Dark/AppIcon-dark-jellyfin.svg",
+    "sha256": "ffde57ead54eb7cb2c62be84dff83ee57347376f7cb1fa8bda510e108e4d92bb"
+  },
+  "crun": {
+    "source": "https://raw.githubusercontent.com/containers/crun/main/docs/crun.svg",
+    "sha256": "4fa11db280097225e01ef3229c0e491e380709d745a938d5b6d6e6ef08e7db68"
+  },
+  "xarray": {
+    "source": "https://raw.githubusercontent.com/pydata/xarray/main/doc/_static/logos/Xarray_Icon_Final.png",
+    "sha256": "be3c7f82e140948d4ba61ad5fd5225bf554fc067c9743a6e3bc7f4040027f9de"
+  },
+  "mapshaper": {
+    "source": "https://raw.githubusercontent.com/mbloch/mapshaper/master/www/images/icon.png",
+    "sha256": "904c8bb990276280d848dc0fe7876a18e6ea84eb684d63eac30f2f79535016e3"
+  },
+  "cherrytree": {
+    "source": "https://www.giuspen.net/favicon.ico",
+    "sha256": "f93b10b3eb83a2d64c72f4b836289e6ecd56d05a19410383b55e68d409e42679"
+  },
+  "id-editor": {
+    "source": "https://raw.githubusercontent.com/openstreetmap/iD/develop/dist/img/logo.png",
+    "sha256": "e41f2a47971d1ba03299b9961ae1d6a4df8f5aa5385bc00556e97e798fb8c263"
+  },
+  "kitchenowl": {
+    "source": "https://raw.githubusercontent.com/TomBursch/kitchenowl/main/docs/docs/img/icon.png",
+    "sha256": "21f50cf4363ab441848cbdda446f1aa02be8ccb62daf23d48d55fdecb14e4a58"
+  },
+  "leafmap": {
+    "source": "https://raw.githubusercontent.com/opengeos/leafmap/master/docs/assets/logo.png",
+    "sha256": "552e320908fc229e907d2811ffb13f5ba3bbdf423d707871dd9965170cfd92e7"
+  },
+  "openvdb": {
+    "source": "http://www.openvdb.org/images/iosicon.png",
+    "sha256": "d2ec2082975ca120f7d9432abc5af5715c1e9c12f2a51d89d365f4e3262fb8be"
+  },
+  "stryker-js": {
+    "source": "https://stryker-mutator.io/images/stryker.svg",
+    "sha256": "d49cedbbe63fd0bea81413b7790ccef9b7825d9dce0c597d7a85c10e8bd274e9"
+  },
+  "ducklake": {
+    "source": "https://ducklake.select/images/favicon/apple-touch-icon.png",
+    "sha256": "b3142bc9102231a8e344065f3b07b937d2f5b0a13b52c3e1f81a5a120d9f296b"
+  },
+  "zathura": {
+    "source": "https://github.com/pwmt.png?size=96",
+    "sha256": "f2842ea69079cf7b0b91c7be7144e1249711e83856e5b797182396c2018113c6"
+  },
+  "mtr": {
+    "source": "http://www.bitwizard.nl/favicon.ico",
+    "sha256": "9b1e342e843ea2839be7ef95c49278308d81a865f3d2265f97ced823b6db2042"
+  },
+  "litecli": {
+    "source": "https://litecli.com/img/favicon.png",
+    "sha256": "bedeed513e0c28dafd63ee8945c1d2efaf4ef255f6f40d1bf372503d32da5742"
+  },
+  "visualvm": {
+    "source": "https://raw.githubusercontent.com/oracle/visualvm/master/integrations/vscode/resources/visualvm_icon.png",
+    "sha256": "88926e385879b8d678b62d3d007b216994fb44a2681242ccd45cc28138e2dc57"
+  },
+  "goxel": {
+    "source": "https://raw.githubusercontent.com/guillaumechereau/goxel/master/data/icons/icon128.png",
+    "sha256": "a58c8559c7010b3554d5b7d720d3255369bfc1e44613dd4548cac40b9d38ff9e"
+  },
+  "libpcap": {
+    "source": "https://www.tcpdump.org/images/T-32x32.png",
+    "sha256": "b18cd67b1d61dc8deb3cbb8615fdab4fe6aa62858775a61a5f7701f428015bee"
+  },
+  "flamescope": {
+    "source": "https://raw.githubusercontent.com/Netflix/flamescope/master/app/public/favicon.ico",
+    "sha256": "7dfd6e4506e41e8fb46820eadb8c84ee1daf3d20e8d0d0db4beef1ce1e78c170"
+  },
+  "flowblade": {
+    "source": "https://raw.githubusercontent.com/jliljebl/flowblade/master/flowblade-trunk/Flowblade/res/darktheme/flowbladeappicon.png",
+    "sha256": "216a8b6d63bec4fef6fba84305f75dadb82e7baef66834ee35adee082e5cdae2"
+  },
+  "trail-sense": {
+    "source": "https://raw.githubusercontent.com/kylecorry31/Trail-Sense/main/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "1f6e7847a39ce057b2a9ffb985932643fdea2d5f259e28585590b72c718cbefe"
+  },
+  "twine-interactive-fiction": {
+    "source": "https://raw.githubusercontent.com/klembot/twinejs/develop/icons/ios-icon-180.png",
+    "sha256": "bef3c3d82f85b6659a4c3285ceadfe5830acf2e301e55b09a0292858cf85661b"
+  },
+  "cargo-make": {
+    "source": "https://raw.githubusercontent.com/sagiegurari/cargo-make/master/docs/favicon.ico",
+    "sha256": "7bc6bd910e0a3b5ccf9c8480a35cbec866563224d12b23052f1a7ffe9eb17c75"
+  },
+  "nbdime": {
+    "source": "https://raw.githubusercontent.com/jupyter/nbdime/main/nbdime/webapp/static/favicon.ico",
+    "sha256": "c2638a89fde3633617ec624088730c1dbe4daf18d4f2e44729ece89df3e60176"
+  },
+  "quant-ux": {
+    "source": "https://raw.githubusercontent.com/KlausSchaefers/quant-ux/master/public/icons/apple-touch-icon.png",
+    "sha256": "d1abe91ab6aea863dad82f95ecdd7e97e4fb81d538789d656eeb95ce251a2984"
+  },
+  "nvda": {
+    "source": "https://www.nvaccess.org/wp-content/themes/nvaccess2017/img/favicon.png",
+    "sha256": "429225afc296808d5c05d9d0df1b6b0e8aef671eb8f4efe6aeb6bb83d9f07ac6"
+  },
+  "fava": {
+    "source": "https://raw.githubusercontent.com/beancount/fava/main/contrib/icon.svg",
+    "sha256": "1dbcdd92acf35c56fc593b6f607a1a0e6b88f26c1a9e35d78043a8331f1fef03"
+  },
+  "circuitjs": {
+    "source": "https://raw.githubusercontent.com/pfalstad/circuitjs1/master/war/icon128.png",
+    "sha256": "85ec43dfaf5ed287b2434a5951893cc2598b410eb9b9ad4da0e514a61aa46f1e"
+  },
+  "abcjs": {
+    "source": "https://raw.githubusercontent.com/paulrosen/abcjs/main/docs/.vuepress/public/favicon.ico",
+    "sha256": "a90a542e5e366a979c75cf99f90339f6255e7c994fe6ebc6e28f49b46d694271"
+  },
+  "mayo-cad": {
+    "source": "https://github.com/fougue.png?size=96",
+    "sha256": "3354fd4ddd07ca2fb6a79a8023aa2d7d232acf6edb7d49e6fef9c5eb2d9f278f"
+  },
+  "materialx": {
+    "source": "http://www.materialx.org/faviconMX.ico",
+    "sha256": "dc0d77cc121049432fc72d1fbbc717950862a24e5767574498a5b3f0961e9114"
+  },
+  "rayshader": {
+    "source": "https://raw.githubusercontent.com/tylermorganwall/rayshader/master/man/figures/logo.png",
+    "sha256": "83834c64de791ccafa3c331018c58489d86f8218ca22f610f45e1fd76f56b082"
+  },
+  "gt-r": {
+    "source": "https://gt.rstudio.com/apple-touch-icon.png",
+    "sha256": "114c2c5db48b78c34797b836272401067f2f57591a52aeed539068d4c9350ab3"
+  },
+  "opencolorio": {
+    "source": "https://raw.githubusercontent.com/AcademySoftwareFoundation/OpenColorIO/main/docs/site/homepage/static/images/favicon.png",
+    "sha256": "f3540fc057104d0d3bd670716ace4828872099ceddb696dcbf9c8078b30df501"
+  },
+  "codapi": {
+    "source": "https://codapi.org/assets/favicon/apple-touch-icon.png",
+    "sha256": "2a74d1e2c9df079f9443d831945249ad0765665fd168a0b5af9d49307d2e1fd9"
+  },
+  "museeks": {
+    "source": "https://raw.githubusercontent.com/martpie/museeks/master/src-tauri/icons/Square150x150Logo.png",
+    "sha256": "ca09fc29996def24cbdef04a9e03aa81f41aa25f66e2dd1bac41c1522fa49775"
+  },
+  "giada": {
+    "source": "https://github.com/monocasual.png?size=96",
+    "sha256": "4458814df6c7ec30fc4517f62b26c504417f290f8129304008369778f789bffc"
+  },
+  "smokeping": {
+    "source": "http://www.smokeping.org/favicon.png",
+    "sha256": "e2633efda474dcf7f3dff7d74e16b65904bee09e85b22fe85a3cda179e3f74fb"
+  },
+  "mutagen-audio": {
+    "source": "https://raw.githubusercontent.com/quodlibet/mutagen/main/docs/images/logo-small.svg",
+    "sha256": "48b81337ee366bf148b5026936ab06d9960ad680835673e444bd9105d07d8fb1"
+  },
+  "famistudio": {
+    "source": "https://raw.githubusercontent.com/BleuBleu/FamiStudio/master/FamiStudio/Resources/Icons/FamiStudio.iconset/icon_128x128.png",
+    "sha256": "fc821f2464363e96ce21fac415a3bf760b481ddee73a3a61526cecc857b7e1ca"
+  },
+  "highs": {
+    "source": "https://github.com/ergo-code.png?size=96",
+    "sha256": "2c6ae11278b284a1aab7ea672cadd93794065260facea46f5bcf7787f9296450"
+  },
+  "meta-spectrum": {
+    "source": "https://libspectrum.io/img/favicon.png",
+    "sha256": "f621bc1acdf81e5ca1d8aa3105771e55e6bf7844efbc11f026174a65466dee68"
+  },
+  "music-player-go": {
+    "source": "https://raw.githubusercontent.com/enricocid/music-player-go/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "7360a399e08c18487efd8312b06896e8ca6b036ec29e4b6ff3103b086e511c71"
+  },
+  "live-captions": {
+    "source": "https://raw.githubusercontent.com/abb128/livecaptions/HEAD/icon.png",
+    "sha256": "6f535ce1df9a7a9ef785597c0d8004ce6a431f60e50a5075cc1ed3b2cd57e8b8"
+  },
+  "cups": {
+    "source": "https://raw.githubusercontent.com/openprinting/cups/HEAD/doc/apple-touch-icon.png",
+    "sha256": "59af5edb19f91f5106ccc3c18afcecf933a4241ac5825d8f9d078a44c82b7910"
+  },
+  "pymol": {
+    "source": "https://raw.githubusercontent.com/schrodinger/pymol-open-source/HEAD/data/pymol/icons/icon2.svg",
+    "sha256": "a4406d7143159b8199882f3cffdb960354924bf40818a81ea3013f9b718b18a8"
+  },
+  "lets-plot": {
+    "source": "https://raw.githubusercontent.com/jetbrains/lets-plot/HEAD/docs/logo/logo_blue_0.svg",
+    "sha256": "f21ceb022d0a208a8fdb6c69338faecd4f1b8f1374f7448214d589bd21ff2b7f"
+  },
+  "repo2docker": {
+    "source": "https://raw.githubusercontent.com/jupyterhub/repo2docker/HEAD/docs/source/_static/images/repo2docker.png",
+    "sha256": "45a485bcd7f32480f788d42ab00f94eea3870c56bff8c558854b5bb85659ef13"
+  },
+  "speech-note": {
+    "source": "https://raw.githubusercontent.com/mkiol/dsnote/HEAD/desktop/icons/dsnote.svg",
+    "sha256": "9a6fb081b6daf8a7fce152b3404ed81fc44db7115ac479903f09d8d776eb26ec"
+  },
+  "selectolax": {
+    "source": "https://raw.githubusercontent.com/rushter/selectolax/HEAD/docs/logo.svg",
+    "sha256": "a465b7401987ca3970db545d606baabbfeabfa20b3f728e70a65d422704a708b"
+  },
+  "libpng1.6": {
+    "source": "https://github.com/pnggroup.png?size=96",
+    "sha256": "5f68761ac705ae949dc853298754c7ad2b59a8b9dc04f2426f1e7f29a786997c"
+  },
+  "pontoon": {
+    "source": "https://raw.githubusercontent.com/mozilla/pontoon/HEAD/pontoon/base/static/img/apple-touch-icon.png",
+    "sha256": "6e5de4682fd49cea045c4882731dd6ca535c813921d031f78c14ba5af3d2c5a8"
+  },
+  "tuxguitar": {
+    "source": "https://www.tuxguitar.app/favicon.ico",
+    "sha256": "8c3b04a7c1f7770c129cfebcb28291e3518f710c1dbf3ffd02b0a5ecc9379f99"
+  },
+  "libraw": {
+    "source": "https://github.com/LibRaw.png?size=96",
+    "sha256": "16ab9158f997cb2f2a51f76f7ef947eb1d23fb9547ff85dd92d5b3201ad8cfff"
+  },
+  "energyplus": {
+    "source": "https://raw.githubusercontent.com/natlabrockies/energyplus/HEAD/release/favicon.png",
+    "sha256": "7446d669e01d05619d1181844405a161c2ec67a055babba1ae693ec1603695ea"
+  },
+  "cartopy": {
+    "source": "https://raw.githubusercontent.com/scitools/cartopy/HEAD/docs/source/_static/favicon.60.png",
+    "sha256": "316b154d4f144625e763189367fb51fa2d3a9684aa7419202851e88cbd9727b4"
+  },
+  "snap-blocks": {
+    "source": "https://raw.githubusercontent.com/jmoenig/snap/HEAD/img/snap-icon-512.png",
+    "sha256": "c7210393015b5b84dcffa63587e2c877295f824e79a91a3bd5eb5ccd6e277337"
+  },
+  "umlet": {
+    "source": "https://raw.githubusercontent.com/umlet/umlet/HEAD/umlet-vscode/icons/UMLet_logo_128x128.png",
+    "sha256": "dbc213d8c9d2debc5c7f7da33b2d71978186c678e11bf9c935da09bf4d3c7747"
+  },
+  "okular": {
+    "source": "https://raw.githubusercontent.com/kde/okular/HEAD/icons/512-apps-okular.png",
+    "sha256": "cc430abd30b6e3af2e52a0996daa046ff780cde92688af90cd32756157369af4"
+  },
+  "lector-reader": {
+    "source": "https://raw.githubusercontent.com/basiomeuspuga/lector/HEAD/lector/resources/raw/logo/icon.png",
+    "sha256": "4ae7f8c6e2219e82a290eee1e01350172521cdaf82b334cc908db0681165cb9a"
+  },
+  "opencalc-android": {
+    "source": "https://raw.githubusercontent.com/clementwzk/opencalc/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "1fa99f96494ff284236d9298a5dcfcbb0c8ea85d1f4cb303c2f8b5cb1021e17c"
+  },
+  "pootle": {
+    "source": "https://raw.githubusercontent.com/translate/pootle/HEAD/pootle/static/favicon/android-chrome-512x512.png",
+    "sha256": "ffb310087d172e429aa6648525fcbba6302d70eb49f78afe4da388fcd7f91877"
+  },
+  "luajit": {
+    "source": "https://luajit.org/favicon.ico",
+    "sha256": "dd7069736990b9af82df6853938607fc3e92454b58af2ccd168c768f595771e5"
+  },
+  "qfield": {
+    "source": "https://raw.githubusercontent.com/opengisch/qfield/HEAD/images/icons/qfield_logo.svg",
+    "sha256": "e1f4743310e218563b9ad3805d2f252fdf2710dbf41de6c11536c266dc248e85"
+  },
+  "bookworm-reader": {
+    "source": "https://raw.githubusercontent.com/babluboy/bookworm/HEAD/data/icons/128/com.github.babluboy.bookworm.svg",
+    "sha256": "e543b6093b3c011acb4fcefb5e006a7e9738b0b3d9c274a37db348a8ad9d7619"
+  },
+  "libpqxx": {
+    "source": "http://pqxx.org/libpqxx/img/favicon.ico",
+    "sha256": "837f0f7accc7d765ffd008a846f47c0422f69436e8885d914bde8da62769450e"
+  },
+  "terrabrush": {
+    "source": "https://raw.githubusercontent.com/spimort/terrabrush/HEAD/terrabrush.png",
+    "sha256": "6fd745624e365ba51b98e65b0b996c0a829bdb0508c790ab907cf26236e0c152"
+  },
+  "calcurse": {
+    "source": "https://calcurse.org/images/icon.png",
+    "sha256": "7e140e40da68b1c1a6b88523a764e11a73adc3378d6c1880ec944d645f875df2"
+  },
+  "macsvg": {
+    "source": "https://raw.githubusercontent.com/dsward2/macsvg/HEAD/macSVG/Resources/File%20Icons/macSVG-Icon.svg",
+    "sha256": "2859cc07b8cb3f5a34c2226f560357f80f4fb37e74e158c4ebf614cbce58935f"
+  },
+  "tuned": {
+    "source": "https://raw.githubusercontent.com/redhat-performance/tuned/HEAD/icons/tuned.svg",
+    "sha256": "81cbc1f889ebc3126b4731bc580d2ead39f8aed9cc0ffbc370e81d0bc27bb674"
+  },
+  "mousai": {
+    "source": "https://raw.githubusercontent.com/seadve/mousai/HEAD/data/icons/io.github.seadve.Mousai.svg",
+    "sha256": "afa301b202cfede44161e4f8993c1d81a3a0aa5adc9ef2d4d8cc9e1112a775cf"
+  },
+  "gpredict": {
+    "source": "https://raw.githubusercontent.com/csete/gpredict/HEAD/icons/gpredict.svg",
+    "sha256": "769c2c2f9426250407f1d423c334f241e27413e2dbbc7664ffc329a71091b57b"
+  },
+  "cozy-audiobooks": {
+    "source": "https://raw.githubusercontent.com/geigi/cozy/HEAD/data/icons/hicolor/scalable/apps/com.github.geigi.cozy.svg",
+    "sha256": "40cc030a8992e8970666d9988df4d12dd49e4a46642f5c8d88f3c55f71ceedf2"
+  },
+  "my-expenses": {
+    "source": "http://www.myexpenses.mobi/favicon.ico",
+    "sha256": "fd3a0fa72c37229f75322b507d6622d4f9f073ab433f14ff493ea0288f841225"
+  },
+  "microstudio": {
+    "source": "https://raw.githubusercontent.com/pmgl/microstudio/HEAD/static/img/favicon180.png",
+    "sha256": "962f893f9eb0f8cf1bc1731d9166311baeb96b3c89eb428a4c8da94578e3fc24"
+  },
+  "kolibri": {
+    "source": "https://raw.githubusercontent.com/learningequality/kolibri/HEAD/kolibri/plugins/default_theme/static/assets/default_theme/kolibri-logo-512.png",
+    "sha256": "307bbb01f172cf8173c49330694fa0678d89c7bfec152603674144eadd405e6e"
+  },
+  "enve": {
+    "source": "https://raw.githubusercontent.com/maurycyliebner/enve/HEAD/src/app/XDGData/icons/256x256/io.github.maurycyliebner.enve.png",
+    "sha256": "34c072758889b0717eab273e9fc971ad843bc006a5b053ccf31a5fb76c9005bc"
+  },
+  "birdnet-pi": {
+    "source": "https://raw.githubusercontent.com/nachtzuster/birdnet-pi/HEAD/homepage/images/favicon.ico",
+    "sha256": "f0d9620837fd01052a8a0534314a5284e3793b844ea1e8f623a31fbc6f44b93f"
+  },
+  "xcmetrics": {
+    "source": "https://raw.githubusercontent.com/spotify/xcmetrics/HEAD/microsite/images/favicon.png",
+    "sha256": "b74265ab5bff91db69e0737a6efb9e985de6dd4603f6b452bdc842b4641a6e93"
+  },
+  "listenbrainz": {
+    "source": "https://raw.githubusercontent.com/metabrainz/listenbrainz-server/HEAD/frontend/img/ListenBrainz_logo_no_text.png",
+    "sha256": "5a204a3c426874055d5311286dfc1dd9b88336d835f83dcea6159fafe7919508"
+  },
+  "seamly2d": {
+    "source": "https://github.com/fashionfreedom.png?size=96",
+    "sha256": "3b099bb87f2ceb02967be388e4e52aea1ee3cdc8e4a110e040aaaee3be2c8844"
+  },
+  "sqlime": {
+    "source": "https://raw.githubusercontent.com/nalgeon/sqlime/HEAD/img/apple-touch-icon.png",
+    "sha256": "bf31024ceb5e474072e90fc0cdd1bc5e41792b4033e19be374d746c928774403"
+  },
+  "ansel": {
+    "source": "https://raw.githubusercontent.com/aurelienpierreeng/ansel/HEAD/data/pixmaps/dt_logo_128x128.png",
+    "sha256": "7a7099824889a7c4d9db8fef6c60fc49b11778f25e293aedf8f1f082b019e934"
+  },
+  "chuck-audio": {
+    "source": "http://chuck.stanford.edu/apple-touch-icon.png",
+    "sha256": "cd1c75768337be715ad8366f63387db3985cf5597ec40de21e072be825f897da"
+  },
+  "readr": {
+    "source": "https://raw.githubusercontent.com/tidyverse/readr/HEAD/man/figures/logo.png",
+    "sha256": "55c089683ce5aa885dce0b4ec85f1078dd001b486aad60e2c2d8305d1ff3f19d"
+  },
+  "bimp": {
+    "source": "https://raw.githubusercontent.com/alessandrofrancesconi/gimp-plugin-bimp/HEAD/src/images/bimp-icon.png",
+    "sha256": "27b4316f4c3d70ac33452d8f1fb964eadebf384850b8876e38c05f985e11ed5e"
+  },
+  "gnupg2": {
+    "source": "https://github.com/gpg.png?size=96",
+    "sha256": "ef8c13b33052098627465dacc08acfa5cfe1387a097387b56a4e1555fe2a2ed3"
+  },
+  "camomile": {
+    "source": "https://raw.githubusercontent.com/pierreguillot/camomile/HEAD/Resources/Images/icon.png",
+    "sha256": "6b27600bc7cfd9608a8261823c3e840b8b8c5a85124396cc16616647681c0db1"
+  },
+  "awkward-array": {
+    "source": "https://raw.githubusercontent.com/scikit-hep/awkward/HEAD/docs-img/logo/favicon.ico",
+    "sha256": "d0e1f0fd8946bbe36815b24f980dfc2dc20fcfac01906e0fbfb4240c8eab93c5"
+  },
+  "itables": {
+    "source": "https://raw.githubusercontent.com/mwouts/itables/HEAD/src/itables/logo/logo.svg",
+    "sha256": "251127710f6928af3612eb4039c135096d1572a2daaa177f6ae34dfb8eccb5b7"
+  },
+  "coa-tools": {
+    "source": "https://raw.githubusercontent.com/ndee85/coa_tools/HEAD/coa_tools_logo_small.png",
+    "sha256": "acf1d17e300d2aea99368c4d8f38ab43894c3865cf07325a838ad5cb409b9b2d"
+  },
+  "astrometry-net": {
+    "source": "https://raw.githubusercontent.com/dstndstn/astrometry.net/HEAD/net/static/icon.png",
+    "sha256": "ebc35278471daffef1d0c6e070ea897a9b704235417f1bf699f23929b58b0d72"
+  },
+  "dkms": {
+    "source": "https://raw.githubusercontent.com/dell/dkms/HEAD/images/logo.png",
+    "sha256": "e2df59fab915cb5c9cafbc6f58a8677caf73be6028d36e4c452277f25509bf31"
+  },
+  "klio": {
+    "source": "https://raw.githubusercontent.com/spotify/klio/HEAD/docs/src/_static/images/favicon.png",
+    "sha256": "0fcf92e37301f08c99b06239b0e3a38137f3c81caf243f167e6170df2762dd51"
+  },
+  "sculptforge": {
+    "source": "https://raw.githubusercontent.com/islandmed/sculptforge/HEAD/tools/brand/cube-outline/sculptforge-icon.svg",
+    "sha256": "a4b6dbfcb917dcc28fa098ee572ea80de858d627f8349048d7748bc0507a18fd"
+  },
+  "webtrees": {
+    "source": "https://raw.githubusercontent.com/fisharebest/webtrees/HEAD/apple-touch-icon.png",
+    "sha256": "7fb05dafdf8abfd17587ff7060ae96ea28ea486769f6a281511ab6b4f32fee0f"
+  },
+  "beeref": {
+    "source": "https://raw.githubusercontent.com/rbreu/beeref/HEAD/beeref/assets/logo.png",
+    "sha256": "685583cc9c31db70b52d2ab25ffd25c983f9aded37ffd033f323cf3a34d1cfda"
+  },
+  "dbus-broker": {
+    "source": "https://github.com/bus1.png?size=96",
+    "sha256": "3edbec028d738667688dc99834285dbe62cfd843c5f21d19e400739be38339f8"
+  },
+  "blend4web": {
+    "source": "https://raw.githubusercontent.com/triumphllc/blend4web/HEAD/addons/blend4web/icons/icon.png",
+    "sha256": "6c7140283fdcbda9e188af28e706dd494c8371f8cb747ae167606191e85ad6a3"
+  },
+  "openems-fdtd": {
+    "source": "http://openEMS.de/apple-touch-icon.png",
+    "sha256": "57d09e11e40c30aee5735d223b53c999ed2d928865501243295cd472e29ddf52"
+  },
+  "digikam": {
+    "source": "https://raw.githubusercontent.com/kde/digikam/HEAD/core/data/icons/apps/256-apps-digikam.png",
+    "sha256": "477527e04a53f3d259f3b75677905981f91f519c614a795c2fba0c9e61eabe1c"
+  },
+  "filmulator": {
+    "source": "https://raw.githubusercontent.com/carvac/filmulator-gui/HEAD/filmulator-gui/resources/filmulator64icon_square.png",
+    "sha256": "817db471b2c294277e4b3920ae826dab6251f7af0d065a9f742dd0ec450bc895"
+  },
+  "feedreader-gnome": {
+    "source": "https://raw.githubusercontent.com/jangernert/feedreader/HEAD/data/application-icons/hicolor/128x128/apps/org.gnome.FeedReader.svg",
+    "sha256": "d45895383835c957308f787021d4a800b4523fc470e5b008ebfc50dbabe9ca0f"
+  },
+  "cpod": {
+    "source": "https://raw.githubusercontent.com/z-------------/cpod/HEAD/build/icon.png",
+    "sha256": "ccfdb6268645880a92f9f384a8e09ebeb8f626f70cbdb9a1c5149729afd3ac4d"
+  },
+  "recoil-engine": {
+    "source": "https://github.com/beyond-all-reason.png?size=96",
+    "sha256": "d52b68f455a532f33660446b8d50ed06f76dd0f37d111fa20ae256130e712838"
+  },
+  "ipykernel": {
+    "source": "https://raw.githubusercontent.com/ipython/ipykernel/HEAD/ipykernel/resources/logo-svg.svg",
+    "sha256": "baec8662a1461c2cacc326b54d2727cb2f1ce07ba02d00f5b826d035104f649f"
+  },
+  "focuswriter": {
+    "source": "https://raw.githubusercontent.com/gottcode/focuswriter/HEAD/resources/images/icons/hicolor/128x128/apps/focuswriter.png",
+    "sha256": "34ca52c5b1240606ee8f6c5238c7038e7354dce07b6b82cfc0d6131727ec611d"
+  },
+  "ipycanvas": {
+    "source": "https://raw.githubusercontent.com/jupyter-widgets-contrib/ipycanvas/HEAD/docs/images/ipycanvas_logo.svg",
+    "sha256": "5cd20e90ac06f55a810f1c052a971d29e895d7d25ba7bc44b39cadc3a352d3d7"
+  },
+  "vroom": {
+    "source": "https://raw.githubusercontent.com/tidyverse/vroom/HEAD/man/figures/logo.png",
+    "sha256": "89c891ba86c9d4e755ef16e3d0c6b99051e8182a94ce15d6133ade9cb2d82de9"
+  },
+  "geoviews": {
+    "source": "https://raw.githubusercontent.com/holoviz/geoviews/HEAD/doc/_static/logo.png",
+    "sha256": "16dd2db6924e20cdb58378bfefe389cc7714f777e87f7cdaa69fc849c8e8505f"
+  },
+  "qtractor": {
+    "source": "https://qtractor.org/qtractor.ico",
+    "sha256": "7a1d587ea74b16e76f6373b59437874e15bff525dc8d23f893d05fb9677e9ac4"
+  },
+  "preflight-slicer": {
+    "source": "https://preflight3d.com/favicon.svg",
+    "sha256": "ecdca3009cd64b064eb276745b314eba0c800a89c05699f514b50881bffc1f44"
+  },
+  "xeus-octave": {
+    "source": "https://raw.githubusercontent.com/jupyter-xeus/xeus-octave/main/share/jupyter/kernels/xoctave/logo-64x64.png",
+    "sha256": "f5f12ca112cb731c91ba4c4afb8f08593074ab9bdc53aec379c68a189bf38c6f"
+  },
+  "brandon-semisim": {
+    "source": "https://raw.githubusercontent.com/StunningLlama/SemiSim/SemiSim/images/icon.png",
+    "sha256": "db3bff11415a3e24fa43f0174039c10c14ad6efb743e6982177258e98ada801c"
+  },
+  "geoparquet-downloader-qgis": {
+    "source": "https://raw.githubusercontent.com/cholmes/qgis_plugin_gpq_downloader/main/gpq_downloader/icons/parquet-download.png",
+    "sha256": "3a8f8f8e2f05311aec1ba835656abd254c4cc4d8ea9b5a99a902329ecfc1e0ab"
+  },
+  "ar-debug-workbench": {
+    "source": "https://raw.githubusercontent.com/ubicomplab/ar-debug-workbench/main/ardw-plugin/icon.png",
+    "sha256": "8f607e6b0dcaa2034db05ac62eb122072440bde91f237e26697c1f181a86179c"
+  },
+  "minuet": {
+    "source": "https://raw.githubusercontent.com/KDE/minuet/master/logo.png",
+    "sha256": "a9f842e6ac2de5b8e0ebc2ac475bdef7ea27710578bd5769e37fab5dac48f2bf"
+  },
+  "astralite": {
+    "source": "https://raw.githubusercontent.com/art-den/astra_lite/main/mswin_stuff/win_icon.ico",
+    "sha256": "34f9aeac82f673534b9fd15cdb0c397b6452858848498c3cd6a5b291c7f6dcdf"
+  },
+  "nglviewer-r": {
+    "source": "https://raw.githubusercontent.com/nvelden/NGLVieweR/master/man/figures/logo.png",
+    "sha256": "5db8bcbb55b3321894d6c18dce486123b8cc173f167aad1747424311bcf28033"
+  },
+  "astro4j": {
+    "source": "https://raw.githubusercontent.com/melix/astro4j/main/jsolex/src/installer/icon.png",
+    "sha256": "14d0de59079f088204dc70163483f0cc8b1d75527e1e19e8d83733dc59a051f7"
+  },
+  "franklin-reprap": {
+    "source": "https://github.com/mtu-most.png?size=96",
+    "sha256": "f188444770ebc77f51cb086884f364336ba7f88bb733fcd6861fed92feca8eda"
+  },
+  "bookorbit-android": {
+    "source": "https://raw.githubusercontent.com/deranjer/bookorbit-android/main/store-assets/icon-512.png",
+    "sha256": "02645d8af9253e996e43b380faa66e8418f9ac75ce866e8e2eb075b9fe7a781a"
+  },
+  "palladio": {
+    "source": "https://raw.githubusercontent.com/humanitiesplusdesign/palladio-app/main/img/palladio_logo.png",
+    "sha256": "d1da2a5a9c06f9de482c3f2801d6fc4560f4620facbbf82a914bbe77fe5ab493"
+  },
+  "cosmic-monitor": {
+    "source": "https://raw.githubusercontent.com/pop-os/cosmic-monitor/master/res/icons/hicolor/128x128/apps/com.system76.CosmicMonitor.svg",
+    "sha256": "cb8e93810a44fb135bc7903bed26dddb4efe7029775b4a2ff0c42751129896a2"
+  },
+  "kalgebra": {
+    "source": "https://raw.githubusercontent.com/KDE/kalgebra/master/icons/64-apps-kalgebra.png",
+    "sha256": "5b12cb196eeb4c8555e7690a0820598b7253d32225e6c7ea3182f76057558e44"
+  },
+  "rpi-electricity-monitor": {
+    "source": "https://unop.uk/images/apple-touch-icon.png",
+    "sha256": "46a360b4d12bcd2e6b797446b6a294153cef51c0109090d95a110de352a7d17c"
+  },
+  "drgeo": {
+    "source": "https://raw.githubusercontent.com/Dynamic-Book/DrGeo/main/resources/graphics/iconsApplication/DrGeo-icon-color.svg",
+    "sha256": "db3497d3e07e61ee2db67f152d1f671e76cfe6cba96186090863e0058661b9b1"
+  },
+  "atelier": {
+    "source": "https://raw.githubusercontent.com/KDE/atelier/master/src/256-apps-org.kde.atelier.png",
+    "sha256": "25f6710b6dc69c6254c9aeb5d25b2788b10e9b0caa242a53abe2a3fce0ca7820"
+  },
+  "repertoire-app": {
+    "source": "https://raw.githubusercontent.com/Adithya-Jayan/MyRepertoirApp/main/app_fdroid/web/icons/Icon.png",
+    "sha256": "c4794aaa41c4812ae72cb6ab40cbe8d6ee353e385c3226681948515c4c52ea5f"
+  },
+  "molequeue": {
+    "source": "https://raw.githubusercontent.com/OpenChemistry/molequeue/master/molequeue/app/icons/molequeue.png",
+    "sha256": "e203570cd7a0a46b56e50d38d33f0ead2432adf01dd72ce84fd3b65e778e5b87"
+  },
+  "potlatch": {
+    "source": "https://raw.githubusercontent.com/systemed/potlatch3/master/resources/desktop/p3_logo_128x128.png",
+    "sha256": "c228586e7117c2935adbeef656c2bce6f3f493282f6142bfa5749dcc5fc06706"
+  },
+  "picat": {
+    "source": "https://picat-lang.org/images/logo.ico",
+    "sha256": "5e6bf938b0294fe6f5042f01167beab282b8a27a94417b7616c6965443189d8d"
+  },
+  "sift-recipe-keeper": {
+    "source": "https://raw.githubusercontent.com/MatsCornegoor/sift-recipe-keeper/main/assets/images/icon.png",
+    "sha256": "b33fb3ad7af9e33292796a83557198370b6d8412f48a59fe6cd2a0bc0782f691"
+  },
+  "spell4wiki": {
+    "source": "https://raw.githubusercontent.com/manimaran96/Spell4Wiki/master/files/assets/icons/source/spell4wiki-playstore.svg",
+    "sha256": "ef2bd70dba041a53ab1e28fbd14385cf319bd39c4e823d3f450bc5036348b568"
+  },
+  "kwave": {
+    "source": "https://raw.githubusercontent.com/KDE/kwave/master/logo.png",
+    "sha256": "99b7b82b52f5bdcffb3129b42e49d77e8a7386a86cfa7a80f918dd82d3474179"
+  },
+  "soulcalc": {
+    "source": "https://raw.githubusercontent.com/tigrino/soulcalc/main/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "1689a4072b503f97fa2323d228a5bd966131f8f50aba7daa8e19ba68f9bbcb43"
+  },
+  "image-mosaic-wall": {
+    "source": "https://raw.githubusercontent.com/scheckmedia/ImageMosaicWall/master/assets/imw-logo.png",
+    "sha256": "f52b77699b95b1d15dc9a9343f0e59d3e678ebce10db7dc3feb949ac5328be7d"
+  },
+  "osm-apps-catalog": {
+    "source": "https://raw.githubusercontent.com/ToastHawaii/osm-apps-catalog/main/docs/icons/apple-touch-icon.png",
+    "sha256": "bfe335c1b700a711e7b6ea07b99ef6bca49d85d18cae60532a6c4380da641972"
+  },
+  "egyptian-writer": {
+    "source": "https://raw.githubusercontent.com/ThothDroid/Egyptian_Writer/main/metadata/en-US/images/icon.png",
+    "sha256": "8ec7b60f3b8d3a61ff04c0b5878a387d9e4210a1972bdc628b6326bddedc655d"
+  },
+  "fluxoptics-jl": {
+    "source": "https://raw.githubusercontent.com/anscoil/FluxOptics.jl/main/logo.svg",
+    "sha256": "ef1c021c1ca6ce6e88757eaf067054f57a7cf4c8228d592776b36d59cbd9b32a"
+  },
+  "koko": {
+    "source": "https://raw.githubusercontent.com/KDE/koko/master/icons/org.kde.koko.svg",
+    "sha256": "2beb485f50816f20b1352d4fb2047e4e5604d5e674dc7f5ac7e827f696af432c"
+  },
+  "kookbook": {
+    "source": "https://raw.githubusercontent.com/KDE/kookbook/master/icons/128-apps-kookbook.png",
+    "sha256": "5bd7a51fff9151d2552ebe704a0388eee7d570a308f606aba05c45c27ffe8a12"
+  },
+  "homer-audio-player": {
+    "source": "https://raw.githubusercontent.com/msimonides/homerplayer2/main/metadata/en-US/images/icon.png",
+    "sha256": "ff8688fbd915550441cd17c3081b79322d3ce89e8a1a2c331cc7a54d3f1a67a4"
+  },
+  "kig": {
+    "source": "https://raw.githubusercontent.com/KDE/kig/master/kig/128-apps-kig.png",
+    "sha256": "52a948d3cdc52b452f5518f4a1902ae0ae05384ba459f0bb095a6403bab45f30"
+  },
+  "mongochem-desktop": {
+    "source": "https://raw.githubusercontent.com/OpenChemistry/mongochem/master/mongochem/app/icons/mongochem.png",
+    "sha256": "02646240912b2d1fd605cd34677527ed608495c78f76e1232de5b33922384a10"
+  },
+  "ktrip": {
+    "source": "https://raw.githubusercontent.com/KDE/ktrip/master/src/org.kde.ktrip.svg",
+    "sha256": "bd197fd50d592775e864479429d5035716daeee7c5fb93f5947da2fe1ef77811"
+  },
+  "mat-baker": {
+    "source": "https://raw.githubusercontent.com/sanjaya3d/Mat-Baker/main/branding/mat-baker-icon-512.png",
+    "sha256": "05cfed7bdd65a3b25b18cc802ddf9d3add271efa33b56d15f85226c17c48ecba"
+  },
+  "kwordquiz": {
+    "source": "https://raw.githubusercontent.com/KDE/kwordquiz/master/src/icons/128-apps-kwordquiz.png",
+    "sha256": "9500c58e66e63c72dc04d06e1d17782b30b8a64f44fbcbab6c15efeb2f39fadf"
+  },
+  "blue-line-solar-info": {
+    "source": "https://raw.githubusercontent.com/nhirokinet/bluelinesolarinfo/main/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "051e7ba57ea216bef6f62b9a9429e037031dddad4364024d82d2d535e533fc76"
+  },
+  "xeus-qt": {
+    "source": "https://raw.githubusercontent.com/jupyter-xeus/xeus-qt/main/share/jupyter/kernels/xq/logo-64x64.png",
+    "sha256": "2f659ddb61d85fb5fb772ccbbdf7fb9ce6798320b68783af9d589608df94202d"
+  },
+  "kongress": {
+    "source": "https://raw.githubusercontent.com/KDE/kongress/master/org.kde.kongress.svg",
+    "sha256": "d8a5b42f7fc15dff03c01c862c7ae1ae2ca89e985e9955c0f8a847e0a6227c1e"
+  },
+  "bakers-percentage-calculator": {
+    "source": "https://raw.githubusercontent.com/alvaromrod/Bakers-percentage-calculator/main/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "895ef6deb52383f8bade1653142ed89a958c85f62cb17fd1d8af93f37792edc9"
+  },
+  "phoenicia-literacy": {
+    "source": "https://raw.githubusercontent.com/mhall119/Phoenicia/master/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+    "sha256": "b97025890616b1797b729b9d613d0f241b30663f7166b157df586d5c135ca079"
+  },
+  "electra-stacking": {
+    "source": "https://raw.githubusercontent.com/art-den/electra_stacking/main/win_stuff/main_icon.ico",
+    "sha256": "a143fe5281ee88f7adb0ea2d407bc72b3c41106973899f6f80df514332bd8fe8"
+  },
+  "numerus-app": {
+    "source": "https://raw.githubusercontent.com/konverner/numerus-app/master/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "0b4b7840e27ecda9fd597db22df4f51d60b6ab9b1f3b209053de9f17408d2cfd"
+  },
+  "dbus": {
+    "source": "https://dbus.freedesktop.org/favicon.ico",
+    "sha256": "8487aec5c2356100e845a988d5b06e958b639f6e2813cdb3f02d9a0c5ffcb773"
+  },
+  "homebank": {
+    "source": "https://gethomebank.org/img/favicon-96x96.png",
+    "sha256": "f3edbca55bd97fc576f1b755379927c1032f0fcef2174e0de6689079f0de0692"
+  },
+  "iftop": {
+    "source": "http://www.ex-parrot.com/favicon.ico",
+    "sha256": "0be3a978c48c391b03b73dc5c3e0f9840ba405a8a682acbff86ede5c8accc80a"
+  },
+  "iotop": {
+    "source": "http://guichaz.free.fr/iotop/favicon.ico",
+    "sha256": "649fc11df7138ec79757c70a67b1c90cbe26173eefb4c9bf84443c0d60f8065c"
+  },
+  "scid": {
+    "source": "https://scid.sourceforge.net/favicon.ico",
+    "sha256": "a33bd3212d85c9fd2b24ebc32f75a7c7d30a7d993d0142fab10920ca5bbfad85"
+  },
+  "scid-vs-pc": {
+    "source": "http://scidvspc.sourceforge.net/scid.ico",
+    "sha256": "bfb9e4df1c887693915d16acd3a2e3f2be7a1b6ddb6e3815a223b6ee09a09b86"
+  },
+  "strudel": {
+    "source": "https://strudel.cc/favicon.ico",
+    "sha256": "97356716060f511e32405ab908e21ab468f928c28a5ea468d8369f64a5cfcf34"
+  },
+  "maxima-cas": {
+    "source": "https://maxima.sourceforge.io/img/favicon.ico",
+    "sha256": "04ee4f3f6737cd73fb0e389dd494b512c8f120b3bb16b3cc455a8ec0e4907245"
+  },
+  "obsidian": {
+    "source": "https://obsidian.md/apple-touch-icon.png",
+    "sha256": "7dc5a6a3e4b7cb11dd27e41982c359c31a317203e8a892060b9bc0777fd1a4cd"
+  },
+  "passt": {
+    "source": "https://passt.top/favicon.ico",
+    "sha256": "231bd7f403ef5607d55cf819f6992f8236c9f5be2db9685abc36f0565ff85edd"
+  },
+  "pv": {
+    "source": "https://www.ivarch.com/images/icon.png",
+    "sha256": "98b1dfd860ea27fe6af00fb74c81fb5822071d47d4a3566c72f13d8b939d27b1"
+  },
+  "babeld": {
+    "source": "http://www.pps.univ-paris-diderot.fr/~jch/images/babel-favicon.png",
+    "sha256": "ee4229be4d457bd8ee84e91339c5282c5b2950c0867afd1a149950011a45af45"
+  },
+  "dar": {
+    "source": "http://dar.linux.free.fr/favicon.png",
+    "sha256": "fe520a55a41b2d2e7f3166f1a93544e0c2e141361eaac71a32208dd682f21fba"
+  },
+  "flatpak-builder": {
+    "source": "https://flatpak.org/img/apple-touch-icon.png",
+    "sha256": "c3413acd75db0fa5a77100b299a65b8e1e30b485946d2d3902de2e132a9632a0"
+  },
+  "gnuplot": {
+    "source": "https://raw.githubusercontent.com/gnuplot/gnuplot/master/demo/icon64x64.png",
+    "sha256": "5487bdef8039270c8454e2dea5ab444e267e33dc57b636eb1edaf4b02ae9215a"
+  },
+  "hugin": {
+    "source": "https://hugin.sourceforge.io/css/icon.png",
+    "sha256": "8eac8ea93353ab13d6b6efbf2f76ce1aa86d41a2235b6791fa52117d88900497"
+  },
+  "lzma": {
+    "source": "https://www.7-zip.org/favicon.ico",
+    "sha256": "7f3d039b2589636d6130b51007bf70a3d4f99c998bd6c1ab281735da2869b426"
+  },
+  "lzop": {
+    "source": "https://www.lzop.org/favicon.ico",
+    "sha256": "2ecf28ca7a6212b80c16f5097d52f43f5651daa6b10498417482f60a86533763"
+  },
+  "p7zip": {
+    "source": "https://7-zip.org/favicon.ico",
+    "sha256": "7f3d039b2589636d6130b51007bf70a3d4f99c998bd6c1ab281735da2869b426"
+  },
+  "pdns-recursor": {
+    "source": "https://www.powerdns.com/favicon.ico",
+    "sha256": "d237ad97c32e430e36f9ad2c6e307206aab96d275bfca18ce63ab78f8d565635"
+  },
+  "pinentry": {
+    "source": "https://www.gnupg.org/favicon.ico",
+    "sha256": "04ea73d9b2314f322472da39172bee35308b4fde015482748a44c597442b3e05"
+  },
+  "v4l-utils": {
+    "source": "https://linuxtv.org/favicon.ico",
+    "sha256": "e83b8da429938f64795a4364384a9cce98b37e891ff2184086ccc886d9762bef"
+  },
+  "bibdesk": {
+    "source": "https://bibdesk.sourceforge.io/bibdesk16.png",
+    "sha256": "ae7aee5382b73841a88fc02209fc0d8c5ba92ac6ff8c9fe07c800fd75bda9c02"
+  },
+  "clisp": {
+    "source": "https://clisp.sourceforge.io/clisp.png",
+    "sha256": "621c4fa538e959c9355df0465cc43593ad65c77c8aa1f9af8846a1a1134d0778"
+  },
+  "darcs": {
+    "source": "https://darcs.net/favicon.ico",
+    "sha256": "03285b1d657d8de9b7732400e9dd483ea05cc1a551812957a76d511702cb22e1"
+  },
+  "desmos-graphing": {
+    "source": "https://www.desmos.com/assets/img/apps/graphing/apple-touch-icon.png",
+    "sha256": "9658e79f92edebefc71a4635dc245637ac5dd82d0d24561f2922d8e7acf0ddf8"
+  },
+  "diffdiff": {
+    "source": "https://diffdiff.net/favicon.ico",
+    "sha256": "5044a8f42bcb1b76d89504b247f1af30c178a66aacf178780a57ad67c72f8167"
+  },
+  "dosbox": {
+    "source": "https://www.dosbox.com/site_images/favicon.ico",
+    "sha256": "6702124527164d05b558bdbf69da620353c1781464667bb976f0e10ae3e7205f"
+  },
+  "finale": {
+    "source": "https://www.finalemusic.com/wp-content/themes/finale/assets/images/favicons/apple-icon-57x57.png",
+    "sha256": "931c683626f0bec3e2c0ba42ceea2cbec313595e360a765cbc76a57a9d7546c3"
+  },
+  "flatcam": {
+    "source": "https://www.flatcam.org/static/images/flatcam_icon16.png",
+    "sha256": "e11a5544d31a1cd2a884844a821c3f35a49657d2ee9dd072f5ee21ba81288cb7"
+  },
+  "fpc": {
+    "source": "https://www.freepascal.org/favicon.ico",
+    "sha256": "682aaf3a276c782038552bace429449c02b54fcfcc0ec4b3fb4016f7b3156bc2"
+  },
+  "ghc": {
+    "source": "https://raw.githubusercontent.com/ghc/ghc/master/distrib/hsicon.ico",
+    "sha256": "b87760ef19ea782b46f96d794e8ee7267e8aae8c55b6c77cc2db108f3b895bc1"
+  },
+  "glyphs": {
+    "source": "https://glyphsapp.com/assets/img/favicons/apple-touch-icon.png",
+    "sha256": "d3e1ca18397ec9a09966be0c8ddf0a556f3029bd8d52a7ec67b45b52e5dc835e"
+  },
+  "grandperspective": {
+    "source": "https://grandperspectiv.sourceforge.net/favicon.ico",
+    "sha256": "5c775bde708021e2cc95e55fd7f67258da44d6c7621962fac9ca2dc5a13947e6"
+  },
+  "ia-writer": {
+    "source": "https://static.ia.net/favicon-180.png",
+    "sha256": "be2b8bde5556e055cf3463ad0b75387b05754ef2cbf2b6e126d144f5742f1b0f"
+  },
+  "kicad": {
+    "source": "https://www.kicad.org/apple-touch-icon-180x180.png",
+    "sha256": "19aafcbbf63df9b8b6ebc12b996511aed3423d0f64304640948948577d9ec232"
+  },
+  "libev": {
+    "source": "http://software.schmorp.de/favicon.ico",
+    "sha256": "947f3fca6832482cb6139d6b7672a8421e2792ba823d3bd4e1f27030279ef92a"
+  },
+  "libusb-1.0": {
+    "source": "https://libusb.info/favicon.ico",
+    "sha256": "fef6ae06eba0003c5c579cee8173aac23a2b5211ce232d85ecc9a6a22b3b9b8e"
+  },
+  "libvpx": {
+    "source": "https://www.webmproject.org/media/images/webm-48px.png",
+    "sha256": "81b5715b651b50a8c3b273240ed2e719d91bd9e3fa3b437fd67f748106065ebc"
+  },
+  "mawk": {
+    "source": "https://invisible-island.net/mawk/images/mawk48.ico",
+    "sha256": "2e05e809749474a6228c77aa54652b234081c2f34911ef42919ee9edabeea5a1"
+  },
+  "ncdu": {
+    "source": "https://dev.yorhel.nl/favicon.ico",
+    "sha256": "73a568e933a023c1327b57a0f7c051e1a97932443f4a3af88b799ba571c59047"
+  },
+  "openbox": {
+    "source": "http://openbox.org/assets/images/Openbox-72.png",
+    "sha256": "96093aba1ec4031f0333c898872bf9fe5e4cd71da479068a6d7c8d621ee195ce"
+  },
+  "openntpd": {
+    "source": "http://www.openntpd.org/favicon.ico",
+    "sha256": "b4161d3967487dcf8d6735f567279d9880663a7c7e379e36b58e748a9dbdc2b9"
+  },
+  "opensearch": {
+    "source": "https://opensearch.org/wp-content/uploads/2024/11/cropped-favicon-180x180.webp",
+    "sha256": "e1bd0c6636c06750c0fa8c427fb699fcb4a045fe56e6673d2feaa87723234839"
+  },
+  "pata-tracker": {
+    "source": "https://img.itch.zone/aW1nLzMxMzA0NTYucG5n/32x32%23/tCoT6s.png",
+    "sha256": "0f9d28678f24d9fb8bfec6d09fad0ce14538ebdc0d25b7272f3dc943551dcd1d"
+  },
+  "pixinsight": {
+    "source": "https://pixinsight.com/favicon.ico",
+    "sha256": "bf631b1d735379dcfd457bddd0c3e9552d6fa63af41e92bc37e03709d20313f4"
+  },
+  "robofont": {
+    "source": "https://robofont.com/icons/apple-touch-icon.png",
+    "sha256": "d348b6cd2c07692c747b42978bc0b37b1977d1b6759fc08561f115d683aa5f5c"
+  },
+  "s6": {
+    "source": "https://skarnet.org/favicon.ico",
+    "sha256": "13c39eb12d43e5a23bc1befe2fb0fdb2ffdbf38c32fcc8c3c7f070f119f4b988"
+  },
+  "spatialite": {
+    "source": "https://www.gaia-gis.it/favicon.ico",
+    "sha256": "6b393629998321c24c8cad2c012c1a9a302563996cabaf8a7493cb1698cb04a4"
+  },
+  "stunnel4": {
+    "source": "https://www.stunnel.org/favicon.ico",
+    "sha256": "cf195171680369dfc44b694e9f52ddc19748151c45bfd247ad3fa439b3c06d9e"
+  },
+  "sweet-home-3d": {
+    "source": "https://www.sweethome3d.com/favicon.ico",
+    "sha256": "7c1ffbfd0538e75aa391d598e08353365c17f0c01f69bca61a4fdd12f64bb2e8"
+  },
+  "wave-accessibility": {
+    "source": "https://wave.webaim.org/favicon.ico",
+    "sha256": "bcd6b02fea76d88b257d989278ab4497c324926f90d6810f17f92174292be78b"
+  },
+  "xorg-server": {
+    "source": "https://www.x.org/icon.png",
+    "sha256": "9facc438e876c93afae9af1784dcd96464675cd5d2605a37a87c11aeca0cac4d"
+  },
+  "avenza-maps": {
+    "source": "https://store.avenza.com/cdn/shop/files/android-chrome-512x512.png?crop=center&height=32&v=1616674993&width=32",
+    "sha256": "dbb7042077e3b148c828559fbfe106d546434679ec4707e2111498b98d850bf0"
+  },
+  "claws-mail": {
+    "source": "https://www.claws-mail.org/claws-mail.ico",
+    "sha256": "a2981b5db78ca3b0a4eae892437210bcedc9cbb4e29f305371768882a3ef8870"
+  },
+  "cups-filters": {
+    "source": "https://openprinting.github.io/favicon.ico",
+    "sha256": "3f4b8c5596127d4b00cb964d2d65765c11c47300bc948a3af5153f4e9b560344"
+  },
+  "dawn-science": {
+    "source": "https://dawnsci.org/favicon.ico",
+    "sha256": "5b2407353d961e4464fd0e70f6c1e839432cf49553568ccdf730e74098df965d"
+  },
+  "denemo": {
+    "source": "https://denemo.org/favicon.ico",
+    "sha256": "6bdb369337ac2496761c6f063bffea0aa6a91d4662279c399071a468251f51f0"
+  },
+  "execline": {
+    "source": "https://skarnet.org/favicon.ico",
+    "sha256": "13c39eb12d43e5a23bc1befe2fb0fdb2ffdbf38c32fcc8c3c7f070f119f4b988"
+  },
+  "genius-mathematics": {
+    "source": "https://www.jirka.org/favicon.ico",
+    "sha256": "72da5497facaa8819f9b6735caeab30a0efee796f968c863070defa8c2e369cd"
+  },
+  "gnustep-base": {
+    "source": "https://www.gnustep.org/images/gnustep-favicon.ico",
+    "sha256": "b6fbf5d3444c4f42f15b81af5ffd699673f0599954790d59fef4ec808a38bf3b"
+  },
+  "gnustep-make": {
+    "source": "https://www.gnustep.org/images/gnustep-favicon.ico",
+    "sha256": "b6fbf5d3444c4f42f15b81af5ffd699673f0599954790d59fef4ec808a38bf3b"
+  },
+  "marsedit": {
+    "source": "https://redsweater.com/favicon.ico",
+    "sha256": "ed5160169e19f54b1cbe701c0a69d374899f6ef8d891a2a1aab16dc8adb0766e"
+  },
+  "moosefs": {
+    "source": "https://moosefs.com/assets/moosefs-logo.svg",
+    "sha256": "43fac353043646cfa95faccfe16b1a178fc3a81d390dd62119a9cfbae2d09700"
+  },
+  "multipath-tools": {
+    "source": "http://christophe.varoqui.free.fr/favicon.ico",
+    "sha256": "400f95f1c4371ecedcbb966ec98fd7fdb7c4daa1960497ddffd7a12e0de392a9"
+  },
+  "omegat": {
+    "source": "https://www.omegat.org/apple-touch-icon.png",
+    "sha256": "07a0defbf44eaeff0ff2d31771d2d86897345826f20dd9f324214514b44e8c27"
+  },
+  "reaper-daw": {
+    "source": "https://www.reaper.fm/favicon.ico",
+    "sha256": "94e32df70a5db8526e3420298e3aff93931b30d6f8141c36e9cbd3597225d082"
+  },
+  "remind-calendar": {
+    "source": "https://dianne.skoll.ca/favicon.ico",
+    "sha256": "533a853fa9a312cb45cb6216dbb102feb131aae1f2a5d704e784d10b7233be60"
+  },
+  "staffpad": {
+    "source": "https://irp-cdn.multiscreensite.com/f1d65a7c/dms3rep/multi/SiteIconTablet.png",
+    "sha256": "0b925edf986c7f5b851a8d21fd7ea9ae92e99fe9b0dc99added7703cc3fb3afc"
+  },
+  "tuxpaint": {
+    "source": "https://tuxpaint.org/favicon.ico",
+    "sha256": "2e4ea4859b9d6857e2a6b7228f563e00db43ae13f92a909ba0ec853994f6c869"
+  },
+  "wallops": {
+    "source": "https://jcs.org/favicon.ico",
+    "sha256": "f15e594164419f356394ff4cc02a34e4e7996020dabb039cf66367e4e83933f4"
+  },
+  "wayland-protocols": {
+    "source": "https://wayland.freedesktop.org/favicon.ico",
+    "sha256": "1fbb681fecfa5fc806090a3559a46aa646f1c907779aff108435f881afadd32b"
+  },
+  "xwayland": {
+    "source": "https://www.x.org/icon.png",
+    "sha256": "9facc438e876c93afae9af1784dcd96464675cd5d2605a37a87c11aeca0cac4d"
+  },
+  "hugo": {
+    "source": "https://github.com/gohugoio.png?size=96",
+    "sha256": "e6ca8dcb9e306367238440ead77cae42aa240a9c8b9cb5ec58786d190f0c6cfa"
+  },
+  "github-cli": {
+    "source": "https://github.com/cli.png?size=96",
+    "sha256": "65c31b45be20b576f70d25a9c02b34268614755859561036cf6c145fb861b29d"
+  },
+  "sentry": {
+    "source": "https://github.com/getsentry.png?size=96",
+    "sha256": "0909ff1d71a6cdff43982a66161f779ddfede6f070a3a93104e0a1d53e41a81d"
+  },
+  "trilium": {
+    "source": "https://github.com/triliumnext.png?size=96",
+    "sha256": "4b83609c26449941211e4dd478f7586361a722f1700f58628b2cc6f63ce7a0dd"
+  },
+  "motion": {
+    "source": "https://github.com/motiondivision.png?size=96",
+    "sha256": "ff86f203e80366680edb46413f4be1abfa797473e70017f7f95ff763e9d38b0b"
+  },
+  "rough-js": {
+    "source": "https://github.com/rough-stuff.png?size=96",
+    "sha256": "2e88ca8e6a0a72c8be2a38d7e75afeebfe4eabea6e3664b7e01afbfa62ff0ac8"
+  },
+  "mock-service-worker": {
+    "source": "https://github.com/mswjs.png?size=96",
+    "sha256": "b4082d752aa44c2251f2d18332b78bee871450438f622e2da237fd5309af7809"
+  },
+  "stockfish": {
+    "source": "https://github.com/official-stockfish.png?size=96",
+    "sha256": "7f9c03aa851d60cacd6f01a53e62bef0ead91a225a0f4c598b6b2958e2d83e96"
+  },
+  "rust-analyzer": {
+    "source": "https://raw.githubusercontent.com/rust-lang/rust-analyzer/master/assets/logo-square.svg",
+    "sha256": "00a6824c792cdbfc5fb70af52dfa8992ea0224e8a4f2fed1df3ef3b317834fd8"
+  },
+  "pillow": {
+    "source": "https://github.com/python-pillow.png?size=96",
+    "sha256": "4e645ac9e31da07ff71e7c418d256720044288a755f027dc5d3ef0b7e1fa8d2f"
+  },
+  "element-web": {
+    "source": "https://github.com/element-hq.png?size=96",
+    "sha256": "ea47371d25862b0c6c6745b9c3e77c335f8754978f2e559a82902d4131544d3c"
+  },
+  "pelican": {
+    "source": "https://github.com/getpelican.png?size=96",
+    "sha256": "575bf32c2dca1227e40a04b1adc653fe9e0bbc0ce55270da081e735ec597ab14"
+  },
+  "datafusion": {
+    "source": "https://datafusion.apache.org/_static/favicon.svg",
+    "sha256": "3e7ea5a306e7d62c0a563d2ab2f690acda24ba01dbc06ae965120b6d67540f97"
+  },
+  "osrm": {
+    "source": "https://github.com/project-osrm.png?size=96",
+    "sha256": "7602222eae372c56cf8383489ee19189453ac8202b70afac0fb6036a55b36b7c"
+  },
+  "spotify-pedalboard": {
+    "source": "https://spotify.github.io/pedalboard/_static/favicon.ico",
+    "sha256": "de57d165eca75a989d287f09e720d2b1bca8f417ea1aeb331916d32a65f6a7da"
+  },
+  "kdenlive": {
+    "source": "https://raw.githubusercontent.com/KDE/kdenlive/master/data/pics/kdenlive-logo.png",
+    "sha256": "9debe87d63ff75a190a42c3f6044a7f3a6ff6d7782718515416709dbfecbfc37"
+  },
+  "observable-plot": {
+    "source": "https://github.com/observablehq.png?size=96",
+    "sha256": "2d59b9dbdbd5fe8f1db484a7e5d9b266ab07a9984b8594452d67d936be368fe6"
+  },
+  "bambu-studio": {
+    "source": "https://github.com/bambulab.png?size=96",
+    "sha256": "8690b946d3349ff5ef6203ff852bf49dbc6324c68c75beaa437092bacff2febe"
+  },
+  "observable-framework": {
+    "source": "https://github.com/observablehq.png?size=96",
+    "sha256": "2d59b9dbdbd5fe8f1db484a7e5d9b266ab07a9984b8594452d67d936be368fe6"
+  },
+  "tcpdump": {
+    "source": "https://github.com/the-tcpdump-group.png?size=96",
+    "sha256": "5734b3c840f0ab36d345a51c1c8880735f45ed4196415ce682d5bbfc970494eb"
+  },
+  "opencascade-technology": {
+    "source": "https://github.com/open-cascade-sas.png?size=96",
+    "sha256": "4bb1a63c8ecb2dd0efb846123eb0eac437e53073e5aabcbd6635d110ff9155e0"
+  },
+  "gobblin": {
+    "source": "https://gobblin.apache.org/assets/images/favicon.png",
+    "sha256": "91f049097b3eda731317a036f105207f59cf53646eebee5fb40775fd72409129"
+  },
+  "zarr-python": {
+    "source": "https://github.com/zarr-developers.png?size=96",
+    "sha256": "2f9ac3a272644d38b35ad1c90f789900ada53d23d60f4fba0e6d9ea63f971f10"
+  },
+  "eez-studio": {
+    "source": "https://github.com/eez-open.png?size=96",
+    "sha256": "c1228294ef0a1b6273bae3dfd95978998ba92be8cdf6f6a399ceb3c36e5d79e2"
+  },
+  "birdnet-analyzer": {
+    "source": "https://github.com/birdnet-team.png?size=96",
+    "sha256": "7e160217ff14a18e5ada4629e8ac057812238a93ac18e015b7fd187817cdfc99"
+  },
+  "spotify-voyager": {
+    "source": "https://spotify.github.io/voyager/python/_static/favicon.ico",
+    "sha256": "85fb2a687df1c4edf4b55f743a716fe342339e1a480473b8562798f32dcd527b"
+  },
+  "graphite-carbon": {
+    "source": "https://github.com/graphite-project.png?size=96",
+    "sha256": "47278007c710f12d60490f6addee8f2f854b221442a8493ae9f3e92937d112cd"
+  },
+  "geos": {
+    "source": "https://github.com/libgeos.png?size=96",
+    "sha256": "80bc7d941095ce7a8340072a6e4f3049b4de1e863ddbcd31bb3f169aed0509e8"
+  },
+  "libyaml": {
+    "source": "https://github.com/yaml.png?size=96",
+    "sha256": "f213be1e2aec9b5de73c51aa095644bd68887dc04137c33a71e6e9a2f7d22c74"
+  },
+  "xeus": {
+    "source": "https://github.com/jupyter-xeus.png?size=96",
+    "sha256": "0a192071c3fe1aa3f06a05415967061cbee00e982373dbd7ebfa936c17bbeaea"
+  },
+  "libseccomp": {
+    "source": "https://github.com/seccomp.png?size=96",
+    "sha256": "c77e83c0391921aec0b0a49c291b4b58a0a4bfa626f3a78e7e9b2f10a4e2d30b"
+  },
+  "alloy-analyzer": {
+    "source": "https://github.com/alloytools.png?size=96",
+    "sha256": "bf466d57f14059010a27bec5c3850fe1f3c1252e198cfe0e5652c022bc33d927"
+  },
+  "wick-editor": {
+    "source": "https://github.com/wicklets.png?size=96",
+    "sha256": "8b1e708af8e4ab3db2839d80caae17ed9146a83f76240dae56b9de31d735079e"
+  },
+  "godot-xr-tools": {
+    "source": "https://github.com/godotvr.png?size=96",
+    "sha256": "93bd55c41482735763b8bc042902d75de7ec68e6420ddbae2b7dd1c9fa791ec9"
+  },
+  "fontbakery": {
+    "source": "https://raw.githubusercontent.com/fonttools/fontbakery/main/Lib/fontbakery/data/fontbakery-logo.svg",
+    "sha256": "cfd0354afa2d144df7f08c36e450d34d2c467bc51d4470af2b4306925a11b638"
+  },
+  "wcurl": {
+    "source": "https://github.com/curl.png?size=96",
+    "sha256": "cf87e780380cf2bf6d2bc065054cb63353e0c5536f97845cd0eaa7f389f9cedd"
+  },
+  "ipycytoscape": {
+    "source": "https://github.com/cytoscape.png?size=96",
+    "sha256": "ac44fcb1a2f2f2f62f3e30c21a207f7318ac73cccd8206fcf03a4b3001e90458"
+  },
+  "p11-kit": {
+    "source": "https://github.com/p11-glue.png?size=96",
+    "sha256": "7b63063251ce43055baabcad1b81bbade2d1419e9e6609354d438b0c068be370"
+  },
+  "kde-marble": {
+    "source": "https://raw.githubusercontent.com/KDE/marble/master/data/svg/marble-icon.png",
+    "sha256": "cff2e0194dd4e8b2521320c1da089cf3977ed0ec4382ef357549d64a5b7dd60c"
+  },
+  "gnome-music": {
+    "source": "https://raw.githubusercontent.com/GNOME/gnome-music/main/data/icons/hicolor/scalable/apps/org.gnome.Music.svg",
+    "sha256": "3454a2af55ff68598d4765fdb5fb648d514d7ddfafde8ffd2561339f6322eae1"
+  },
+  "ark-jl": {
+    "source": "https://github.com/ark-ecs.png?size=96",
+    "sha256": "9390ee3d4c458f831a5554f04ba8dc4be339ac368afd4093571ff02c46b26e77"
+  },
+  "kde-itinerary": {
+    "source": "https://raw.githubusercontent.com/kde/itinerary/master/src/app/sc-apps-org.kde.itinerary.svg",
+    "sha256": "c58fbf862b0cd8f9ae7569eae1365814374383f90ca83f496088e606289731f4"
+  },
+  "osm2pgsql-themepark": {
+    "source": "https://github.com/osm2pgsql-dev.png?size=96",
+    "sha256": "025a36167a564ccb89f1c76b1e34fa405177ce1162674507d3e0b67bbb24f735"
+  },
+  "gnome-contacts": {
+    "source": "https://raw.githubusercontent.com/gnome/gnome-contacts/master/data/icons/hicolor/scalable/apps/org.gnome.Contacts.svg",
+    "sha256": "b15caad3128a32b1e02999902d56e072e72a8fbbfbb2d3d64b20a592c71222b3"
+  },
+  "gnome-decibels": {
+    "source": "https://raw.githubusercontent.com/GNOME/decibels/main/data/icons/hicolor/scalable/apps/org.gnome.Decibels.svg",
+    "sha256": "07e7fc4effa73552e66e022546ae2decf5e7e5a13b9426466e3db3fe2bd4fa2b"
+  },
+  "paddleocr": {
+    "source": "https://github.com/paddlepaddle.png?size=96",
+    "sha256": "61a3440d97072e8c6889af88a6b1b438a84426b5de1f20a760f54f3858c876b4"
+  },
+  "fzf": {
+    "source": "https://junegunn.github.io/favicon.ico",
+    "sha256": "2440be78a48ad601106bac0d5833229ed6f97b76222db3522fc27cba743c6b6f"
+  },
+  "reveal-js": {
+    "source": "https://revealjs.com/images/favicon.svg",
+    "sha256": "5171eb0afd52b8f975fcd84524f04e9696a8cb759fa4f90927ef0742a16b8d84"
+  },
+  "protobuf": {
+    "source": "https://protobuf.dev/favicons/apple-touch-icon-180x180.png",
+    "sha256": "4e3e2f213c04ffe32d9b3fc94492e74caf42e5dc81f142172ddd9d7d9a4b6dab"
+  },
+  "rich": {
+    "source": "https://github.com/textualize.png?size=96",
+    "sha256": "6f41117577547e8e5d1ba12969ffa898af1bb8457c783f708d7166fc058dcf36"
+  },
+  "joplin": {
+    "source": "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/LinuxIcons/256x256.png",
+    "sha256": "f0c477be1226e28969815997f654720180682862eb35e45ef5159fbe17949859"
+  },
+  "python-requests": {
+    "source": "https://raw.githubusercontent.com/psf/requests/main/ext/requests-logo.svg",
+    "sha256": "b1e7fd86516c1e925191a41ee1efdb2489654548c7756881c311f50b79233af0"
+  },
+  "pdf-js": {
+    "source": "https://raw.githubusercontent.com/mozilla/pdf.js/master/extensions/chromium/icon128.png",
+    "sha256": "ed7c5542a0fea90c87cfda38f349423c87167733a19b354ea05d7c9bdc36a414"
+  },
+  "losslesscut": {
+    "source": "https://raw.githubusercontent.com/mifi/lossless-cut/master/src/renderer/src/icon.svg",
+    "sha256": "d3d3da3f403ce1b9f846ae2a38a8fe9938fc458024352a9741b59a920eefacf9"
+  },
+  "croc": {
+    "source": "https://raw.githubusercontent.com/schollz/croc/main/web/public/branding/croc-head-favicon-256.png",
+    "sha256": "f99c482947a5984a040c7e191a68f51b3dfd744e73ac61dd894693372d830bea"
+  },
+  "tesseract-js": {
+    "source": "https://github.com/naptha.png?size=96",
+    "sha256": "e041ab173dd7ec148753bf36e366f54d0fdf9615d136a205d226c9865f480704"
+  },
+  "just": {
+    "source": "https://raw.githubusercontent.com/casey/just/master/etc/icon.png",
+    "sha256": "6093ce84720bda02b7dc4d16faa171ea216ef4e120715ab1269ed5e2865e6e1f"
+  },
+  "stb-image": {
+    "source": "https://nothings.org/favicon.ico",
+    "sha256": "8f837b0efa7172b85459acd02c1431d1e63f038f73e40a5ef892b470c4910f6a"
+  },
+  "glances": {
+    "source": "https://nicolargo.github.io/glances/favicon.ico",
+    "sha256": "226905c9ff571f8391f0eb227f8d6e9c13f18db6facd574f2f8964de0accb8e0"
+  },
+  "easyocr": {
+    "source": "https://www.jaided.ai/static/img/favicon.svg",
+    "sha256": "cf9b08ff003b1dceaa4370a283f2390dee2cd6be9db7a0f72d35adb4ca274530"
+  },
+  "react-spring": {
+    "source": "https://github.com/pmndrs.png?size=96",
+    "sha256": "c505ebb2afb820a8cf27f2be6c30ee4d2be3be2b564729adfcf7cb38052b285d"
+  },
+  "label-studio": {
+    "source": "https://github.com/humansignal.png?size=96",
+    "sha256": "d646560dcf27868318cfd5af5a7dcb72b1816dfc8a32bc3d82e9dd8a06cd00d3"
+  },
+  "backbone-js": {
+    "source": "https://raw.githubusercontent.com/jashkenas/backbone/master/favicon.ico",
+    "sha256": "97613026e116f54c5f1811335b9ba84b0a6132d0f95c66ca0e71a02dfa1af710"
+  },
+  "ace-editor": {
+    "source": "https://github.com/ajaxorg.png?size=96",
+    "sha256": "c4e8ce996fe9ecf1e25fefcc8ed576497ae8e8384404651be34b6c8219709a7a"
+  },
+  "calibre": {
+    "source": "https://raw.githubusercontent.com/kovidgoyal/calibre/master/imgsrc/calibre.svg",
+    "sha256": "b876a5790062dcf51a8955ef3af985076bb02996a6fae226ef3a66143f9bef8b"
+  },
+  "difftastic": {
+    "source": "https://raw.githubusercontent.com/Wilfred/difftastic/master/img/logo.png",
+    "sha256": "6c8ccbef399932619f490671057241362b4a3d9721a3d7883e475fdea8b2c11a"
+  },
+  "squoosh": {
+    "source": "https://raw.githubusercontent.com/GoogleChromeLabs/squoosh/dev/icon-large-maskable.png",
+    "sha256": "ace70abed2638a1fe48b81b9a742c1bf241475b2ffa6b37eea9da63839775e71"
+  },
+  "p5-js": {
+    "source": "https://github.com/processing.png?size=96",
+    "sha256": "351f8d685ad2b41f59415d1ee1e21fd1d30efaeec232deac1d36ed78dee73a97"
+  },
+  "vlc": {
+    "source": "https://github.com/videolan.png?size=96",
+    "sha256": "082869dfbc51a421b74f180e98a1f047e580fb454090cc9b28a815dfb47b38d6"
+  },
+  "typer": {
+    "source": "https://typer.tiangolo.com/img/favicon.png",
+    "sha256": "a183e323b1571a27646fb73bb5b3715a30a3edbafcc5b41046a04feeab947cbf"
+  },
+  "doom-engine": {
+    "source": "https://github.com/id-software.png?size=96",
+    "sha256": "c3824f844a02ad08180d1c7d21c8a11886ed4042f8857149778003798ca2bf4f"
+  },
+  "mujoco": {
+    "source": "https://raw.githubusercontent.com/google-deepmind/mujoco/main/studio/favicon.ico",
+    "sha256": "2ab3742c322afc8ed7c137c0c04f8c36ee6f9e7df3de899a0f4769d8ccb8f9a0"
+  },
+  "click-python": {
+    "source": "https://click.palletsprojects.com/en/stable/_static/click-icon.svg",
+    "sha256": "20c9f54b71a2958e8391b7db36b509fa1b90fd77536f6dcd5bf5a8a21a84cae8"
+  },
+  "autojump": {
+    "source": "https://raw.githubusercontent.com/wting/autojump/master/bin/icon.png",
+    "sha256": "c52c813a8715780b6cd90fe93058f54707863c641f4d544d6f852bd71bb58b5b"
+  },
+  "lynis": {
+    "source": "https://github.com/cisofy.png?size=96",
+    "sha256": "d3cefd696a386af1251a9591c78c53b0556884826a2b78c62fd3dd9369737ca0"
+  },
+  "beets": {
+    "source": "https://github.com/beetbox.png?size=96",
+    "sha256": "5ea5fd5f8e3de47d84b46cd8fef890f4a317b9622f2c9fbaa27263f6a5dc7e57"
+  },
+  "zigbee2mqtt": {
+    "source": "https://raw.githubusercontent.com/Koenkk/zigbee2mqtt/master/images/logo.png",
+    "sha256": "b7ec8e2d5393dd9383a7f987500bbc0c4bbbc375abf90a2e707eec3a80c272a1"
+  },
+  "shotcut": {
+    "source": "https://github.com/mltframework.png?size=96",
+    "sha256": "9d89bd17ee087c3d428d44044d17c8dd2b0ac5183f7f853416c157c0a833036e"
+  },
+  "seafile": {
+    "source": "https://github.com/haiwen.png?size=96",
+    "sha256": "a40b857f5ef12e7918a556a2be50a9059d2bcde71afe45abf61ce5b726924672"
+  },
+  "audiobookshelf": {
+    "source": "https://raw.githubusercontent.com/advplyr/audiobookshelf/master/client/static/icon.svg",
+    "sha256": "560baf46422e3ff516d249b449bd331d6b257f1099a130150e10845a8c922a69"
+  },
+  "notesnook": {
+    "source": "https://github.com/streetwriters.png?size=96",
+    "sha256": "8ed54fa38016dc272fef501bf99694132b33e09f60c5eb2d067cb9ab1e90457f"
+  },
+  "litestream": {
+    "source": "https://litestream.io/apple-touch-icon.png",
+    "sha256": "b8f56cd96728207c2ff229ca274342a990ed237fd7544626d8e02b71a31c62b3"
+  },
+  "seaborn": {
+    "source": "https://seaborn.pydata.org/_static/favicon.ico",
+    "sha256": "4119a72acdbc37b698de14119e597e65af58af739df54d6ac43401e98e9294f7"
+  },
+  "cropperjs": {
+    "source": "https://fengyuanchen.github.io/cropperjs/apple-touch-icon.png",
+    "sha256": "9543cddc381061135908e4eecf2695ebf56203b969723c74dc00aa1a5aa7beda"
+  },
+  "liteparse": {
+    "source": "https://developers.llamaindex.ai/apple-touch-icon.png",
+    "sha256": "fcb1758f300834f89d72304df2ea95fb5993f7a6f4e760543137283310df8cec"
+  },
+  "papaparse": {
+    "source": "https://www.papaparse.com/favicon.ico",
+    "sha256": "778ab581419bf64132fb8c7c8ce22784e6c3e78e940893f275df9274b684bce1"
+  },
+  "tig": {
+    "source": "https://jonas.github.io/tig/gitbook/images/apple-touch-icon-precomposed-152.png",
+    "sha256": "c7ede64d6cd55a426f4a0802049ec0c801a1e39fcc68b92b11d876f10f78b0e5"
+  },
+  "meshroom": {
+    "source": "https://github.com/alicevision.png?size=96",
+    "sha256": "23c706e62229719c06ef5617d084a12f4d1d32a2b7f8ea65e991d7a533f1a025"
+  },
+  "tiled": {
+    "source": "https://github.com/mapeditor.png?size=96",
+    "sha256": "81310e0e6b71a8154b9d7290d78e977af089ad97b740475e5270e09f188846b6"
+  },
+  "datasette": {
+    "source": "https://raw.githubusercontent.com/simonw/datasette/main/datasette/static/favicon.png",
+    "sha256": "c16341c6747375965bb9005cbf7d7a1c510e227ae14444e01ac40eae14f7f1a8"
+  },
+  "pixelorama": {
+    "source": "https://github.com/orama-interactive.png?size=96",
+    "sha256": "dcdaeab2e84e495509f24f4539e360dd3795bf0f7e444cf75898d71eb96796ff"
+  },
+  "mailpit": {
+    "source": "https://raw.githubusercontent.com/axllent/mailpit/develop/server/ui/favicon.svg",
+    "sha256": "ab2ea754a8cb999d136fe0cdf0185272591c035d9c5871ee31b3dfe8510e0bce"
+  },
+  "netnewswire": {
+    "source": "https://github.com/ranchero-software.png?size=96",
+    "sha256": "3df51ce6f37bd1cfa774351eb185a5dc8dd08f978935f1645ce461c96335f7f8"
+  },
+  "box2d": {
+    "source": "https://box2d.org/apple-touch-icon.png",
+    "sha256": "32f55de3e7024ce8e239d3867c3b7c6850b8a19dbeecb169253012b4fa81e5c7"
+  },
+  "sokol": {
+    "source": "https://raw.githubusercontent.com/floooh/sokol/master/assets/logo_s_large.png",
+    "sha256": "e4389503e60384adf0ad545564167b763c97fda5dcc9c18f70f4b2307bc7507e"
+  },
+  "pencil-project": {
+    "source": "https://github.com/evolus.png?size=96",
+    "sha256": "b7fa0e284af2ce6b4f18b5fcf452b6f27d76d6916d2d955286cde668de4047c2"
+  },
+  "drawio": {
+    "source": "https://github.com/jgraph.png?size=96",
+    "sha256": "c27e1ee633655f2e8a106fd26a31dd7c8fec5c7d96c093248d87c473dd28c099"
+  },
+  "prusaslicer": {
+    "source": "https://github.com/prusa3d.png?size=96",
+    "sha256": "00cd1d32abdc92b3022dec101586295bbc03d6b0fc0fce6c09d953970c0cf23b"
+  },
+  "visidata": {
+    "source": "https://raw.githubusercontent.com/saulpw/visidata/develop/dev/vdlogo.svg",
+    "sha256": "7d7694aafc0cf7875bdb081a36595dfae054a9ce59a942df9a8a9682a6863bb0"
+  },
+  "foliate": {
+    "source": "https://johnfactotum.github.io/foliate/favicon.ico",
+    "sha256": "b7024cdaf094b99f692c9e35de44a1240a3dd0c919519acbd0f3903cb4d1f71d"
+  },
+  "flecs": {
+    "source": "https://www.flecs.dev/explorer/img/flecs_logo.png",
+    "sha256": "a15253a5f29a88b2c8c6241881987b1b1f5b60334cbb9f1bc1b4f680dacdc067"
+  },
+  "birdfont": {
+    "source": "https://raw.githubusercontent.com/johanmattssonm/birdfont/HEAD/resources/linux/birdfont_window_icon.png",
+    "sha256": "8c96435a18f3b3144095d745b5ab7f7770af8963a761d4773ca8c19aa0e670f7"
+  },
+  "lazpaint": {
+    "source": "https://raw.githubusercontent.com/bgrabitmap/lazpaint/HEAD/resources/icon/128x128.png",
+    "sha256": "2e65fa372ca47c0344915f05617fa9c54a2824a5d02bd2411044935d8832aee0"
+  },
+  "wavetracker": {
+    "source": "https://raw.githubusercontent.com/squiggythings/wavetracker/HEAD/WaveTracker/Icon.ico",
+    "sha256": "1ec5a9df92f2c881de1a6c287f362d33cfbfeb95cfa4f5098ee43af7b43ec07c"
+  },
+  "ob-xf": {
+    "source": "https://raw.githubusercontent.com/surge-synthesizer/ob-xf/HEAD/assets/binary/icon.svg",
+    "sha256": "23dd9993181bccb926d058c0c3ef7049a1f3196dd069e24303278743db600deb"
+  },
+  "fugashi": {
+    "source": "https://raw.githubusercontent.com/polm/fugashi/main/fugashi.png",
+    "sha256": "93aced92813efb62a3cc821fd27cc5763b9adb9da54c1a281162f5ec4435b2c0"
+  },
+  "unpaywall-extension": {
+    "source": "https://raw.githubusercontent.com/ourresearch/unpaywall-extension/HEAD/extension/img/icon-128.png",
+    "sha256": "4aa943a642f9433762274cc91fc3549943a86ea28ce01ccd2ed3f3d51ddf9a22"
+  },
+  "xschem": {
+    "source": "https://raw.githubusercontent.com/stefanschippers/xschem/HEAD/XSchemWin/XSchemWix/xschem_icon.ico",
+    "sha256": "b11fe197d36e6cfe0e776897bd7cca403ac557af4f6e1939644fe1c206ef66c4"
+  },
+  "curtail": {
+    "source": "https://raw.githubusercontent.com/huluti/curtail/HEAD/data/icons/hicolor/scalable/apps/com.github.huluti.Curtail.svg",
+    "sha256": "2f919cd4055e7abdf019ec4d4db0d3aeb80c0acfbabc1c2f5939dde504624bc1"
+  },
+  "vulkan-tools": {
+    "source": "https://raw.githubusercontent.com/khronosgroup/vulkan-tools/HEAD/vulkaninfo/iOS/vulkaninfo/Assets.xcassets/AppIcon.appiconset/VulkanAppLogo1024.png",
+    "sha256": "df6732f01bcc485db603ada4df67ad075f0665e41bbb5b5d50102f3380d39470"
+  },
+  "convertwithmoss": {
+    "source": "https://raw.githubusercontent.com/git-moss/convertwithmoss/HEAD/icons/convertwithmoss.png",
+    "sha256": "99312a1a08de89faafc6b1a765b2c3a0c2d78bc95025d66c7519f97bd0f23f0c"
+  },
+  "xeus-python": {
+    "source": "https://raw.githubusercontent.com/jupyter-xeus/xeus-python/HEAD/share/jupyter/kernels/xpython-raw/logo-64x64.png",
+    "sha256": "e3b7a9abc771afd18a6b7ac7e067ddc1c0d412adae7b2980f14ea8389e15e431"
+  },
+  "vespucci": {
+    "source": "https://raw.githubusercontent.com/marcuswolschon/osmeditor4android/HEAD/documentation/docs/vespucci_logo_small.png",
+    "sha256": "a6c81562a7cab53a9c510f4580046b7a4f01f23e2ff84ec723a2e89addbd768d"
+  },
+  "dhcpcd": {
+    "source": "https://github.com/networkconfiguration.png?size=96",
+    "sha256": "4f212b31cf50806c9de2901425111b6811ee99ede66fb4da766be5763ab5c71a"
+  },
+  "hdrview": {
+    "source": "https://raw.githubusercontent.com/wkjarosz/hdrview/HEAD/assets/app_settings/icon-256.png",
+    "sha256": "a5ae57b84be26af1ec277a156df700eda5af2966e84ca14909de7607dcd65813"
+  },
+  "suntimes": {
+    "source": "https://raw.githubusercontent.com/forrestguice/suntimeswidget/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "995bae1106097f5565ae6efd569be1af5bd21e5592df5498b8692a4ae93ac0c2"
+  },
+  "elektroid": {
+    "source": "https://raw.githubusercontent.com/dagargo/elektroid/HEAD/docs/images/logo.png",
+    "sha256": "168389ce4a6045d39b0d537a395bbf6e1e9160a041aaf71dc00275f636cc9cb7"
+  },
+  "quickdic": {
+    "source": "https://raw.githubusercontent.com/rdoeffinger/dictionary/HEAD/images/icon.png",
+    "sha256": "43143088d4bd462d87e6d52abd6e449d3495e0d88adcc229b98c545df83cc0ba"
+  },
+  "dia": {
+    "source": "https://raw.githubusercontent.com/gnome/dia/HEAD/logo.png",
+    "sha256": "fddbdde2d97bd6a2c24fd9ff6378231bedbfad59883a24660de354b1a0896d70"
+  },
+  "qctools": {
+    "source": "https://raw.githubusercontent.com/bavc/qctools/HEAD/Source/Resource/Logo.ico",
+    "sha256": "edad8882a63d75d0fad26baaf4a2207f683e2931c06760a6b46bafa16fbf5aec"
+  },
+  "elisa-music": {
+    "source": "https://raw.githubusercontent.com/kde/elisa/HEAD/icons/128-apps-elisa.png",
+    "sha256": "c53fa487d8d8765a51d7bf349141f4860cfb0aa8eb40d061fc0eca7c45d29141"
+  },
+  "photoflow": {
+    "source": "https://raw.githubusercontent.com/aferrero2707/photoflow/HEAD/data/pixmaps/phf_logo_128x128.ico",
+    "sha256": "359e09ed9036bb4732a597fce6619a3dd8a145a3077e5836cc21771b61ca0e35"
+  },
+  "simulide": {
+    "source": "https://raw.githubusercontent.com/arcachofo/simulide-dev/HEAD/resources/icons/simulide.png",
+    "sha256": "0dd02fe83504f02a67b187f9becd0a75227bccac170d79d9ba8f1c5e00baa0ca"
+  },
+  "rota-bend-gravity": {
+    "source": "https://raw.githubusercontent.com/harmonyhoney/rota/HEAD/icon.png",
+    "sha256": "2c160bfdb8d0423b958083202dc7b58d499cbef22f28d2a58626884378ce9b7f"
+  },
+  "pdvega": {
+    "source": "https://raw.githubusercontent.com/altair-viz/pdvega/HEAD/doc/_static/favicon.ico",
+    "sha256": "c5486cf1197f38975c29305710a4992c2e8d9754f889bb40dd020f0c5140b986"
+  },
+  "gourmet-recipe-manager": {
+    "source": "https://raw.githubusercontent.com/thinkle/gourmet/HEAD/gourmet/data/icons/scalable/apps/gourmet.svg",
+    "sha256": "cc778691816fc4e3112d4210a434b9cd74c14d9c72f4bff8abc1dc73d191d9ed"
+  },
+  "merkaartor": {
+    "source": "https://raw.githubusercontent.com/openstreetmap/merkaartor/HEAD/Icons/128x128/merkaartor.png",
+    "sha256": "40af8ac9d56613ffffb6162926211ea88e6ffc403edf1b8973e8914253ea6ff0"
+  },
+  "fontview-google": {
+    "source": "https://raw.githubusercontent.com/davelab6/fontview/HEAD/src/fontview/mac/app.iconset/icon_512x512@2x.png",
+    "sha256": "13e6f0a5a8f10986785bfe94e837ae625f0dbacbcf02b69e301d0ef88f5e663b"
+  },
+  "sprinklers-pi": {
+    "source": "https://raw.githubusercontent.com/rszimm/sprinklers_pi/HEAD/web/apple-touch-icon.png",
+    "sha256": "4eeb455279f62951aab1867cc709942e87ea73ed853e378175d010d49b0a0090"
+  },
+  "open-data-editor": {
+    "source": "https://raw.githubusercontent.com/okfn/opendataeditor/HEAD/packaging/linux/icon.svg",
+    "sha256": "0d522411c69229c2e5c041ec749667b98a797c295a67cf9febe0b9bb4849a2e6"
+  },
+  "filelight": {
+    "source": "https://raw.githubusercontent.com/kde/filelight/HEAD/logo.png",
+    "sha256": "aba3c1267fe7d07d8748feae76bcd40e486b9e8a962a9a808e3e4ae4f73ac93a"
+  },
+  "podium-podcasts": {
+    "source": "https://raw.githubusercontent.com/aimok04/podium/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "2addafebb0abe2818e4b2707645c23b96b1eebbca7bc917d001de6766979b73a"
+  },
+  "avogadro-2": {
+    "source": "https://raw.githubusercontent.com/openchemistry/avogadroapp/HEAD/avogadro/icons/avogadro2_128.png",
+    "sha256": "bda365c8fbf48d33fe3241376db97a52599f47c93b8923266ebd0ca284e925fe"
+  },
+  "landscapemetrics": {
+    "source": "https://raw.githubusercontent.com/r-spatialecology/landscapemetrics/HEAD/man/figures/logo.png",
+    "sha256": "c9d60037449407116009912a7d26c1d62277bf7239d76065c2bca79d4f41ae19"
+  },
+  "gmic": {
+    "source": "https://raw.githubusercontent.com/greyclab/gmic/HEAD/html/favicon.png",
+    "sha256": "74b38caf66ab6978f169b9aeb56d067f9a19ee9c9e868ea4e57b5f7019259a55"
+  },
+  "shinestacker": {
+    "source": "https://raw.githubusercontent.com/lucalista/shinestacker/HEAD/src/shinestacker/gui/ico/shinestacker.png",
+    "sha256": "5726c663e9e283ffb0316f20fee2261b1458bdc9e5b567005443d25fa0195073"
+  },
+  "vrecord": {
+    "source": "https://raw.githubusercontent.com/amiaopensource/vrecord/HEAD/Resources/vrecord_logo.png",
+    "sha256": "dbeb6f9699d6af934077159a583f52ec172f7581757b6610d575f6c0199ca654"
+  },
+  "qtcam": {
+    "source": "https://raw.githubusercontent.com/econsysqtcam/qtcam/HEAD/src/qml/qtcam/icon/images/icon.jpg",
+    "sha256": "3bb9df43897a2dc8a92541ef5ada538da0871363087d2156a45e51ada591c01f"
+  },
+  "pango": {
+    "source": "https://raw.githubusercontent.com/gnome/pango/HEAD/utils/viewer-cocoa-icon.png",
+    "sha256": "ba1b98525dc725bd7985cde51e5ea5982ae8e4573cd7746ecdb8ccc3de60a726"
+  },
+  "rapid-photo-downloader": {
+    "source": "https://raw.githubusercontent.com/damonlynch/rapid-photo-downloader/HEAD/data/icons/128x128/apps/rapid-photo-downloader.png",
+    "sha256": "43a411439178e9ecda3290fc847e5521227355e5039c4d58abbca3875518f6ac"
+  },
+  "dabblecad": {
+    "source": "https://raw.githubusercontent.com/djmcnewgent/dabblecad/HEAD/build/icon.png",
+    "sha256": "3f14b8fbfc07b680fbeff94ce176d8f0af154af2296371cef1b4810eccdf7cd9"
+  },
+  "localwriter": {
+    "source": "https://raw.githubusercontent.com/balisujohn/localwriter/HEAD/assets/logo.png",
+    "sha256": "4ac287e9f51fc67703e5e04e6436b2dd747c0dd1d13741d0316e83bd7ff9063b"
+  },
+  "rgbif": {
+    "source": "https://raw.githubusercontent.com/ropensci/rgbif/HEAD/man/figures/logo.png",
+    "sha256": "b0276979342bff7a81d94311b2c48f46ff4491bbfd6e3841758b1a655faf832f"
+  },
+  "speedcrunch": {
+    "source": "https://raw.githubusercontent.com/heldercorreia/speedcrunch/HEAD/gfx/icons/128x128/org.speedcrunch.SpeedCrunch.png",
+    "sha256": "1c2f50285793762344fcc38a7685d18aee01d6358811822cffe60287523ae53d"
+  },
+  "gwenview": {
+    "source": "https://raw.githubusercontent.com/kde/gwenview/HEAD/logo.png",
+    "sha256": "08e3935818163c4a6abf4c10084a118bc3cc5a73ee97a90b84741cf231bb609b"
+  },
+  "sextractor": {
+    "source": "https://github.com/astromatic.png?size=96",
+    "sha256": "8fd7c3d1fd3bf1115676c1d3a532ff2055ca1b83dcdd0e28c1301217030c45b6"
+  },
+  "watgo": {
+    "source": "https://raw.githubusercontent.com/eliben/watgo/HEAD/doc/watgo-logo.png",
+    "sha256": "d9fb59525edcbe219929e2b3db2a2f181b3769df0e9c71051db3a27e757fb1e3"
+  },
+  "anymemo": {
+    "source": "https://raw.githubusercontent.com/helloworld1/anymemo/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "3db773795020cf48f3ccd293656b1eac64ec302f612cdcfceb28fa1d00ac88c8"
+  },
+  "ipyaladin": {
+    "source": "https://cds-astro.github.io/ipyaladin/_static/ipyaladin.ico",
+    "sha256": "69216da6a9d694f96144701c0cd3c3b9d1c26950ee690453f88245cc883a5c1f"
+  },
+  "orca-screen-reader": {
+    "source": "https://raw.githubusercontent.com/gnome/orca/HEAD/help/C/figures/orca-logo.svg",
+    "sha256": "f5f2f26b14d9ad6bb8ebb53cb60aab08a75180e515adb591f18c8da2a7fc5b99"
+  },
+  "umbrello": {
+    "source": "https://raw.githubusercontent.com/kde/umbrello/HEAD/logo.png",
+    "sha256": "ef137cc9aee30e792cac6dadda52dfaa1c420f8b010af1a3e3c526573736eb57"
+  },
+  "usb-descriptor-explorer": {
+    "source": "https://raw.githubusercontent.com/iodn/android-usb-device-info/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "5ce125d4ac9319e2e61174c63e796d3ee388503fe6e9a7a8fbdedf41f5b7b426"
+  },
+  "setshot": {
+    "source": "https://raw.githubusercontent.com/adamengst/setshot-app/HEAD/SetShot/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-256.png",
+    "sha256": "bae17b682e1a1efc7379bd43d0988de52d5c63a3cef3835643be44dde32f9655"
+  },
+  "paleta": {
+    "source": "https://raw.githubusercontent.com/nate-xyz/paleta/HEAD/data/icons/icon.svg",
+    "sha256": "92890378f01a0f6da01e1ff4763d1c6176b6d982208bddb671bc747c50543b9e"
+  },
+  "kolourpaint": {
+    "source": "https://raw.githubusercontent.com/kde/kolourpaint/HEAD/logo.png",
+    "sha256": "fa7a8a6d3ac34187b46744951996dd94bda62e3438b0090444da7d1f457f62b0"
+  },
+  "terminal-finances": {
+    "source": "https://raw.githubusercontent.com/terroo/terminal-finances/HEAD/terminal-finances.png",
+    "sha256": "e5fe86db57a9808c60faa61bab1a747cd0890ea1fee8889f34ae73932138f579"
+  },
+  "spocc": {
+    "source": "https://raw.githubusercontent.com/ropensci/spocc/HEAD/man/figures/logo.png",
+    "sha256": "8652101ee9f70fdcecca2b1cf0dde11b93005cc2f41dcf11dc450f673c501222"
+  },
+  "stellarsolver": {
+    "source": "https://raw.githubusercontent.com/rlancaste/stellarsolver/HEAD/craft-blueprints/QT5/StellarSolverTester/StellarSolverInstallIcon.ico",
+    "sha256": "31cf81af1b62338e9e3adb3130997270128f04ebe1402b2f32f05f251d00bd20"
+  },
+  "projectconverter": {
+    "source": "https://raw.githubusercontent.com/git-moss/projectconverter/HEAD/src/main/resources/de/mossgrabers/projectconverter/images/AppIcon.png",
+    "sha256": "f685004c0c99ea015b532248bfa66fa190f2cc1ba55ac115f008e34242e07c7c"
+  },
+  "cyan-graphics": {
+    "source": "https://raw.githubusercontent.com/rodlie/cyan/HEAD/v3/share/icons/hicolor/128x128/apps/Cyan.png",
+    "sha256": "9cc353f454bffeea1c80f34964b6efa3dbec58f3ce3c7fdb67ed2785e251fa10"
+  },
+  "sfizz-ui": {
+    "source": "https://sfztools.github.io/assets/ico/apple-touch-icon.png",
+    "sha256": "3333a0efc462f30b59fa555b5a304714ed59c57f27f9603ef2e5ba3c71e6ae56"
+  },
+  "git-buildpackage": {
+    "source": "https://raw.githubusercontent.com/agx/git-buildpackage/HEAD/docs/gbp.svg",
+    "sha256": "8f42bc73a18e42ecd237b6c373da760138cdfd9318223e3f82c6e87f6df8414b"
+  },
+  "mdadm": {
+    "source": "https://github.com/md-raid-utilities.png?size=96",
+    "sha256": "6c836b951564e8bb0c45a5776ffd220db9913368e21117f2de10e8a740294538"
+  },
+  "kmail": {
+    "source": "https://raw.githubusercontent.com/kde/kmail/HEAD/logo.png",
+    "sha256": "185985d3f0360a77727e7f0134da2dbe296691446d76ce4956d9cf05d6e5c47e"
+  },
+  "merkuro": {
+    "source": "https://raw.githubusercontent.com/kde/merkuro/HEAD/icons/128-apps-org.kde.merkuro.calendar.png",
+    "sha256": "f1f36612bd0a5548c5e96891cc0316c2820d7a4bb30474de8c5779d7865c8c1b"
+  },
+  "field-tasking-manager": {
+    "source": "https://raw.githubusercontent.com/hotosm/field-tm/HEAD/docs/images/favicon.svg",
+    "sha256": "a6cdb1ecf09af579ece8f949234f7434c45a44e93e81fc9df743cb98f2b9c541"
+  },
+  "libembroidery": {
+    "source": "https://github.com/embroidermodder.png?size=96",
+    "sha256": "c0ddd09520fb71b782c75e6f5224c05a5be779a324e515c63f12e8bb2111f27b"
+  },
+  "synapse-matrix": {
+    "source": "https://raw.githubusercontent.com/element-hq/synapse/develop/docs/favicon.png",
+    "sha256": "3386e599664377ce9b1afb88bf576a94f34d8da2c8ecb1a87ad56a3af1c1f752"
+  },
+  "theo-design-tokens": {
+    "source": "https://raw.githubusercontent.com/salesforce-ux/theo/master/assets/theo.png",
+    "sha256": "6c63884f4c492b824eb5a3ab269ef1556131aad5faa7948f813db11073ded2b8"
+  },
+  "ipyvolume": {
+    "source": "https://raw.githubusercontent.com/widgetti/ipyvolume/HEAD/misc/icon.svg",
+    "sha256": "d9c6c05f787201832d2f77130da306d9fb207b1bcc13bbaca116bcfa733803e4"
+  },
+  "python-sounddevice": {
+    "source": "https://raw.githubusercontent.com/spatialaudio/python-sounddevice/HEAD/doc/favicon.svg",
+    "sha256": "9cf6dd3cb5809e05f8e00242beb32c411e3e88f040eff873e34f20657854c018"
+  },
+  "readlists-jim": {
+    "source": "https://raw.githubusercontent.com/jimniels/readlists/master/src/favicon.ico",
+    "sha256": "f86ff88aabb9b298f6008f7f913b223fddc8725722e22ef58ff57ba318931598"
+  },
+  "xeus-robot": {
+    "source": "https://raw.githubusercontent.com/jupyter-xeus/xeus-robot/main/share/jupyter/kernels/xrobot/logo-64x64.png",
+    "sha256": "68278575914e7ddf8edfdb0588cd127d0e6728ad9ea7f0880a971269c96ea467"
+  },
+  "dropbear": {
+    "source": "https://matt.ucc.asn.au/favicon.ico",
+    "sha256": "604498bdde3ef3efad9f493d5f11d959e2d9f01da6a7e3d2de6bbab406f00c5d"
+  },
+  "frigate": {
+    "source": "https://raw.githubusercontent.com/blakeblackshear/frigate/dev/web/images/branding/favicon.svg",
+    "sha256": "1264f127d8a1a44a306aee34a76d58d61cf44a4646ebed8a1b100d079eed6b8d"
+  },
+  "howler-js": {
+    "source": "https://howlerjs.com/assets/images/favicon.ico",
+    "sha256": "bb93a4a901c21e33de38ec3e62c9d16a36ec62e1ac01c8d503cdc2575d0a5944"
+  },
+  "rety": {
+    "source": "https://raw.githubusercontent.com/leaverou/rety/HEAD/logo.svg",
+    "sha256": "2291db61b7138ef5ec7860e4fbcabb7f4d997133c84e4b97b66396919aef5b0a"
+  },
+  "md-block": {
+    "source": "https://raw.githubusercontent.com/leaverou/md-block/HEAD/logo.svg",
+    "sha256": "48905f6678ed2c484130345e96d525dc0e561d9053de71918e43c1389172091a"
   }
 }
