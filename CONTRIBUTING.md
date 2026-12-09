@@ -10,7 +10,7 @@ A bot on the owner's machine looks at open pull requests every two minutes.
 - **Anything else changed:** an agent reviews the diff and the site is built from your branch. If both pass, it merges. Otherwise it comments.
 - **`bot/` or `.github/` changed:** it waits for the owner.
 
-Draft pull requests are skipped, so a draft is a good way to claim a project while you work. `python3 site/claims.py PROJECT_ID` lists open pull requests for a project.
+You can have up to 5 open pull requests at a time; drafts don't count. Draft pull requests are skipped, so a draft is a good way to claim a project while you work. `python3 site/claims.py PROJECT_ID` lists open pull requests for a project.
 
 ## Add a Rust rewrite
 
