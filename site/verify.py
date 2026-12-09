@@ -20,7 +20,7 @@ for p in projects:
     assert bool(p['cases'])==(p['status'] not in ('research','searched','unassessed'))
     assert all(c['checked'] and c['url'].startswith('https://') for c in p['cases'])
     assert p['upstream'] or p.get('source')
-    assert p['architecture'] or p.get('layout') or p['parts']
+    assert p['architecture'] or p.get('layout') or p['parts'] or p.get('contributor')  # contributed projects carry no source scan
 print('Passed all local paths and project record checks.',len(projects),'projects.')
 # The Software Map is not linked from this site (Sharif, Dec 8).
 assert not any('software-map.pages.dev' in f.read_text() for f in root.rglob('*.html'))

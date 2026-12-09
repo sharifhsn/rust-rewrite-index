@@ -2,9 +2,17 @@
 
 Many people and coding agents work here at the same time. These rules keep their pull requests from colliding.
 
+There is no CI. A bot merges pull requests every few minutes:
+
+- Only files in `contributions/` changed: checked, then merged automatically, then deployed.
+- Anything else: an agent reviews the diff and the site is built from your branch; merged if both pass.
+- `bot/` or `.github/` changed: waits for the owner. Don't add GitHub Actions workflows.
+
+The bot comments when something fails. Read the comment, push a fix, and it checks again. Draft pull requests are skipped.
+
 ## Two kinds of work
 
-1. **Submitting a Rust rewrite.** Add one file in `contributions/`. Follow [CONTRIBUTING.md](CONTRIBUTING.md) and [`site/AGENT-PROMPT.md`](site/AGENT-PROMPT.md).
+1. **Data:** add a rewrite, correct or remove one, or add a missing project. Each is one file in `contributions/`. Follow [CONTRIBUTING.md](CONTRIBUTING.md) and, for a new rewrite, [`site/AGENT-PROMPT.md`](site/AGENT-PROMPT.md).
 2. **Improving the site.** Pick an open issue labelled `feedback` or `site`. Reader feedback from the site arrives as `feedback` issues: each one names the page, the element and the reader's comment.
 
 ## Claim before you start
@@ -14,9 +22,9 @@ Many people and coding agents work here at the same time. These rules keep their
 
 ## One pull request, one concern
 
-- A submission pull request changes exactly one file in `contributions/`.
+- A data pull request changes the files for one project: its project file and its rewrite files, at most 10.
 - A site pull request fixes one issue. Don't mix data edits, code changes and reformatting.
-- Never edit another contributor's file in `contributions/`.
+- Edit an existing file in `contributions/` only to correct what it says, and put your own username in `contributor`.
 - Never commit `site/dist/`, caches or local paths.
 - Keep diffs minimal in `site/*.json` and `site/research/*.json`. Change the records you mean to change, and never re-sort or reformat a whole file.
 - Rebase on `main` before marking the pull request ready.
@@ -25,10 +33,10 @@ Many people and coding agents work here at the same time. These rules keep their
 
 ```bash
 python3 site/build.py && python3 site/verify.py
-python3 site/check_contribution.py contributions/YOUR-FILE.json   # submissions; needs gh
+python3 site/check_contribution.py contributions/YOUR-FILE.json   # data; needs gh
 ```
 
-The same checks run on every pull request.
+The bot runs the same checks before it merges.
 
 ## Writing for the site
 

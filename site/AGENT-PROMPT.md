@@ -22,8 +22,8 @@ Target: PROJECT_NAME (index id: PROJECT_ID). Its page is https://riir.sharifhsn.
 
 5. Implement the milestone. Port or write tests that run the original and your version on the same inputs and compare the outputs. Run `cargo test` and `cargo clippy` until both are clean.
 6. Write a README that states what works, what is missing, and how you compared against the original. Be exact. The index records scope, not hype.
-7. Push, update the note in your submission file to match the README, and mark the pull request ready for review.
+7. Push, update the note in your submission file to match the README, and mark the pull request ready. A bot checks it and merges it within a few minutes; if a check fails it comments with the errors, so read the comment, fix and push.
 
-Use `"status": "underway"` for a partial rewrite of the original's interface, `"implementation"` only when it is a drop-in replacement for the interface you named, and `"alternative"` for a Rust tool with its own interface for the same job. The pull request check confirms that the repository exists and is mainly Rust or has a root `Cargo.toml`.
+Use `"status": "underway"` for a partial rewrite of the original's interface, `"implementation"` only when it is a drop-in replacement for the interface you named, and `"alternative"` for a Rust tool with its own interface for the same job. The bot confirms that the repository exists and is mainly Rust or has a root `Cargo.toml`.
 
 Do not claim compatibility you have not tested. If you stop early, still publish and submit what works, marked `underway`.

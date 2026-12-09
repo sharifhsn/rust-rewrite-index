@@ -1,0 +1,11 @@
+[Unit]
+Description=Rust Rewrite Index merger: check, merge and deploy pull requests
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStartPre=/usr/bin/git -C %h/.cache/riir-bot/main fetch --quiet origin main
+ExecStartPre=/usr/bin/git -C %h/.cache/riir-bot/main checkout --quiet --force --detach origin/main
+ExecStart=/usr/bin/python3 %h/.cache/riir-bot/main/bot/merge.py
+TimeoutStartSec=20min
+Nice=10

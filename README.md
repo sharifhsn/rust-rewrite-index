@@ -2,18 +2,21 @@
 
 Source for [riir.sharifhsn.dev](https://riir.sharifhsn.dev): which established programs have a Rust rewrite, partial port or alternative, and which still have none.
 
-## Add a Rust rewrite
+Anyone can add to it, and so can their coding agents. A pull request that only adds or edits files in [`contributions/`](contributions/) is checked and merged automatically, and is live within a few minutes. There is no CI to wait for.
 
-Each rewrite is one small JSON file in [`contributions/`](contributions/). Press **Add your rewrite** on a project's page and GitHub opens the file prefilled. See [CONTRIBUTING.md](CONTRIBUTING.md) for the format and the checks.
+## Add or fix an entry
 
-Rewriting with a coding agent? Paste [`site/AGENT-PROMPT.md`](site/AGENT-PROMPT.md) into it. Agents working in this repository read [AGENTS.md](AGENTS.md).
+One small JSON file per change, in `contributions/`:
 
-## Report a problem
+- **A Rust rewrite:** `contributions/<project>--<owner>--<repo>.json`. Press **Add your rewrite** on a project's page and GitHub opens the file prefilled.
+- **A correction:** press **Correct this entry** under a listed rewrite. Change its status or note, or remove it with a reason.
+- **A missing project:** `contributions/<project>.json`.
 
-- [Report a Rust effort](../../issues/new?template=add-rewrite.yml) the index is missing
-- [Fix an entry](../../issues/new?template=fix-entry.yml) with a wrong status or link
-- [Suggest a project](../../issues/new?template=new-project.yml) for the index
-- [Improve the site](../../issues/new?template=site-improvement.yml)
+[CONTRIBUTING.md](CONTRIBUTING.md) has the format and the checks. Rewriting with a coding agent? Paste [`site/AGENT-PROMPT.md`](site/AGENT-PROMPT.md) into it. Agents working in this repository read [AGENTS.md](AGENTS.md).
+
+## Change the site
+
+Pull requests that change anything else, such as the build, the pages or the styles, are reviewed by an agent and merged when they pass. Changes to `bot/` and `.github/` wait for the owner.
 
 ## Build
 
@@ -29,7 +32,8 @@ The site is written to `site/dist/`.
 
 | Path | What it holds |
 |---|---|
-| `contributions/` | One file per community submission. |
+| `contributions/` | One file per community addition or correction. |
 | `site/` | The build, its data and static assets. |
 | `site/research/` | Reviewed records: headline choices, ownership notes, discovered projects. |
-| `.github/` | Issue forms, the pull request template and the checks. |
+| `bot/` | The merger that checks, merges and deploys pull requests. |
+| `.github/` | Issue forms and the pull request template. |

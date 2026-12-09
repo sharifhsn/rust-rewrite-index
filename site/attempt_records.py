@@ -25,7 +25,7 @@ def include_candidates(projects, audits):
             p['status']=min((c['status'] for c in p['cases']),key=STATUS_ORDER.index)
 
 def apply_rankings(projects, audits, stars, effort_repos, checks):
-    include_candidates(projects,audits)
+    """Call include_candidates first, then apply community contributions, then this."""
     lineages=ledger('repository-lineages.json')
     for p in projects:
         for c in p['cases']:
@@ -48,12 +48,13 @@ def apply_rankings(projects, audits, stars, effort_repos, checks):
         audit=audits.get(p['id'])
         if audit:
             names=audit['order']
-            if len(names)!=len(set(names)) or sorted(names)!=sorted(c['name'] for c in p['cases']):
-                raise ValueError(f"Incomplete ranking for {p['id']}: {names}")
+            if len(names)!=len(set(names)):
+                raise ValueError(f"Duplicate ranking for {p['id']}: {names}")
             date.fromisoformat(audit['checked'])
             if not audit['reason'].strip() or not sources_valid(audit['sources']):
                 raise ValueError(f"Missing ranking evidence for {p['id']}")
-            p['cases'].sort(key=lambda c:names.index(c['name']))
+            # Reviewed order first; rewrites added or renamed by contributors since the review follow, by status.
+            p['cases'].sort(key=lambda c:(names.index(c['name']) if c['name'] in names else len(names),STATUS_ORDER.index(c['status'])))
             p['headline_review']={k:audit[k] for k in ('checked','reason','sources')}
         else:
             # Compare date only within the same kind of relationship. Missing dates sort last.

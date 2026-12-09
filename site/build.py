@@ -3,7 +3,7 @@ from discovery import load_projects
 from research_records import apply_reviews, STATUS_ORDER
 import contributions as contrib
 from wording import plain_html, plain_data
-from attempt_records import ledger, apply_rankings
+from attempt_records import ledger, apply_rankings, include_candidates
 from ownership import confirmations, url_key
 from html import escape
 from repo_stats import github_repo, upstream_repos
@@ -20,7 +20,6 @@ labels=dict(ported='Upstream port',implementation='Reimplementation',underway='P
 definitions=dict(ported='The original project shipped a migration of its core implementation to Rust.',implementation='A separate Rust implementation targets an original interface, protocol or file format. Each record spells out the scope.',underway='A Rust effort targets the original system and has identifiable compatibility work remaining.',component='Rust covers a subsystem or a particular interface of the original project.',alternative='A Rust project serves a similar use case with its own interface or behavior.',native='The project was built in Rust and offers an example of a working system.',research='The index has yet to document a Rust effort for this project. An independent effort may already exist.')
 ps=load_projects()
 queue_size,reviewed_count=apply_reviews(ps)
-credits=contrib.apply_contributions(ps)
 if not any(p['status']=='research' for p in ps):
     labels.pop('research')
     definitions.pop('research')
@@ -36,7 +35,10 @@ stars=json.loads((ROOT/'stars.json').read_text())
 original_repos=upstream_repos()
 effort_repos=json.loads((ROOT/'effort-repos.json').read_text())
 audits=ledger('headlines.json')
+include_candidates(ps,audits)
+credits=contrib.apply_contributions(ps)
 apply_rankings(ps,audits,stars,effort_repos,{})
+byid={p['id']:p for p in ps}
 lanes={'ported':'green','implementation':'green','native':'green','underway':'yellow','component':'blue','alternative':'blue','searched':'red','research':'gray','unassessed':'unassessed'}
 lane_labels={'next':'Next projects','yellow':'Partial rewrite','red':'No attempt found','blue':'Alternatives & components','green':'Rust implemented','all':'All rows'}
 language_tags=json.loads((ROOT/'language-tags.json').read_text())
@@ -232,7 +234,7 @@ def contribute_bar(p):
         lead=f'<strong>Have a Rust rewrite of {esc(p["name"])} that isn’t listed?</strong>'
     buttons=(f'<a class="cta" href="{esc(contrib.new_file_url(k))}">Add your rewrite</a>'
              f'<a class="cta-quiet" href="{esc(contrib.issue_url("add-rewrite",project=k,title="Rust effort: "+p["name"]))}">Report one without a PR</a>'
-             f'<a class="cta-quiet" href="{esc(contrib.issue_url("fix-entry",project=k,title="Fix entry: "+p["name"]))}">Fix this entry</a>')
+             f'<a class="cta-quiet" href="{esc(contrib.issue_url("fix-entry",project=k,title="Fix entry: "+p["name"]))}">Report a problem</a>')
     return f'<aside class="contribute" id="contribute" aria-label="Contribute to this entry"><p>{lead} <a href="/contribute/">How submissions work</a></p><div class="contribute-actions">{buttons}</div></aside>'
 def tasklink(p,c,issue):
     return f'<article class="record"><div class="meta">{esc(c["name"])} · {esc(issue["label"])}</div><a class="tasktitle" href="{esc(issue["url"])}">{esc(issue["title"])}</a><div class="linkrow">{link(path(p),p["name"]+" project page")}</div></article>'
@@ -289,7 +291,9 @@ for p in ps:
         if c.get('contributor'):
             built=' · built with '+esc(c['built_with']) if c.get('built_with') else ''
             credit=f'<p class="credit">Added by {link("https://github.com/"+c["contributor"],"@"+c["contributor"])}{built}</p>'
-        attempts+=f'<article class="record" id="{attempt_anchor(c)}"><span class="attempt-rank">#{rank}</span> {tag(c["status"])}<h3 class="repo-heading">{link(repo,c["name"])}{badge}</h3><p>{esc(c["note"])}</p>{facts}{credit}<div class="linkrow">{source_link(repo,key)}{extra}</div>{'<span class="meta">Archived</span>' if c['archived'] and not facts else ''}{history}{attribution}</article>'
+        elif c.get('corrected_by'):
+            credit=f'<p class="credit">Corrected by {link("https://github.com/"+c["corrected_by"],"@"+c["corrected_by"])}</p>'
+        attempts+=f'<article class="record" id="{attempt_anchor(c)}"><span class="attempt-rank">#{rank}</span> {tag(c["status"])}<h3 class="repo-heading">{link(repo,c["name"])}{badge}</h3><p>{esc(c["note"])}</p>{facts}{credit}<div class="linkrow">{source_link(repo,key)}{extra}{link(contrib.edit_file_url(k,c),'Correct this entry')}</div>{'<span class="meta">Archived</span>' if c['archived'] and not facts else ''}{history}{attribution}</article>'
     attempts+='</section>'
     discovery=p.get('discovery')
     if discovery:
@@ -340,18 +344,26 @@ def contribute_page():
             ('submitted','Today, as YYYY-MM-DD.'),
             ('built_with','Optional. “Claude Code”, “Codex”, “by hand”: shown next to your credit.')]
     if credits:
-        wall='<ol class="credits">'+''.join(f'<li>{link("https://github.com/"+c["handle"],"@"+c["handle"])} · {link(c["url"],c["name"])} for {link(path(byid[c["project"]]),byid[c["project"]]["name"])} {tag(c["status"])}<span class="meta">{esc(c["submitted"])}'+(' · '+esc(c['built_with']) if c['built_with'] else '')+'</span></li>' for c in reversed(credits))+'</ol>'
+        verbs=dict(rewrite='added',correction='corrected',removal='removed',project='added the project')
+        def credit_line(c):
+            who=link("https://github.com/"+c["handle"],"@"+c["handle"])
+            proj=link(path(byid[c["project"]]),byid[c["project"]]["name"])
+            if c['kind']=='project':return f'{who} added {proj}'
+            if c['kind']=='correction' and not c['status']:return f'{who} corrected {proj}'
+            return f'{who} {verbs[c["kind"]]} {link(c["url"],c["name"])} for {proj}'+(' '+tag(c['status']) if c['kind']=='rewrite' else '')
+        wall='<ol class="credits">'+''.join(f'<li>{credit_line(c)}<span class="meta">{esc(c["submitted"])}'+(' · '+esc(c['built_with']) if c['built_with'] else '')+'</span></li>' for c in reversed(credits))+'</ol>'
     else:
         wall='<p>No community submissions yet.</p>'
     body=titleblock('','Add a Rust rewrite',f'Submit a Rust rewrite by adding one JSON file to the index’s GitHub repository from your browser. Your GitHub name is shown next to it. {sum(p["status"]=="searched" for p in ps)} indexed projects have no Rust rewrite on record.')
     body+=f'''<div class="paths">
 <section><h2>You wrote a Rust rewrite</h2><p>Open the project’s page and press <b>Add your rewrite</b>. GitHub opens a prefilled file in your browser. Fill in your repository, press <b>Propose changes</b>, and GitHub makes the fork and the pull request for you.</p><p>{link("/all/","Find the project")} · {link(contrib.new_file_url("PROJECT-ID"),"Blank file")}</p></section>
 <section><h2>Someone else’s rewrite is missing</h2><p>Fill in a short issue form. A maintainer checks the repository and adds it.</p><p>{link(contrib.issue_url("add-rewrite"),"Report a Rust effort")}</p></section>
-<section><h2>An entry is wrong</h2><p>A wrong status, a dead link, an effort that isn’t really Rust, or a project the index lacks. Include sources.</p><p>{link(contrib.issue_url("fix-entry"),"Fix an entry")} · {link(contrib.issue_url("new-project"),"Suggest a project")}</p></section></div>
+<section><h2>An entry is wrong</h2><p>Press <b>Correct this entry</b> under the rewrite. GitHub opens its file with the current values; change the status or note, or add <code>"remove": true</code> and a <code>"reason"</code>.</p><p>{link(contrib.issue_url("fix-entry"),"Report a problem instead")}</p></section>
+<section><h2>The project is missing</h2><p>Add one file describing the original project. Rewrites of it can go in the same pull request.</p><p>{link(contrib.new_project_url(),"Add a project")}</p></section></div>
 <section class="prose"><h2>Popular projects with no Rust rewrite</h2><ul class="targets">{"".join(target(p) for p in unclaimed)}</ul><p>{link(filt(lane="red"),"All projects with no attempt found")}</p></section>
 <section class="prose" id="agent"><h2>Prompt for a coding agent</h2><p>Paste this into Claude Code, Codex or any coding agent. Replace <code>PROJECT_NAME</code>, <code>PROJECT_ID</code>, <code>OWNER</code>, <code>REPO</code> and <code>AGENT_NAME</code>. It asks for one tested milestone, an honest README and a submission file.</p><div class="prompt-box"><button type="button" class="copy" data-copy="agent-prompt">Copy prompt</button><pre id="agent-prompt">{esc(prompt)}</pre></div></section>
 <section class="prose" id="format"><h2>The submission file</h2><p>Add one file, <code>contributions/&lt;project&gt;--&lt;owner&gt;--&lt;repo&gt;.json</code>, all lowercase:</p><pre>{esc(example)}</pre><table class="fields"><tbody>{"".join(f"<tr><th scope=row><code>{k}</code></th><td>{v}</td></tr>" for k,v in fields)}</tbody></table>
-<h3>What the pull request check verifies</h3><ul><li>The file parses, uses only these fields, and names a project already in the index.</li><li>The GitHub repository exists, is public, isn’t archived, and isn’t already listed for that project.</li><li>It is Rust: mainly Rust, a <code>Cargo.toml</code> at the root, or at least 30% Rust. A <code>component</code> or <code>ported</code> entry needs Rust inside the original repository.</li><li>The site still builds and passes its link and record checks.</li></ul><p>A maintainer then reads the note against the repository and merges. The status describes scope; a small, honest <code>underway</code> entry is welcome. {link("https://github.com/"+contrib.REPO+"/blob/"+contrib.BRANCH+"/CONTRIBUTING.md","Full contributing guide")}</p></section>
+<h3>What is checked before merging</h3><ul><li>The file parses, uses only these fields, and names a project in the index or added in the same pull request.</li><li>The GitHub repository exists, is public, isn’t archived, and isn’t already listed for that project.</li><li>It is Rust: mainly Rust, a <code>Cargo.toml</code> at the root, or at least 30% Rust. A <code>component</code> or <code>ported</code> entry needs Rust inside the original repository.</li><li>The site still builds and passes its link and record checks.</li></ul><p>A pull request that only changes files in <code>contributions/</code> and passes these checks is merged and live within a few minutes. If a check fails, the pull request gets a comment saying what to fix. The status describes scope; a small, honest <code>underway</code> entry is welcome. {link("https://github.com/"+contrib.REPO+"/blob/"+contrib.BRANCH+"/CONTRIBUTING.md","Full contributing guide")}</p></section>
 <section class="prose" id="contributors"><h2>Contributors</h2>{wall}</section>'''
     script='''<script>for(const b of document.querySelectorAll('button.copy'))b.addEventListener('click',async()=>{const t=document.getElementById(b.dataset.copy).textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.copy));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Selected · press Ctrl+C'}setTimeout(()=>b.textContent='Copy prompt',2500)})</script>'''
     page('contribute/index.html','Contribute · Rust Rewrite Index','Add your Rust rewrite to the index with one prefilled file, or report a missing effort or a wrong entry.',body+script,'Contribute')
@@ -370,3 +382,6 @@ put('catalog.json',json.dumps(ps,ensure_ascii=False,separators=(',',':'))+'\n')
 put('robots.txt',f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')
 put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+xml(BASE+r)+'</loc></url>' for r in ['/','/all/','/scoreboard/','/contribute/']+[path(p) for p in ps])+'</urlset>')
 print(f'{len(ps)} pages, {len(cats)} categories, {len(wins)} ports and implementations, {len(work)} open tasks')
+# A project removed from the data leaves no stale page behind.
+for stale in (OUT/'projects').iterdir():
+    if stale.is_dir() and stale.name not in byid:shutil.rmtree(stale)
