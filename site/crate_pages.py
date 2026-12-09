@@ -3,6 +3,7 @@
 Reads only the committed crate-deps.json (written by crate_stats.py).
 """
 import json
+from collections import Counter
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
@@ -10,6 +11,7 @@ from crate_categories import CATEGORIES
 from repo_stats import github_repo
 
 ROOT = Path(__file__).resolve().parent
+BASE = 'https://riir.sharifhsn.dev'
 MONTH = ('Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec')
 
 
@@ -46,7 +48,7 @@ def efforts(ps, effort_repos):
     return out
 
 
-def render(ps, effort_repos, page, project_path):
+def render(ps, effort_repos, page, project_path, write_json):
     """Write statistics/index.html and one page per crate entry; return their routes."""
     cache_file = ROOT / 'crate-deps.json'
     cache = json.loads(cache_file.read_text()) if cache_file.exists() else {}
@@ -55,6 +57,8 @@ def render(ps, effort_repos, page, project_path):
     lock = {k: r for k, r in toml.items() if r.get('lock') is not None}
     lock_sets = {k: set(r['lock']) for k, r in lock.items()}
     workspaces = sum(1 for r in toml.values() if r.get('workspace'))
+    n_toml = Counter(c for r in toml.values() for c in set(r['deps']))
+    n_lock = Counter(c for s in lock_sets.values() for c in s)
     reads = sorted(r['read'] for r in cache.values() if r.get('read'))
     when = (day(reads[0]) if day(reads[0]) == day(reads[-1]) else f'{day(reads[0])} – {day(reads[-1])}') if reads else 'never'
 
@@ -117,6 +121,15 @@ def render(ps, effort_repos, page, project_path):
             f'<span><strong>{len(lock)}</strong> with a Cargo.lock</span><span><strong>{workspaces}</strong> workspaces</span><span>Read {when}</span></div>'
             '<p>Share of rewrites that depend on each crate. Cargo.toml: named in any dependency table of the root manifest or a workspace member. '
             'Cargo.lock: anywhere in the resolved tree. A workspace counts once.</p></div>')
+    write_json('statistics/crates.json', json.dumps(dict(
+        read=dict(first=reads[0][:10] if reads else None, last=reads[-1][:10] if reads else None),
+        rewrites=dict(toml=len(toml), lock=len(lock), workspaces=workspaces),
+        pages={crates[0]: dict(label=label, crates=crates, url=f'{BASE}/statistics/{slug(crates[0])}/',
+                                toml=sum(1 for r in toml.values() if any(c in r['deps'] for c in crates)),
+                                lock=sum(1 for v in lock_sets.values() if any(c in v for c in crates)))
+               for _, entries in CATEGORIES for label, crates in entries},
+        crates={c: [n_toml.get(c, 0), n_lock.get(c, 0)] for c in sorted(set(n_toml) | set(n_lock))},
+    ), separators=(',', ':')))
     page('statistics/index.html', 'Statistics · Rust Rewrite Index',
          'Crates used by indexed Rust rewrites, as a share of rewrites, from their Cargo.toml and Cargo.lock.',
          head + nav + sections, 'Statistics')

@@ -338,7 +338,7 @@ score+='<table class="rank"><thead><tr><th>Category</th><th>Ports &amp; reimplem
 score+='<div class="sectionhead"><h2>Upstream ports</h2></div><ul class="alllinks">'+''.join('<li>'+project_link(p)+'</li>' for p in wins if p['status']=='ported')+'</ul>'
 page('scoreboard/index.html','Progress by category · Rust Rewrite Index','Project counts and rewrite targets by systems category.',score,'By category')
 from crate_pages import render as render_statistics
-stat_routes=render_statistics(ps,effort_repos,page,path)
+stat_routes=render_statistics(ps,effort_repos,page,path,put)
 allpage=titleblock('Complete directory','All projects',f'Browse {len(ps)} named projects across {len(cats)} systems categories.')
 for cat in cats:
     items=[p for p in ps if p['cat']==cat]
