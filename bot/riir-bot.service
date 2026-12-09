@@ -9,3 +9,4 @@ ExecStartPre=/usr/bin/git -C %h/.cache/riir-bot/main checkout --quiet --force --
 ExecStart=/usr/bin/python3 %h/.cache/riir-bot/main/bot/merge.py
 TimeoutStartSec=20min
 Nice=10
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
