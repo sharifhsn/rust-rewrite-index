@@ -330,6 +330,7 @@ for cat in cats:
 page('all/index.html','All projects · Rust Rewrite Index','Complete categorized directory of indexed systems projects.',allpage)
 def contribute_page():
     prompt=(ROOT/'AGENT-PROMPT.md').read_text()
+    put('join.txt',prompt)  # agents can fetch the prompt directly: riir.sharifhsn.dev/join.txt
     unclaimed=sorted((p for p in ps if p['status']=='searched'),key=lambda p:-stars.get(github_repo(p['upstream']) or (p.get('github_repo') or '').lower() or original_repos.get(p['id']),{}).get('stars',-1))[:12]
     def target(p):
         key=github_repo(p['upstream']) or (p.get('github_repo') or '').lower() or original_repos.get(p['id'])
