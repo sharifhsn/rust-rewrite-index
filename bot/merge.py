@@ -54,9 +54,9 @@ def gh_api(path, *extra):
 
 
 def gh_pages(path):
-    r = run(['gh', 'api', '--paginate', '--slurp', path])
+    r = run(['gh', 'api', '--paginate', '--jq', '.[] | tojson', path])
     if r.returncode: raise RuntimeError(f'gh api {path}: {r.stderr.strip()}')
-    return [x for page in json.loads(r.stdout) for x in page]
+    return [json.loads(line) for line in r.stdout.splitlines() if line.strip()]
 
 
 def git(*args, cwd=CLONE, check=True):
