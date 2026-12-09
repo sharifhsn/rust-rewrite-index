@@ -153,3 +153,10 @@ header .brand-dot,header .brand .brand-host{color:#b4bcbe}header button.brand-do
 .repo-desc{margin:4px 0 2px;color:var(--ink)}.repo-facts{margin:2px 0 8px;font-size:14px;color:var(--muted)}.aside .repo-name{margin:4px 0 2px;font-weight:600}
 .more-alts{margin-left:4px;padding:0 4px;font:500 11px/1.5 var(--mono);color:#405360;background:var(--faint);border:1px solid #c5cdd2;border-radius:3px;cursor:pointer;vertical-align:baseline}.more-alts:hover,.more-alts[aria-expanded=true]{border-color:#737e81;color:var(--ink)}
 .alt-stack{display:grid;gap:8px}.alt-card{border:1px solid #d7dce0;border-radius:4px;padding:9px 11px;background:#fff}.alt-card .preview-description{font-size:13px;margin:4px 0 0}.alt-card .preview-metrics{margin:6px 0 0}
+.tally span{color:var(--muted)}.tally span+span:before{content:"·";display:inline-block;margin:0 10px;color:#92989a}
+.statnav{gap:6px 16px;font-size:14px;margin:0 0 8px}
+.stats{table-layout:fixed}.stats th:first-child{width:34%}.stats tbody th{background:none;border-block:0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink);overflow-wrap:anywhere}
+.stats td{vertical-align:top}.statval{display:flex;align-items:baseline;gap:8px;font-variant-numeric:tabular-nums;font-weight:600;text-decoration:none}.statval small{font-weight:400;color:var(--muted);font-size:12px}.statval:hover small{color:inherit}
+.statbar{display:block;height:5px;margin-top:4px;background:var(--rust);min-width:1px}.statbar-lock{background:#8d989b}
+.deplist{table-layout:fixed}.deplist td{overflow-wrap:anywhere;font-size:14px;vertical-align:top}.deplist code{font-size:13px}
+@media(max-width:640px){.tally span+span:before{margin:0 5px}.stats td,.stats th,.deplist td,.deplist th{padding:6px 5px}.deplist td{font-size:13px}.deplist code{font-size:12px}}

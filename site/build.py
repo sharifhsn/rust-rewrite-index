@@ -118,7 +118,7 @@ def brand(pet=False):
     dot='<button type="button" class="brand-dot" data-site-pet-dot>.</button>' if pet else '<span class="brand-dot">.</span>'
     return f'<span class="brand"><a class="brand-name" href="/"><img src="/mark.png" width="34" height="34" alt="">Rust Rewrite Index</a>{dot}<a class="brand-host" href="https://sharifhsn.dev/">sharifhsn.dev</a></span>'
 def page(route,title,desc,content,active=''):
-    menu=[('/','Leaderboard'),('/scoreboard/','By category'),('/contribute/','Contribute')]
+    menu=[('/','Leaderboard'),('/scoreboard/','By category'),('/statistics/','Statistics'),('/contribute/','Contribute')]
     nav=''.join(f'<a href="{k}"'+(' aria-current="page"' if v==active else '')+f'>{v}</a>' for k,v in menu)
     has_preview=route=='index.html' or route.startswith('projects/')
     popover_styles=f'<link rel="stylesheet" href="{primer_url}">' if has_preview else ''
@@ -336,6 +336,8 @@ score=titleblock('','Progress by category','')
 score+='<table class="rank"><thead><tr><th>Category</th><th>Ports &amp; reimplementations</th><th>Next projects</th><th>Total</th></tr></thead><tbody>'+rank+'</tbody></table>'
 score+='<div class="sectionhead"><h2>Upstream ports</h2></div><ul class="alllinks">'+''.join('<li>'+project_link(p)+'</li>' for p in wins if p['status']=='ported')+'</ul>'
 page('scoreboard/index.html','Progress by category · Rust Rewrite Index','Project counts and rewrite targets by systems category.',score,'By category')
+from crate_pages import render as render_statistics
+stat_routes=render_statistics(ps,effort_repos,page,path)
 allpage=titleblock('Complete directory','All projects',f'Browse {len(ps)} named projects across {len(cats)} systems categories.')
 for cat in cats:
     items=[p for p in ps if p['cat']==cat]
@@ -394,7 +396,7 @@ for k in marks:
     shutil.copyfile(ROOT/'public/icons'/(k+'.png'),OUT/'icons'/(k+'.png'))
 put('catalog.json',json.dumps(ps,ensure_ascii=False,separators=(',',':'))+'\n')
 put('robots.txt',f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')
-put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+xml(BASE+r)+'</loc></url>' for r in ['/','/all/','/scoreboard/','/contribute/']+[path(p) for p in ps])+'</urlset>')
+put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+xml(BASE+r)+'</loc></url>' for r in ['/','/all/','/scoreboard/','/contribute/']+stat_routes+[path(p) for p in ps])+'</urlset>')
 print(f'{len(ps)} pages, {len(cats)} categories, {len(wins)} ports and implementations, {len(work)} open tasks')
 # A project removed from the data leaves no stale page behind.
 for stale in (OUT/'projects').iterdir():
