@@ -121,6 +121,7 @@ def render(ps, effort_repos, page, project_path, write_json):
             f'<span><strong>{len(lock)}</strong> with a Cargo.lock</span><span><strong>{workspaces}</strong> workspaces</span><span>Read {when}</span></div>'
             '<p>Share of rewrites that depend on each crate. Cargo.toml: named in any dependency table of the root manifest or a workspace member. '
             'Cargo.lock: anywhere in the resolved tree. A workspace counts once.</p></div>')
+    # Read by the Rust GUI site: keep rewrites.toml, read.first/last, pages[*].{crates,url,toml}, crates[name][0].
     write_json('statistics/crates.json', json.dumps(dict(
         read=dict(first=reads[0][:10] if reads else None, last=reads[-1][:10] if reads else None),
         rewrites=dict(toml=len(toml), lock=len(lock), workspaces=workspaces),
