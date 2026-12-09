@@ -77,6 +77,31 @@
   function icon(name) {
     const img=el('img','');img.src='/vendor/octicons/'+name+'.svg';img.alt='';img.width=img.height=16;return img;
   }
+  function fillAlternatives(link,data) {
+    const others=JSON.parse(link.dataset.alts);
+    const list=el('div','','alt-stack');
+    for (const other of others) {
+      const info=data.get(other.repo);
+      const item=el('article','','alt-card');
+      const name=el('a',info ? info.fullName : other.name,'preview-name');
+      name.href=other.url;
+      const heading=el('div','','preview-heading');
+      heading.append(icon('repo'),name);
+      if (info?.archived) heading.append(el('small','Archived','repo-label'));
+      item.append(heading);
+      if (info) {
+        if (info.description) item.append(el('p',info.description,'preview-description'));
+        const facts=el('div','','preview-metrics');
+        const star=el('span','');star.append(icon('star'),document.createTextNode(number.format(info.stars)));facts.append(star);
+        for (const text of [info.language,info.lastCommit && 'updated '+calendar.format(new Date(info.lastCommit))]) if (text) facts.append(el('span',text));
+        item.append(facts);
+      } else {
+        item.append(el('small',new URL(other.url).hostname.replace(/^www\./,''),'preview-date'));
+      }
+      list.append(item);
+    }
+    box.replaceChildren(list);
+  }
   function fillOwner(link) {
     box.replaceChildren(el('strong','Verified upstream effort · '+link.dataset.owned,'preview-name'),
                         el('p',link.dataset.note,'preview-description'),el('small','Open the checkmark for the source.','preview-date'));
@@ -93,19 +118,23 @@
   function close() {
     clearTimeout(showTimer);clearTimeout(hideTimer);
     trigger?.removeAttribute('aria-describedby');
-    if(trigger?.matches('[data-repo]')) trigger.setAttribute('aria-expanded','false');
+    if(trigger?.matches('[data-repo],[data-alts]')) trigger.setAttribute('aria-expanded','false');
     pinned=false;
     trigger=null;card.hidden=true;
   }
   function schedule(link,immediate=false) {
     const key=repository(link);
-    if (!key && !link?.dataset.owned) return;
+    if (!key && !link?.dataset.owned && !link?.dataset.alts) return;
     if (pinned && !immediate) return;
     clearTimeout(hideTimer);
     if (trigger===link && !card.hidden && !immediate) return;
     close(); trigger=link;
     showTimer=setTimeout(async()=>{
-      if (link.dataset.owned) {
+      if (link.dataset.alts) {
+        const data=await records();
+        if (trigger!==link || !link.isConnected) return;
+        fillAlternatives(link,data);
+      } else if (link.dataset.owned) {
         if (trigger!==link || !link.isConnected) return;
         fillOwner(link);
       } else {
@@ -114,7 +143,7 @@
         fill(info);
       }
       pinned=immediate;
-      if (link.matches('[data-repo]')) link.setAttribute('aria-expanded','true');
+      if (link.matches('[data-repo],[data-alts]')) link.setAttribute('aria-expanded','true');
       link.setAttribute('aria-describedby',card.id);
       card.hidden=false;
       place();
@@ -126,14 +155,14 @@
     clearTimeout(hideTimer);
     hideTimer=setTimeout(close,160);
   }
-  directory.addEventListener('pointerover',e=>{if(e.pointerType!=='touch') schedule(e.target.closest('a,button[data-repo]'));});
+  directory.addEventListener('pointerover',e=>{if(e.pointerType!=='touch') schedule(e.target.closest('a,button[data-repo],button[data-alts]'));});
   directory.addEventListener('pointerout',e=>{if(trigger?.contains(e.target) && !trigger.matches(':focus-visible')) leave(e);});
-  directory.addEventListener('focusin',e=>schedule(e.target.closest('a,button[data-repo]')));
+  directory.addEventListener('focusin',e=>schedule(e.target.closest('a,button[data-repo],button[data-alts]')));
   directory.addEventListener('focusout',e=>{
     if(pinned && trigger?.contains(e.target) && !card.contains(e.relatedTarget)) close(); else leave(e);
   });
   document.addEventListener('click',event=>{
-    const toggle=event.target.closest('button[data-repo]');
+    const toggle=event.target.closest('button[data-repo],button[data-alts]');
     if (toggle) {
       if (pinned && trigger===toggle) close(); else schedule(toggle,true);
     } else if (pinned && !card.contains(event.target)) close();

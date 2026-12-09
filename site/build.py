@@ -165,6 +165,13 @@ for p in ordered:
             owner=verified_owners.get((p['id'],url_key(case['url'])))
             effort=dict(name=case['name'],url=case['url'],updated=case['updated'],coverage=None,
                         repo=repo if repo in stars else None,owner=owner)
+            others=[]
+            for other in p['cases']:
+                if other is case:continue
+                key=github_repo(other['url']) or effort_repos.get(other['url'])
+                others.append(dict(name=other['name'],url=other['url'],repo=key if key in stars else None))
+            others.sort(key=lambda o:-stars.get(o['repo'],{}).get('stars',-1))
+            effort['others']=others
         anchor=attempt_anchor(case) if case else 'attempts'
         terms=[p['id'],p['name'],p['cat'],p['summary']]+[item['name'] for _,item in group if item]+[name for name,_ in tags]
         rows.append(dict(audited=bool(p.get('headline_review')),measured=bool(effort and effort['coverage']),
@@ -194,10 +201,16 @@ def starlink(repo):
     info=stars[repo]
     title=f"{repo} · {info['stars']:,} GitHub stars · checked {info['checked'][:10]}"
     return f'<a class="starcount" href="{esc(info["url"])}/stargazers" title="{esc(title)}" aria-label="{esc(title)}">★{compact_count(info["stars"])}</a>'
+def more_button(effort):
+    others=effort.get('others') or []
+    if not others:return ''
+    names=', '.join(o['name'] for o in others)
+    data=esc(json.dumps(others,separators=(',',':'),ensure_ascii=False))
+    return f'<button type="button" class="more-alts" data-alts="{data}" aria-expanded="false" aria-label="{len(others)} more: {esc(names)}">+{len(others)}</button>'
 def tablerow(p,number):
     st=p['scope']
     effort=p['effort']
-    effort_html=link(effort['url'],effort['name'])+owner_badge(effort['owner'],path(p)+'#owner-'+p['anchor'])+starlink(effort['repo']) if effort else '—'
+    effort_html=link(effort['url'],effort['name'])+owner_badge(effort['owner'],path(p)+'#owner-'+p['anchor'])+starlink(effort['repo'])+more_button(effort) if effort else '—'
     compact=f'<small class="compact-effort">{effort_html}</small>' if effort else ''
     details=''
     state=f'<a class="record-link" href="{path(p)}#{p["anchor"]}" aria-label="{esc(p["name"])} research record">{tag(st)}</a>'

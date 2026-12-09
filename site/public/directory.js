@@ -66,6 +66,14 @@
       badge.setAttribute('aria-label',badge.title);badge.append(make('span',''));node.append(badge);
     }
     addStars(node, effort.repo);
+    const others=effort.others||[];
+    if (others.length) {
+      const more=make('button','+'+others.length);
+      more.type='button';more.className='more-alts';more.dataset.alts=JSON.stringify(others);
+      more.setAttribute('aria-expanded','false');
+      more.setAttribute('aria-label',others.length+' more: '+others.map(o=>o.name).join(', '));
+      node.append(more);
+    }
   }
   function tagCell(tags) {
     const td = make('td',''), list = make('div','');

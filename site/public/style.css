@@ -150,3 +150,5 @@ button.langtag{border:1px solid transparent;padding:1px 2px;border-radius:2px;ba
 header .brand-dot,header .brand .brand-host{color:#b4bcbe}header button.brand-dot:hover{color:#e08a62}
 .source-link{display:inline-flex;align-items:center;gap:5px}.source-link img{opacity:.8}
 .repo-desc{margin:4px 0 2px;color:var(--ink)}.repo-facts{margin:2px 0 8px;font-size:14px;color:var(--muted)}.aside .repo-name{margin:4px 0 2px;font-weight:600}
+.more-alts{margin-left:4px;padding:0 4px;font:500 11px/1.5 var(--mono);color:#405360;background:var(--faint);border:1px solid #c5cdd2;border-radius:3px;cursor:pointer;vertical-align:baseline}.more-alts:hover,.more-alts[aria-expanded=true]{border-color:#737e81;color:var(--ink)}
+.alt-stack{display:grid;gap:8px}.alt-card{border:1px solid #d7dce0;border-radius:4px;padding:9px 11px;background:#fff}.alt-card .preview-description{font-size:13px;margin:4px 0 0}.alt-card .preview-metrics{margin:6px 0 0}
