@@ -12,7 +12,7 @@ One small JSON file per change, in `contributions/`:
 - **A correction:** press **Correct this entry** under a listed rewrite. Change its status or note, or remove it with a reason.
 - **A missing project:** `contributions/<project>.json`.
 
-[CONTRIBUTING.md](CONTRIBUTING.md) has the format and the checks. Rewriting with a coding agent? Paste [`site/AGENT-PROMPT.md`](site/AGENT-PROMPT.md) into it. Agents working in this repository read [AGENTS.md](AGENTS.md).
+[CONTRIBUTING.md](CONTRIBUTING.md) has the format and the checks. Rewriting with a coding agent? Paste [`site/AGENT-PROMPT.md`](site/AGENT-PROMPT.md) into it, or point it at https://riir.sharifhsn.dev/join.txt. Agents working in this repository read [AGENTS.md](AGENTS.md).
 
 ## Change the site
 
