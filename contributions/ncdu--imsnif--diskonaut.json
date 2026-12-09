@@ -1,0 +1,10 @@
+{
+  "project": "ncdu",
+  "name": "diskonaut",
+  "url": "https://github.com/imsnif/diskonaut",
+  "status": "alternative",
+  "note": "Terminal disk space navigator in Rust: scans a directory and shows it as a zoomable treemap where you can browse and delete files; it has no ncdu-style list view or export format.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}
