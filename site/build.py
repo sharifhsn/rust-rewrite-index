@@ -113,7 +113,7 @@ def repo_facts(key,note='',full=False,stars_shown=False):
 def repo_button(key):
     if key not in stars:return ''
     return f'<button class="repo-toggle" type="button" data-repo="{esc(key)}" aria-expanded="false" aria-label="Preview {esc(stars[key]["fullName"])}"><img src="/vendor/octicons/repo.svg" width="14" height="14" alt=""> Preview</button>'
-PET='<script src="https://sharifhsn.dev/static/site-pet/site-pet.js?v=20261208-1" data-site="riir" data-name="Rust Rewrite Index" data-pet="fox" defer></script>'
+PET='<script src="https://sharifhsn.dev/static/site-pet/site-pet.js?v=2" data-site="riir" data-name="Rust Rewrite Index" data-pet="fox" defer></script>'
 def brand(pet=False):
     dot='<button type="button" class="brand-dot" data-site-pet-dot>.</button>' if pet else '<span class="brand-dot">.</span>'
     return f'<span class="brand"><a class="brand-name" href="/"><img src="/mark.png" width="34" height="34" alt="">Rust Rewrite Index</a>{dot}<a class="brand-host" href="https://sharifhsn.dev/">sharifhsn.dev</a></span>'
