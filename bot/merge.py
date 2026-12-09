@@ -122,11 +122,11 @@ def comment(n, body):
 
 def label(n, name):
     if DRY: say(f'  [dry] label #{n} {name}'); return
-    run(['gh', 'pr', 'edit', str(n), '--repo', REPO, '--add-label', name])
+    run(['gh', 'api', '-X', 'POST', f'repos/{REPO}/issues/{n}/labels', '-f', f'labels[]={name}'])
 
 
 def unlabel(n, name):
-    if not DRY: run(['gh', 'pr', 'edit', str(n), '--repo', REPO, '--remove-label', name])
+    if not DRY: run(['gh', 'api', '-X', 'DELETE', f'repos/{REPO}/issues/{n}/labels/{name}'])
 
 
 def merge(n, sha, title):
