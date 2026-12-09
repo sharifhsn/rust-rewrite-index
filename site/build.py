@@ -207,6 +207,7 @@ def more_button(effort):
     names=', '.join(o['name'] for o in others)
     data=esc(json.dumps(others,separators=(',',':'),ensure_ascii=False))
     return f'<button type="button" class="more-alts" data-alts="{data}" aria-expanded="false" aria-label="{len(others)} more: {esc(names)}">+{len(others)}</button>'
+def rowlink(p):return f'<a class="rowlink" href="{path(p)}" aria-label="{esc(p["name"])} page"></a>'
 def tablerow(p,number):
     st=p['scope']
     effort=p['effort']
@@ -215,7 +216,7 @@ def tablerow(p,number):
     details=''
     state=f'<a class="record-link" href="{path(p)}#{p["anchor"]}" aria-label="{esc(p["name"])} research record">{tag(st)}</a>'
     if st=='searched':details+=f'<a class="claim-link" href="{path(p)}#contribute" aria-label="Add a Rust rewrite of {esc(p["name"])}">Add rewrite</a>'
-    return f'<tr><td class="rownum">{number}</td><td><div class="project-cell">{project_link(p,p["upstream"])}{starlink(p["original"])}</div>{compact}</td><td>{effort_html}</td><td>{state}{details}</td><td>{esc(p["cat"])}</td>{tag_cell(p["tags"])}</tr>'
+    return f'<tr class="rowlinked"><td class="rownum">{number}</td><td><div class="project-cell">{project_link(p,p["upstream"])}{starlink(p["original"])}</div>{compact}{rowlink(p)}</td><td>{effort_html}</td><td>{state}{details}</td><td>{esc(p["cat"])}</td>{tag_cell(p["tags"])}</tr>'
 counts={lane:sum(row['lane']==lane for row in rows) for lane in ('green','yellow','blue','red')}
 default_rows=sorted((r for r in rows if r['lane'] in ('yellow','red')),
                     key=lambda r:-stars.get(r['original'],{}).get('stars',-1))

@@ -27,7 +27,9 @@ def slug(text):
 
 
 def pct(n, total):
-    return f'{100 * n / total:.0f}%' if total else '0%'
+    if not total or not n:
+        return '0%'
+    return '&lt;1%' if 100 * n / total < 0.5 else f'{100 * n / total:.0f}%'
 
 
 def efforts(ps, effort_repos):
@@ -72,7 +74,9 @@ def render(ps, effort_repos, page, project_path):
             rec = cache[key]
             effort, projects = who(key)
             path = file_of(key)
-            body += f'<tr><td>{effort}</td><td>{projects}</td><td><a href="{esc(blob(rec, path))}"><code>{esc(path)}</code></a> <span class="meta">{rec["sha"][:7]}</span></td></tr>'
+            only = known[key]['projects']
+            row = f'<a class="rowlink" href="{esc(project_path(only[0]))}" aria-label="{esc(only[0]["name"])} page"></a>' if len(only) == 1 else ''
+            body += ('<tr class="rowlinked">' if row else '<tr>') + f'<td>{effort}{row}</td><td>{projects}</td><td><a href="{esc(blob(rec, path))}"><code>{esc(path)}</code></a> <span class="meta">{rec["sha"][:7]}</span></td></tr>'
         return '<table class="deplist"><thead><tr><th>Rust effort</th><th>Project</th><th>Manifest</th></tr></thead><tbody>' + body + '</tbody></table>'
 
     nav = '<nav class="linkrow statnav" aria-label="Categories">' + ''.join(
@@ -97,11 +101,12 @@ def render(ps, effort_repos, page, project_path):
                     + listing(anywhere, lambda k: 'Cargo.lock') + '</section>')
             page(f'statistics/{slug(crates[0])}/index.html', f'{label} · Statistics · Rust Rewrite Index',
                  f'Rust rewrites that depend on {label}.', head + body, 'Statistics')
-        rows.sort(key=lambda r: (-r[0], -r[1], r[2]))
+        rows = sorted((r for r in rows if r[0] or r[1]), key=lambda r: (-r[0], -r[1], r[2]))
+        top = max([r[0] / len(toml) for r in rows if toml] + [r[1] / len(lock) for r in rows if lock] + [1e-9])
         trs = ''
         for d, a, label, crates, _, _ in rows:
             route = f'/statistics/{slug(crates[0])}/'
-            dp, ap = 100 * d / len(toml) if toml else 0, 100 * a / len(lock) if lock else 0
+            dp, ap = (100 * d / len(toml) / top if toml else 0), (100 * a / len(lock) / top if lock else 0)
             trs += (f'<tr><th scope="row"><a href="{route}">{esc(label)}</a></th>'
                     f'<td><a class="statval" href="{route}#toml">{pct(d, len(toml))}<small>{d}</small></a><span class="statbar" style="width:{dp:.1f}%"></span></td>'
                     f'<td><a class="statval" href="{route}#lock">{pct(a, len(lock))}<small>{a}</small></a><span class="statbar statbar-lock" style="width:{ap:.1f}%"></span></td></tr>')

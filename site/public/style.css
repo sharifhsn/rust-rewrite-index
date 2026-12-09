@@ -160,3 +160,6 @@ header .brand-dot,header .brand .brand-host{color:#b4bcbe}header button.brand-do
 .statbar{display:block;height:5px;margin-top:4px;background:var(--rust);min-width:1px}.statbar-lock{background:#8d989b}
 .deplist{table-layout:fixed}.deplist td{overflow-wrap:anywhere;font-size:14px;vertical-align:top}.deplist code{font-size:13px}
 @media(max-width:640px){.tally span+span:before{margin:0 5px}.stats td,.stats th,.deplist td,.deplist th{padding:6px 5px}.deplist td{font-size:13px}.deplist code{font-size:12px}}
+tr.rowlinked{position:relative}.rowlink:after{content:"";position:absolute;inset:0;z-index:1}
+tr.rowlinked :is(a:not(.rowlink),button,summary,input,label){position:relative;z-index:2}
+tr.rowlinked:hover{background:#f3f5f4}tr.rowlinked:has(.rowlink:focus-visible){outline:2px solid #357abb;outline-offset:-2px;background:#f3f5f4}.rowlink:focus-visible{outline:0}

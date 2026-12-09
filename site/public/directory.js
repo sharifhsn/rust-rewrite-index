@@ -251,6 +251,11 @@
       if (p.effort) addEffort(effort,p.effort,p);
       const number = make('td', start + index + 1);
       number.className = 'rownum';
+      const rowlink = anchor('/projects/' + encodeURIComponent(p.id) + '/', '');
+      rowlink.className = 'rowlink';
+      rowlink.setAttribute('aria-label', p.name + ' page');
+      name.append(rowlink);
+      tr.className = 'rowlinked';
       tr.dataset.project=p.id;tr.dataset.attempt=p.anchor;
       tr.append(number, name, effort, st, make('td',p.cat), tagCell(p.tags));
       for (const key of layout.inline) {
