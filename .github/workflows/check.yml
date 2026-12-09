@@ -26,9 +26,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 site/check_contribution.py ${{ steps.changed.outputs.files }}
       - name: Other open pull requests for the same projects
-        if: steps.changed.outputs.files != ''
+        if: always() && steps.changed.outputs.files != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 site/claims.py --pr ${{ github.event.pull_request.number }} ${{ steps.changed.outputs.files }}
       - name: Build and verify the site
+        if: always()
         run: python3 site/build.py && python3 site/verify.py
