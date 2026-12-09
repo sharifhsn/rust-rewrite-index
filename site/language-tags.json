@@ -1,0 +1,4806 @@
+{
+ "7zip": [
+  [
+   "C++",
+   "Primary language of ip7z/7zip on GitHub"
+  ]
+ ],
+ "accountsservice": [
+  [
+   "C",
+   "10 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ack": [
+  [
+   "Perl",
+   "33 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "acl": [
+  [
+   "C",
+   "61 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "acpica-unix": [
+  [
+   "C",
+   "334 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "acpid": [
+  [
+   "C",
+   "19 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "age": [
+  [
+   "Go",
+   "Primary language of FiloSottile/age on GitHub"
+  ]
+ ],
+ "aide": [
+  [
+   "C",
+   "Primary language of aide/aide on GitHub"
+  ]
+ ],
+ "alsa-lib": [
+  [
+   "C",
+   "123 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "alsa-utils": [
+  [
+   "C",
+   "102 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "amanda": [
+  [
+   "C",
+   "313 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Perl",
+   "286 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "anacron": [
+  [
+   "C",
+   "7 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "android-art": [
+  [
+   "C++",
+   "Implementation of Android Runtime"
+  ]
+ ],
+ "android-platform-tools": [
+  [
+   "C++",
+   "1,615 indexed C++ source files in the Debian source snapshot"
+  ],
+  [
+   "Java",
+   "829 indexed Java source files in the Debian source snapshot"
+  ]
+ ],
+ "ant": [
+  [
+   "Java",
+   "964 indexed Java source files in the Debian source snapshot"
+  ]
+ ],
+ "cassandra": [
+  [
+   "Java",
+   "Primary language of apache/cassandra on GitHub"
+  ]
+ ],
+ "apache2": [
+  [
+   "C",
+   "Primary language of apache/httpd on GitHub"
+  ]
+ ],
+ "kafka": [
+  [
+   "Java",
+   "Primary language of apache/kafka on GitHub"
+  ]
+ ],
+ "lucene": [
+  [
+   "Java",
+   "Primary language of apache/lucene on GitHub"
+  ]
+ ],
+ "solr": [
+  [
+   "Java",
+   "Primary language of apache/solr on GitHub"
+  ]
+ ],
+ "zookeeper": [
+  [
+   "Java",
+   "Primary language of apache/zookeeper on GitHub"
+  ]
+ ],
+ "apparmor": [
+  [
+   "Python",
+   "51 indexed Python source files in the Debian source snapshot"
+  ],
+  [
+   "C",
+   "38 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "appstream": [
+  [
+   "C",
+   "Primary language of ximion/appstream on GitHub"
+  ],
+  [
+   "C++",
+   "24 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "apt": [
+  [
+   "C++",
+   "101 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "apt-cacher-ng": [
+  [
+   "C++",
+   "43 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "apt-file": [
+  [
+   "Shell",
+   "1 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "apt-listchanges": [
+  [
+   "Python",
+   "14 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "aptitude": [
+  [
+   "C++",
+   "180 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "aptly": [
+  [
+   "Go",
+   "Primary language of aptly-dev/aptly on GitHub"
+  ],
+  [
+   "Python",
+   "97 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "aria2": [
+  [
+   "C++",
+   "Primary language of aria2/aria2 on GitHub"
+  ]
+ ],
+ "arm-trusted-firmware": [
+  [
+   "C",
+   "Primary language of TrustedFirmware-A/trusted-firmware-a on GitHub"
+  ]
+ ],
+ "arping": [
+  [
+   "C",
+   "16 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "at": [
+  [
+   "C",
+   "7 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "atop": [
+  [
+   "C",
+   "28 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "attr": [
+  [
+   "C",
+   "14 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "audit": [
+  [
+   "C",
+   "89 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "autoconf": [
+  [
+   "Perl",
+   "11 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "avahi": [
+  [
+   "C",
+   "Primary language of avahi/avahi on GitHub"
+  ]
+ ],
+ "axel": [
+  [
+   "C",
+   "Primary language of axel-download-accelerator/axel on GitHub"
+  ]
+ ],
+ "babeld": [
+  [
+   "C",
+   "23 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "bacula": [
+  [
+   "C",
+   "340 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "C++",
+   "122 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "batctl": [
+  [
+   "C",
+   "59 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "bazel-bootstrap": [
+  [
+   "Java",
+   "3,361 indexed Java source files in the Debian source snapshot"
+  ]
+ ],
+ "bcache-tools": [
+  [
+   "C",
+   "Primary language of koverstreet/bcache-tools on GitHub"
+  ]
+ ],
+ "bear": [
+  [
+   "Rust",
+   "Primary language of rizsotto/Bear on GitHub"
+  ],
+  [
+   "C++",
+   "53 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "freebsd-bhyve": [
+  [
+   "C",
+   "Implementation of bhyve"
+  ]
+ ],
+ "binaryen": [
+  [
+   "WebAssembly",
+   "Primary language of WebAssembly/binaryen on GitHub"
+  ],
+  [
+   "C++",
+   "206 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "bind9": [
+  [
+   "C",
+   "Primary language of isc-projects/bind9 on GitHub"
+  ]
+ ],
+ "bird2": [
+  [
+   "C",
+   "123 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "bison": [
+  [
+   "C",
+   "295 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "blktrace": [
+  [
+   "C",
+   "43 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "bluez": [
+  [
+   "C",
+   "534 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "bmake": [
+  [
+   "C",
+   "57 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "bmon": [
+  [
+   "C",
+   "Primary language of Jafaral/bmon on GitHub"
+  ]
+ ],
+ "bonnie++": [
+  [
+   "C++",
+   "18 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "boost1.83": [
+  [
+   "HTML",
+   "Primary language of boostorg/boost on GitHub"
+  ],
+  [
+   "C++",
+   "16,697 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "borgbackup": [
+  [
+   "Python",
+   "Primary language of borgbackup/borg on GitHub"
+  ],
+  [
+   "C",
+   "21 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "bpftrace": [
+  [
+   "C++",
+   "Primary language of bpftrace/bpftrace on GitHub"
+  ]
+ ],
+ "breezy": [
+  [
+   "Python",
+   "Primary language of breezy-team/breezy on GitHub"
+  ]
+ ],
+ "bridge-utils": [
+  [
+   "C",
+   "7 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "brotli": [
+  [
+   "TypeScript",
+   "Primary language of google/brotli on GitHub"
+  ],
+  [
+   "C",
+   "33 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "btop": [
+  [
+   "C++",
+   "Primary language of aristocratos/btop on GitHub"
+  ]
+ ],
+ "btrfs-progs": [
+  [
+   "C",
+   "Primary language of kdave/btrfs-progs on GitHub"
+  ]
+ ],
+ "bubblewrap": [
+  [
+   "C",
+   "Primary language of containers/bubblewrap on GitHub"
+  ],
+  [
+   "Shell",
+   "5 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "busybox": [
+  [
+   "C",
+   "682 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "bzip2": [
+  [
+   "C",
+   "13 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "caddy": [
+  [
+   "Go",
+   "Primary language of caddyserver/caddy on GitHub"
+  ]
+ ],
+ "cage": [
+  [
+   "C",
+   "Primary language of cage-kiosk/cage on GitHub"
+  ]
+ ],
+ "cairo": [
+  [
+   "C",
+   "265 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "can-utils": [
+  [
+   "C",
+   "Primary language of linux-can/can-utils on GitHub"
+  ]
+ ],
+ "capnproto": [
+  [
+   "C++",
+   "Primary language of capnproto/capnproto on GitHub"
+  ]
+ ],
+ "cargo": [
+  [
+   "Rust",
+   "Primary language of rust-lang/cargo on GitHub"
+  ]
+ ],
+ "catatonit": [
+  [
+   "C",
+   "Primary language of openSUSE/catatonit on GitHub"
+  ]
+ ],
+ "cbor2": [
+  [
+   "Rust",
+   "Primary language of agronholm/cbor2 on GitHub"
+  ],
+  [
+   "Python",
+   "13 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "ccache": [
+  [
+   "C++",
+   "Primary language of ccache/ccache on GitHub"
+  ]
+ ],
+ "ceph": [
+  [
+   "C++",
+   "Primary language of ceph/ceph on GitHub"
+  ]
+ ],
+ "chezscheme": [
+  [
+   "Scheme",
+   "Primary language of cisco/ChezScheme on GitHub"
+  ],
+  [
+   "C",
+   "43 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "chicken": [
+  [
+   "Scheme",
+   "113 indexed Scheme source files in the Debian source snapshot"
+  ],
+  [
+   "C",
+   "90 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "chromium": [
+  [
+   "C++",
+   "54,785 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "chrony": [
+  [
+   "C",
+   "72 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "cifs-utils": [
+  [
+   "C",
+   "17 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "clamav": [
+  [
+   "C",
+   "Primary language of Cisco-Talos/clamav on GitHub"
+  ]
+ ],
+ "clisp": [
+  [
+   "C",
+   "297 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Common Lisp",
+   "226 indexed Common Lisp source files in the Debian source snapshot"
+  ]
+ ],
+ "cmake": [
+  [
+   "C",
+   "Primary language of Kitware/CMake on GitHub"
+  ],
+  [
+   "C++",
+   "669 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "collectd": [
+  [
+   "C",
+   "277 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "colord": [
+  [
+   "C",
+   "77 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "connman": [
+  [
+   "C",
+   "146 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "conntrack-tools": [
+  [
+   "C",
+   "76 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "consolekit2": [
+  [
+   "C",
+   "Primary language of ConsoleKit2/ConsoleKit2 on GitHub"
+  ]
+ ],
+ "containerd": [
+  [
+   "Go",
+   "Primary language of containerd/containerd on GitHub"
+  ]
+ ],
+ "coq": [
+  [
+   "OCaml",
+   "563 indexed OCaml source files in the Debian source snapshot"
+  ],
+  [
+   "Shell",
+   "171 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "cpio": [
+  [
+   "C",
+   "243 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "python3.13": [
+  [
+   "Python",
+   "Primary language of python/cpython on GitHub"
+  ],
+  [
+   "C",
+   "424 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "cron": [
+  [
+   "C",
+   "11 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "cronie": [
+  [
+   "C",
+   "Primary language of cronie-crond/cronie on GitHub"
+  ]
+ ],
+ "crun": [
+  [
+   "C",
+   "Primary language of containers/crun on GitHub"
+  ]
+ ],
+ "cryptsetup": [
+  [
+   "C",
+   "86 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "cups": [
+  [
+   "C",
+   "Primary language of OpenPrinting/cups on GitHub"
+  ]
+ ],
+ "cups-filters": [
+  [
+   "C",
+   "82 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "curl": [
+  [
+   "C",
+   "Primary language of curl/curl on GitHub"
+  ]
+ ],
+ "curlftpfs": [
+  [
+   "C",
+   "6 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "cvs": [
+  [
+   "C",
+   "231 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "cyrus-imapd": [
+  [
+   "C",
+   "Primary language of cyrusimap/cyrus-imapd on GitHub"
+  ],
+  [
+   "Perl",
+   "174 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "daemontools": [
+  [
+   "C",
+   "107 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "dar": [
+  [
+   "C++",
+   "363 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "darcs": [
+  [
+   "Haskell",
+   "252 indexed Haskell source files in the Debian source snapshot"
+  ]
+ ],
+ "dash": [
+  [
+   "C",
+   "32 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "dav1d": [
+  [
+   "Assembly",
+   "111 indexed Assembly source files in the Debian source snapshot"
+  ],
+  [
+   "C",
+   "63 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "db5.3": [
+  [
+   "C",
+   "543 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Java",
+   "414 indexed Java source files in the Debian source snapshot"
+  ]
+ ],
+ "dbus": [
+  [
+   "C",
+   "111 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "dbus-broker": [
+  [
+   "C",
+   "Primary language of bus1/dbus-broker on GitHub"
+  ]
+ ],
+ "debhelper": [
+  [
+   "Perl",
+   "1 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "debootstrap": [
+  [
+   "Shell",
+   "Implementation of debootstrap"
+  ]
+ ],
+ "debsums": [
+  [
+   "Perl",
+   "Implementation of debsums"
+  ]
+ ],
+ "device-tree-compiler": [
+  [
+   "C",
+   "24 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "devscripts": [
+  [
+   "Perl",
+   "100 indexed Perl source files in the Debian source snapshot"
+  ],
+  [
+   "Shell",
+   "32 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "dhcpcd": [
+  [
+   "C",
+   "Primary language of NetworkConfiguration/dhcpcd on GitHub"
+  ]
+ ],
+ "dhcping": [
+  [
+   "C",
+   "1 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "dialog": [
+  [
+   "C",
+   "37 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "diffoscope": [
+  [
+   "Python",
+   "129 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "direnv": [
+  [
+   "Go",
+   "Primary language of direnv/direnv on GitHub"
+  ]
+ ],
+ "distcc": [
+  [
+   "C",
+   "Primary language of distcc/distcc on GitHub"
+  ],
+  [
+   "Python",
+   "34 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "dkms": [
+  [
+   "Shell",
+   "Primary language of dkms-project/dkms on GitHub"
+  ]
+ ],
+ "dmidecode": [
+  [
+   "C",
+   "9 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "dnf": [
+  [
+   "Python",
+   "Primary language of rpm-software-management/dnf on GitHub"
+  ]
+ ],
+ "dnsdist": [
+  [
+   "C++",
+   "170 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "dnsmasq": [
+  [
+   "C",
+   "42 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "docker.io": [
+  [
+   "Go",
+   "2,250 indexed Go source files in the Debian source snapshot"
+  ]
+ ],
+ "dos2unix": [
+  [
+   "C",
+   "4 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "dosfstools": [
+  [
+   "C",
+   "Primary language of dosfstools/dosfstools on GitHub"
+  ]
+ ],
+ "dovecot": [
+  [
+   "C",
+   "1,619 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "doxygen": [
+  [
+   "C++",
+   "Primary language of doxygen/doxygen on GitHub"
+  ]
+ ],
+ "dpkg": [
+  [
+   "C",
+   "Primary language of guillemj/dpkg on GitHub"
+  ],
+  [
+   "Perl",
+   "111 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "dracut": [
+  [
+   "Shell",
+   "Primary language of dracut-ng/dracut on GitHub"
+  ]
+ ],
+ "drbd-utils": [
+  [
+   "C",
+   "55 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "C++",
+   "22 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "dropbear": [
+  [
+   "C",
+   "Primary language of mkj/dropbear on GitHub"
+  ]
+ ],
+ "duf": [
+  [
+   "Go",
+   "Primary language of muesli/duf on GitHub"
+  ]
+ ],
+ "duktape": [
+  [
+   "JavaScript",
+   "Primary language of svaarala/duktape on GitHub"
+  ],
+  [
+   "C",
+   "225 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "dump": [
+  [
+   "C",
+   "32 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "duplicity": [
+  [
+   "Python",
+   "78 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "dwarves": [
+  [
+   "C",
+   "48 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "dwz": [
+  [
+   "C",
+   "6 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "e2fsprogs": [
+  [
+   "C",
+   "Primary language of tytso/e2fsprogs on GitHub"
+  ]
+ ],
+ "ecl": [
+  [
+   "D",
+   "117 indexed D source files in the Debian source snapshot"
+  ],
+  [
+   "Assembly",
+   "55 indexed Assembly source files in the Debian source snapshot"
+  ]
+ ],
+ "ed": [
+  [
+   "C",
+   "8 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "efibootmgr": [
+  [
+   "C",
+   "6 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "efivar": [
+  [
+   "C",
+   "Primary language of rhboot/efivar on GitHub"
+  ]
+ ],
+ "elfutils": [
+  [
+   "C",
+   "575 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "elogind": [
+  [
+   "C",
+   "Primary language of elogind/elogind on GitHub"
+  ]
+ ],
+ "entr": [
+  [
+   "C",
+   "Primary language of eradman/entr on GitHub"
+  ]
+ ],
+ "envoy": [
+  [
+   "C++",
+   "Primary language of envoyproxy/envoy on GitHub"
+  ]
+ ],
+ "erlang": [
+  [
+   "Erlang",
+   "1,281 indexed Erlang source files in the Debian source snapshot"
+  ]
+ ],
+ "erofs-utils": [
+  [
+   "C",
+   "41 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "etcd": [
+  [
+   "Go",
+   "Primary language of etcd-io/etcd on GitHub"
+  ]
+ ],
+ "ethtool": [
+  [
+   "C",
+   "80 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "execline": [
+  [
+   "C",
+   "76 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "exfatprogs": [
+  [
+   "C",
+   "Primary language of exfatprogs/exfatprogs on GitHub"
+  ]
+ ],
+ "exim4": [
+  [
+   "C",
+   "172 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "expat": [
+  [
+   "C",
+   "Primary language of libexpat/libexpat on GitHub"
+  ],
+  [
+   "Shell",
+   "13 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "expect": [
+  [
+   "C",
+   "Primary language of tcltk-depot/expect on GitHub"
+  ]
+ ],
+ "f2fs-tools": [
+  [
+   "C",
+   "29 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "fail2ban": [
+  [
+   "Python",
+   "Primary language of fail2ban/fail2ban on GitHub"
+  ]
+ ],
+ "fakeroot": [
+  [
+   "C",
+   "9 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "fcgiwrap": [
+  [
+   "C",
+   "Primary language of gnosek/fcgiwrap on GitHub"
+  ]
+ ],
+ "fdupes": [
+  [
+   "C",
+   "Primary language of adrianlopezroche/fdupes on GitHub"
+  ]
+ ],
+ "ffmpeg": [
+  [
+   "C",
+   "Primary language of FFmpeg/FFmpeg on GitHub"
+  ]
+ ],
+ "file": [
+  [
+   "C",
+   "Primary language of file/file on GitHub"
+  ]
+ ],
+ "fio": [
+  [
+   "C",
+   "Primary language of axboe/fio on GitHub"
+  ]
+ ],
+ "firecracker": [
+  [
+   "Rust",
+   "Primary language of firecracker-microvm/firecracker on GitHub"
+  ]
+ ],
+ "fish": [
+  [
+   "Rust",
+   "Primary language of fish-shell/fish-shell on GitHub"
+  ]
+ ],
+ "flashrom": [
+  [
+   "C",
+   "121 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "flatbuffers": [
+  [
+   "C++",
+   "Primary language of google/flatbuffers on GitHub"
+  ],
+  [
+   "Python",
+   "52 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "flatpak": [
+  [
+   "C",
+   "Primary language of flatpak/flatpak on GitHub"
+  ]
+ ],
+ "flatpak-builder": [
+  [
+   "C",
+   "38 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "flex": [
+  [
+   "C",
+   "Primary language of westes/flex on GitHub"
+  ]
+ ],
+ "fontconfig": [
+  [
+   "C",
+   "42 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "fossil": [
+  [
+   "C",
+   "182 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Tcl",
+   "65 indexed Tcl source files in the Debian source snapshot"
+  ]
+ ],
+ "fpc": [
+  [
+   "Pascal",
+   "5,075 indexed Pascal source files in the Debian source snapshot"
+  ]
+ ],
+ "freebsd": [
+  [
+   "C",
+   "Primary language of freebsd/freebsd-src on GitHub"
+  ]
+ ],
+ "freeradius": [
+  [
+   "C",
+   "222 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "freertos": [
+  [
+   "C",
+   "Primary language of FreeRTOS/FreeRTOS-Kernel on GitHub"
+  ]
+ ],
+ "freetds": [
+  [
+   "C",
+   "Primary language of FreeTDS/freetds on GitHub"
+  ]
+ ],
+ "freetype": [
+  [
+   "C",
+   "Primary language of freetype/freetype on GitHub"
+  ]
+ ],
+ "fribidi": [
+  [
+   "C",
+   "32 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "frr": [
+  [
+   "C",
+   "Primary language of FRRouting/frr on GitHub"
+  ]
+ ],
+ "fsarchiver": [
+  [
+   "C",
+   "Primary language of fdupoux/fsarchiver on GitHub"
+  ]
+ ],
+ "fuse-overlayfs": [
+  [
+   "Rust",
+   "Primary language of containers/fuse-overlayfs on GitHub"
+  ],
+  [
+   "C",
+   "6 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "fuse3": [
+  [
+   "C",
+   "Primary language of libfuse/libfuse on GitHub"
+  ]
+ ],
+ "fwupd": [
+  [
+   "C",
+   "Primary language of fwupd/fwupd on GitHub"
+  ]
+ ],
+ "fzf": [
+  [
+   "Go",
+   "Primary language of junegunn/fzf on GitHub"
+  ]
+ ],
+ "gawk": [
+  [
+   "C",
+   "90 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "gcc-14": [
+  [
+   "C++",
+   "Implementation of GCC"
+  ],
+  [
+   "C",
+   "Implementation of GCC"
+  ]
+ ],
+ "gdb": [
+  [
+   "C",
+   "2,130 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "gdbm": [
+  [
+   "C",
+   "65 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "gdisk": [
+  [
+   "C++",
+   "21 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "getdns": [
+  [
+   "C",
+   "Primary language of getdnsapi/getdns on GitHub"
+  ]
+ ],
+ "gettext": [
+  [
+   "C",
+   "1,838 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ghc": [
+  [
+   "Haskell",
+   "3,858 indexed Haskell source files in the Debian source snapshot"
+  ]
+ ],
+ "giflib": [
+  [
+   "C",
+   "24 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "git": [
+  [
+   "C",
+   "Primary language of git/git on GitHub"
+  ],
+  [
+   "Shell",
+   "1,196 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "git-lfs": [
+  [
+   "Go",
+   "Primary language of git-lfs/git-lfs on GitHub"
+  ],
+  [
+   "Shell",
+   "107 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "git-annex": [
+  [
+   "Haskell",
+   "767 indexed Haskell source files in the Debian source snapshot"
+  ]
+ ],
+ "git-buildpackage": [
+  [
+   "Python",
+   "Primary language of agx/git-buildpackage on GitHub"
+  ]
+ ],
+ "git-filter-repo": [
+  [
+   "Python",
+   "Primary language of newren/git-filter-repo on GitHub"
+  ],
+  [
+   "Shell",
+   "7 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "glib2.0": [
+  [
+   "C",
+   "Primary language of GNOME/glib on GitHub"
+  ]
+ ],
+ "global": [
+  [
+   "C",
+   "131 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "glslang": [
+  [
+   "C++",
+   "Primary language of KhronosGroup/glslang on GitHub"
+  ]
+ ],
+ "glusterfs": [
+  [
+   "C",
+   "389 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "bash": [
+  [
+   "C",
+   "221 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "binutils": [
+  [
+   "C",
+   "969 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Shell",
+   "348 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "glibc": [
+  [
+   "C",
+   "Primary language of bminor/glibc on GitHub"
+  ]
+ ],
+ "coreutils": [
+  [
+   "C",
+   "Primary language of coreutils/coreutils on GitHub"
+  ]
+ ],
+ "diffutils": [
+  [
+   "C",
+   "410 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "findutils": [
+  [
+   "C",
+   "693 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "grep": [
+  [
+   "C",
+   "427 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "grub2": [
+  [
+   "C",
+   "975 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "gzip": [
+  [
+   "C",
+   "130 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "make": [
+  [
+   "C",
+   "Implementation of GNU Make"
+  ]
+ ],
+ "sed": [
+  [
+   "C",
+   "340 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "tar": [
+  [
+   "C",
+   "332 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "gnu-efi": [
+  [
+   "C",
+   "Primary language of ncroxon/gnu-efi on GitHub"
+  ],
+  [
+   "Assembly",
+   "32 indexed Assembly source files in the Debian source snapshot"
+  ]
+ ],
+ "gnupg2": [
+  [
+   "C",
+   "Primary language of gpg/gnupg on GitHub"
+  ]
+ ],
+ "gnustep-base": [
+  [
+   "C",
+   "20 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "gnustep-make": [
+  [
+   "Shell",
+   "15 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "gnutls28": [
+  [
+   "C",
+   "665 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "golang-1.24": [
+  [
+   "Go",
+   "4,476 indexed Go source files in the Debian source snapshot"
+  ]
+ ],
+ "gpart": [
+  [
+   "C",
+   "Primary language of baruch/gpart on GitHub"
+  ]
+ ],
+ "gperf": [
+  [
+   "C++",
+   "13 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "gpgme1.0": [
+  [
+   "C",
+   "Primary language of gpg/gpgme on GitHub"
+  ],
+  [
+   "C++",
+   "99 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "gradle": [
+  [
+   "Groovy",
+   "Primary language of gradle/gradle on GitHub"
+  ],
+  [
+   "Java",
+   "6,193 indexed Java source files in the Debian source snapshot"
+  ]
+ ],
+ "graphite-carbon": [
+  [
+   "Python",
+   "Primary language of graphite-project/carbon on GitHub"
+  ]
+ ],
+ "graphite-web": [
+  [
+   "JavaScript",
+   "Primary language of graphite-project/graphite-web on GitHub"
+  ],
+  [
+   "Python",
+   "110 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "groonga": [
+  [
+   "C",
+   "190 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Ruby",
+   "98 indexed Ruby source files in the Debian source snapshot"
+  ]
+ ],
+ "gstreamer1.0": [
+  [
+   "C",
+   "Primary language of GStreamer/gstreamer on GitHub"
+  ]
+ ],
+ "gtk4": [
+  [
+   "C",
+   "1,149 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "guile-3.0": [
+  [
+   "Scheme",
+   "367 indexed Scheme source files in the Debian source snapshot"
+  ],
+  [
+   "C",
+   "307 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "gunicorn": [
+  [
+   "Python",
+   "Primary language of benoitc/gunicorn on GitHub"
+  ]
+ ],
+ "haproxy": [
+  [
+   "C",
+   "Primary language of haproxy/haproxy on GitHub"
+  ]
+ ],
+ "harfbuzz": [
+  [
+   "C++",
+   "Primary language of harfbuzz/harfbuzz on GitHub"
+  ]
+ ],
+ "hdparm": [
+  [
+   "C",
+   "11 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "hiredis": [
+  [
+   "C",
+   "Primary language of redis/hiredis on GitHub"
+  ]
+ ],
+ "hitch": [
+  [
+   "C",
+   "Primary language of varnish/hitch on GitHub"
+  ]
+ ],
+ "htop": [
+  [
+   "C",
+   "Primary language of htop-dev/htop on GitHub"
+  ]
+ ],
+ "hwloc": [
+  [
+   "C",
+   "Primary language of open-mpi/hwloc on GitHub"
+  ]
+ ],
+ "hyperfine": [
+  [
+   "Rust",
+   "Primary language of sharkdp/hyperfine on GitHub"
+  ]
+ ],
+ "i2c-tools": [
+  [
+   "C",
+   "11 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "i2pd": [
+  [
+   "C++",
+   "Primary language of PurpleI2P/i2pd on GitHub"
+  ]
+ ],
+ "i3-wm": [
+  [
+   "C",
+   "90 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "icinga2": [
+  [
+   "C++",
+   "590 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "icu": [
+  [
+   "C++",
+   "Primary language of unicode-org/icu on GitHub"
+  ]
+ ],
+ "iftop": [
+  [
+   "C",
+   "24 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ifupdown": [
+  [
+   "C",
+   "8 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ifupdown2": [
+  [
+   "Python",
+   "Primary language of CumulusNetworks/ifupdown2 on GitHub"
+  ]
+ ],
+ "illumos": [
+  [
+   "C",
+   "Implementation of illumos"
+  ]
+ ],
+ "incus": [
+  [
+   "Go",
+   "Primary language of lxc/incus on GitHub"
+  ]
+ ],
+ "influxdb": [
+  [
+   "Rust",
+   "Primary language of influxdata/influxdb on GitHub"
+  ],
+  [
+   "Go",
+   "359 indexed Go source files in the Debian source snapshot"
+  ]
+ ],
+ "initramfs-tools": [
+  [
+   "C",
+   "1 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "inotify-tools": [
+  [
+   "Rust",
+   "Primary language of inotify-tools/inotify-tools on GitHub"
+  ],
+  [
+   "C++",
+   "8 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "ioping": [
+  [
+   "C",
+   "Primary language of koct9i/ioping on GitHub"
+  ]
+ ],
+ "iotop": [
+  [
+   "Python",
+   "10 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "iperf": [
+  [
+   "C",
+   "31 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "C++",
+   "18 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "iperf3": [
+  [
+   "C",
+   "Primary language of esnet/iperf on GitHub"
+  ]
+ ],
+ "iproute2": [
+  [
+   "C",
+   "259 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ipset": [
+  [
+   "C",
+   "67 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "iptables": [
+  [
+   "C",
+   "162 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "iputils": [
+  [
+   "C",
+   "Primary language of iputils/iputils on GitHub"
+  ],
+  [
+   "Shell",
+   "17 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "ipvsadm": [
+  [
+   "C",
+   "5 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "irqbalance": [
+  [
+   "C",
+   "Primary language of Irqbalance/irqbalance on GitHub"
+  ]
+ ],
+ "isc-dhcp": [
+  [
+   "C",
+   "92 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "isc-kea": [
+  [
+   "C++",
+   "583 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "iucode-tool": [
+  [
+   "C",
+   "2 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "iwd": [
+  [
+   "C",
+   "194 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "jackd2": [
+  [
+   "C++",
+   "142 indexed C++ source files in the Debian source snapshot"
+  ],
+  [
+   "Python",
+   "63 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "jansson": [
+  [
+   "C",
+   "Primary language of akheron/jansson on GitHub"
+  ]
+ ],
+ "jemalloc": [
+  [
+   "C",
+   "Primary language of jemalloc/jemalloc on GitHub"
+  ],
+  [
+   "Shell",
+   "18 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "jfsutils": [
+  [
+   "C",
+   "57 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "jq": [
+  [
+   "C",
+   "Primary language of jqlang/jq on GitHub"
+  ]
+ ],
+ "json-c": [
+  [
+   "C",
+   "Primary language of json-c/json-c on GitHub"
+  ]
+ ],
+ "keepalived": [
+  [
+   "C",
+   "Primary language of acassen/keepalived on GitHub"
+  ]
+ ],
+ "keepassxc": [
+  [
+   "C++",
+   "Primary language of keepassxreboot/keepassxc on GitHub"
+  ]
+ ],
+ "kexec-tools": [
+  [
+   "C",
+   "141 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "keyutils": [
+  [
+   "C",
+   "7 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "klibc": [
+  [
+   "C",
+   "381 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "kmod": [
+  [
+   "C",
+   "26 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Shell",
+   "7 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "knot": [
+  [
+   "C",
+   "246 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "knot-resolver": [
+  [
+   "C",
+   "66 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Lua",
+   "58 indexed Lua source files in the Debian source snapshot"
+  ]
+ ],
+ "krb5": [
+  [
+   "C",
+   "903 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ksh93u+m": [
+  [
+   "C",
+   "640 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "kubernetes": [
+  [
+   "Go",
+   "Primary language of kubernetes/kubernetes on GitHub"
+  ]
+ ],
+ "kwin": [
+  [
+   "C++",
+   "744 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "kyotocabinet": [
+  [
+   "C++",
+   "35 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "labwc": [
+  [
+   "C",
+   "Primary language of labwc/labwc on GitHub"
+  ]
+ ],
+ "lcms2": [
+  [
+   "C",
+   "61 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ldc": [
+  [
+   "D",
+   "Primary language of ldc-developers/ldc on GitHub"
+  ]
+ ],
+ "ldns": [
+  [
+   "C",
+   "Primary language of NLnetLabs/ldns on GitHub"
+  ]
+ ],
+ "less": [
+  [
+   "C",
+   "Primary language of gwsw/less on GitHub"
+  ]
+ ],
+ "leveldb": [
+  [
+   "C++",
+   "Primary language of google/leveldb on GitHub"
+  ]
+ ],
+ "lftp": [
+  [
+   "C++",
+   "Primary language of lavv17/lftp on GitHub"
+  ],
+  [
+   "C",
+   "169 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libaio": [
+  [
+   "C",
+   "17 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "aom": [
+  [
+   "C",
+   "470 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libarchive": [
+  [
+   "C",
+   "Primary language of libarchive/libarchive on GitHub"
+  ]
+ ],
+ "libavif": [
+  [
+   "C",
+   "Primary language of AOMediaCodec/libavif on GitHub"
+  ],
+  [
+   "C++",
+   "22 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "libblockdev": [
+  [
+   "C",
+   "Primary language of storaged-project/libblockdev on GitHub"
+  ]
+ ],
+ "libbpf": [
+  [
+   "C",
+   "22 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Shell",
+   "9 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "libcamera": [
+  [
+   "C++",
+   "253 indexed C++ source files in the Debian source snapshot"
+  ],
+  [
+   "Python",
+   "126 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "libcap-ng": [
+  [
+   "C",
+   "Primary language of stevegrubb/libcap-ng on GitHub"
+  ]
+ ],
+ "libcap2": [
+  [
+   "Go",
+   "31 indexed Go source files in the Debian source snapshot"
+  ],
+  [
+   "C",
+   "29 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libcbor": [
+  [
+   "C",
+   "Primary language of PJK/libcbor on GitHub"
+  ]
+ ],
+ "libdecor-0": [
+  [
+   "C",
+   "10 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libdeflate": [
+  [
+   "C",
+   "Primary language of ebiggers/libdeflate on GitHub"
+  ],
+  [
+   "Shell",
+   "12 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "libdnf": [
+  [
+   "C++",
+   "Primary language of rpm-software-management/libdnf on GitHub"
+  ]
+ ],
+ "libdrm": [
+  [
+   "C",
+   "57 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libepoxy": [
+  [
+   "C",
+   "Primary language of anholt/libepoxy on GitHub"
+  ]
+ ],
+ "libev": [
+  [
+   "C",
+   "10 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libevdev": [
+  [
+   "C",
+   "8 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libevent": [
+  [
+   "C",
+   "38 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libffi": [
+  [
+   "C",
+   "Primary language of libffi/libffi on GitHub"
+  ],
+  [
+   "Assembly",
+   "48 indexed Assembly source files in the Debian source snapshot"
+  ]
+ ],
+ "libfido2": [
+  [
+   "C",
+   "88 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libftdi1": [
+  [
+   "C",
+   "3 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libgcrypt20": [
+  [
+   "C",
+   "Primary language of gpg/libgcrypt on GitHub"
+  ],
+  [
+   "Assembly",
+   "163 indexed Assembly source files in the Debian source snapshot"
+  ]
+ ],
+ "libglvnd": [
+  [
+   "C",
+   "37 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libgpiod": [
+  [
+   "C",
+   "36 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libguestfs": [
+  [
+   "C",
+   "Primary language of libguestfs/libguestfs on GitHub"
+  ]
+ ],
+ "libheif": [
+  [
+   "C++",
+   "Primary language of strukturag/libheif on GitHub"
+  ]
+ ],
+ "libinput": [
+  [
+   "C",
+   "53 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libjpeg-turbo": [
+  [
+   "C",
+   "Primary language of libjpeg-turbo/libjpeg-turbo on GitHub"
+  ],
+  [
+   "Assembly",
+   "94 indexed Assembly source files in the Debian source snapshot"
+  ]
+ ],
+ "libmicrohttpd": [
+  [
+   "C",
+   "85 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libmnl": [
+  [
+   "C",
+   "4 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libnetfilter-conntrack": [
+  [
+   "C",
+   "56 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libnftnl": [
+  [
+   "C",
+   "66 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libnice": [
+  [
+   "C",
+   "Primary language of libnice/libnice on GitHub"
+  ]
+ ],
+ "libnl3": [
+  [
+   "C",
+   "Primary language of thom311/libnl on GitHub"
+  ]
+ ],
+ "libosinfo": [
+  [
+   "C",
+   "45 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Shell",
+   "19 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "libpcap": [
+  [
+   "C",
+   "Primary language of the-tcpdump-group/libpcap on GitHub"
+  ]
+ ],
+ "libplacebo": [
+  [
+   "C",
+   "78 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libpng1.6": [
+  [
+   "C",
+   "Primary language of pnggroup/libpng on GitHub"
+  ],
+  [
+   "Shell",
+   "49 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "libpqxx": [
+  [
+   "C++",
+   "Primary language of jtv/libpqxx on GitHub"
+  ]
+ ],
+ "librespeed-cli": [
+  [
+   "Go",
+   "Primary language of librespeed/speedtest-cli on GitHub"
+  ]
+ ],
+ "libreswan": [
+  [
+   "C",
+   "Primary language of libreswan/libreswan on GitHub"
+  ]
+ ],
+ "librsvg": [
+  [
+   "Rust",
+   "Primary language of GNOME/librsvg on GitHub"
+  ]
+ ],
+ "libsdl2": [
+  [
+   "C",
+   "474 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libseccomp": [
+  [
+   "C",
+   "Primary language of seccomp/libseccomp on GitHub"
+  ]
+ ],
+ "libsecret": [
+  [
+   "C",
+   "55 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libselinux": [
+  [
+   "C",
+   "93 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libsemanage": [
+  [
+   "C",
+   "67 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libsepol": [
+  [
+   "C",
+   "72 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libslirp": [
+  [
+   "C",
+   "51 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libsocketcan": [
+  [
+   "Shell",
+   "1 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "libsodium": [
+  [
+   "C",
+   "Primary language of jedisct1/libsodium on GitHub"
+  ]
+ ],
+ "libsolv": [
+  [
+   "C",
+   "Primary language of openSUSE/libsolv on GitHub"
+  ]
+ ],
+ "libssh": [
+  [
+   "C",
+   "82 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libssh2": [
+  [
+   "C",
+   "Primary language of libssh2/libssh2 on GitHub"
+  ]
+ ],
+ "libtool": [
+  [
+   "C",
+   "15 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Shell",
+   "11 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "libubootenv": [
+  [
+   "C",
+   "Primary language of sbabic/libubootenv on GitHub"
+  ]
+ ],
+ "libunistring": [
+  [
+   "C",
+   "621 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libunwind": [
+  [
+   "C",
+   "Primary language of libunwind/libunwind on GitHub"
+  ]
+ ],
+ "liburing": [
+  [
+   "C",
+   "Primary language of axboe/liburing on GitHub"
+  ]
+ ],
+ "libusb-1.0": [
+  [
+   "C",
+   "23 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libva": [
+  [
+   "C",
+   "Primary language of intel/libva on GitHub"
+  ]
+ ],
+ "libvdpau": [
+  [
+   "C",
+   "2 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libvirt": [
+  [
+   "C",
+   "465 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libvpx": [
+  [
+   "C",
+   "497 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libwacom": [
+  [
+   "C",
+   "7 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libwebp": [
+  [
+   "C",
+   "144 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libwebsockets": [
+  [
+   "C",
+   "454 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libx11": [
+  [
+   "C",
+   "416 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libxcb": [
+  [
+   "C",
+   "8 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libxcursor": [
+  [
+   "C",
+   "5 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libxext": [
+  [
+   "C",
+   "16 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libxi": [
+  [
+   "C",
+   "58 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libxinerama": [
+  [
+   "Shell",
+   "2 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "libxkbcommon": [
+  [
+   "C",
+   "54 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libxml2": [
+  [
+   "C",
+   "Primary language of GNOME/libxml2 on GitHub"
+  ]
+ ],
+ "libxrandr": [
+  [
+   "C",
+   "10 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libxrender": [
+  [
+   "C",
+   "13 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libxslt": [
+  [
+   "C",
+   "33 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "libyaml": [
+  [
+   "C",
+   "Primary language of yaml/libyaml on GitHub"
+  ]
+ ],
+ "libzip": [
+  [
+   "C",
+   "Primary language of nih-at/libzip on GitHub"
+  ]
+ ],
+ "lighttpd": [
+  [
+   "C",
+   "103 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "lintian": [
+  [
+   "Perl",
+   "412 indexed Perl source files in the Debian source snapshot"
+  ],
+  [
+   "C",
+   "216 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "linux": [
+  [
+   "C",
+   "Primary language of torvalds/linux on GitHub"
+  ]
+ ],
+ "linuxptp": [
+  [
+   "C",
+   "66 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "lldpd": [
+  [
+   "C",
+   "Primary language of lldpd/lldpd on GitHub"
+  ]
+ ],
+ "llvm-compiler-rt": [
+  [
+   "C",
+   "Implementation of LLVM compiler-rt"
+  ],
+  [
+   "C++",
+   "Implementation of LLVM compiler-rt"
+  ]
+ ],
+ "llvm-libcxx": [
+  [
+   "C++",
+   "Implementation of LLVM libc++"
+  ]
+ ],
+ "llvm-toolchain-19": [
+  [
+   "C++",
+   "Implementation of LLVM toolchain"
+  ]
+ ],
+ "lm-sensors": [
+  [
+   "Perl",
+   "Primary language of hramrach/lm-sensors on GitHub"
+  ],
+  [
+   "C",
+   "18 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "lmdb": [
+  [
+   "C",
+   "Primary language of LMDB/lmdb on GitHub"
+  ]
+ ],
+ "logrotate": [
+  [
+   "C",
+   "Primary language of logrotate/logrotate on GitHub"
+  ]
+ ],
+ "lsof": [
+  [
+   "C",
+   "Primary language of lsof-org/lsof on GitHub"
+  ]
+ ],
+ "lsscsi": [
+  [
+   "Shell",
+   "2 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "ltrace": [
+  [
+   "C",
+   "97 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "lua5.4": [
+  [
+   "C",
+   "34 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "luajit": [
+  [
+   "C",
+   "Primary language of openresty/luajit2 on GitHub"
+  ],
+  [
+   "Lua",
+   "38 indexed Lua source files in the Debian source snapshot"
+  ]
+ ],
+ "lucene++": [
+  [
+   "C++",
+   "Primary language of luceneplusplus/LucenePlusPlus on GitHub"
+  ]
+ ],
+ "lvm2": [
+  [
+   "C",
+   "235 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "lxc": [
+  [
+   "C",
+   "Primary language of lxc/lxc on GitHub"
+  ]
+ ],
+ "lxcfs": [
+  [
+   "C",
+   "Primary language of lxc/lxcfs on GitHub"
+  ]
+ ],
+ "lynis": [
+  [
+   "Shell",
+   "Primary language of CISOfy/lynis on GitHub"
+  ]
+ ],
+ "lz4": [
+  [
+   "C",
+   "Primary language of lz4/lz4 on GitHub"
+  ]
+ ],
+ "lzip": [
+  [
+   "C++",
+   "8 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "lzma": [
+  [
+   "C++",
+   "192 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "lzo2": [
+  [
+   "C",
+   "70 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Assembly",
+   "27 indexed Assembly source files in the Debian source snapshot"
+  ]
+ ],
+ "lzop": [
+  [
+   "C",
+   "18 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "man-db": [
+  [
+   "C",
+   "309 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "mariadb": [
+  [
+   "C++",
+   "Primary language of MariaDB/server on GitHub"
+  ],
+  [
+   "C",
+   "738 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "maven": [
+  [
+   "Java",
+   "738 indexed Java source files in the Debian source snapshot"
+  ]
+ ],
+ "mawk": [
+  [
+   "C",
+   "40 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "mbedtls": [
+  [
+   "C",
+   "181 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Python",
+   "75 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "mdadm": [
+  [
+   "C",
+   "Primary language of md-raid-utilities/mdadm on GitHub"
+  ]
+ ],
+ "memcached": [
+  [
+   "C",
+   "Primary language of memcached/memcached on GitHub"
+  ],
+  [
+   "Lua",
+   "26 indexed Lua source files in the Debian source snapshot"
+  ]
+ ],
+ "mercurial": [
+  [
+   "Python",
+   "412 indexed Python source files in the Debian source snapshot"
+  ],
+  [
+   "Rust",
+   "143 indexed Rust source files in the Debian source snapshot"
+  ]
+ ],
+ "mergerfs": [
+  [
+   "C++",
+   "Primary language of trapexit/mergerfs on GitHub"
+  ]
+ ],
+ "mesa": [
+  [
+   "C",
+   "3,099 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "meson": [
+  [
+   "Python",
+   "Primary language of mesonbuild/meson on GitHub"
+  ],
+  [
+   "C",
+   "829 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "mimalloc": [
+  [
+   "C",
+   "Primary language of microsoft/mimalloc on GitHub"
+  ]
+ ],
+ "mininet": [
+  [
+   "Python",
+   "Primary language of mininet/mininet on GitHub"
+  ]
+ ],
+ "miniupnpc": [
+  [
+   "C",
+   "26 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "miniupnpd": [
+  [
+   "C",
+   "64 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Shell",
+   "20 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "mmdebstrap": [
+  [
+   "Shell",
+   "23 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "mokutil": [
+  [
+   "C",
+   "6 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "mold": [
+  [
+   "Rust",
+   "Primary language of rui314/mold on GitHub"
+  ],
+  [
+   "C++",
+   "54 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "monit": [
+  [
+   "C",
+   "Primary language of MMonit/monit on GitHub"
+  ]
+ ],
+ "monitoring-plugins": [
+  [
+   "C",
+   "178 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "moosefs": [
+  [
+   "C",
+   "128 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "moreutils": [
+  [
+   "C",
+   "11 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "mosh": [
+  [
+   "C++",
+   "28 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "mosquitto": [
+  [
+   "C",
+   "Primary language of eclipse-mosquitto/mosquitto on GitHub"
+  ]
+ ],
+ "firefox-esr": [
+  [
+   "JavaScript",
+   "Primary language of mozilla-firefox/firefox on GitHub"
+  ],
+  [
+   "C++",
+   "9,226 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "mozjs128": [
+  [
+   "C++",
+   "1,655 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "msgpack-c": [
+  [
+   "C",
+   "5 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "mtr": [
+  [
+   "C",
+   "Primary language of traviscross/mtr on GitHub"
+  ]
+ ],
+ "multipath-tools": [
+  [
+   "C",
+   "105 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "munin": [
+  [
+   "Perl",
+   "Primary language of munin-monitoring/munin on GitHub"
+  ],
+  [
+   "Java",
+   "54 indexed Java source files in the Debian source snapshot"
+  ]
+ ],
+ "musl": [
+  [
+   "C",
+   "1,601 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "mutter": [
+  [
+   "C",
+   "550 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "nagios4": [
+  [
+   "C",
+   "110 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "nasm": [
+  [
+   "C",
+   "89 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "nats-server": [
+  [
+   "Go",
+   "Primary language of nats-io/nats-server on GitHub"
+  ]
+ ],
+ "ncdu": [
+  [
+   "C",
+   "16 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ncompress": [
+  [
+   "C",
+   "Primary language of vapier/ncompress on GitHub"
+  ]
+ ],
+ "ncurses": [
+  [
+   "C",
+   "283 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ndpi": [
+  [
+   "C",
+   "180 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ndppd": [
+  [
+   "C",
+   "Primary language of DanielAdolfsson/ndppd on GitHub"
+  ],
+  [
+   "C++",
+   "9 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "nebula": [
+  [
+   "Go",
+   "Primary language of slackhq/nebula on GitHub"
+  ]
+ ],
+ "net-tools": [
+  [
+   "C",
+   "Primary language of ecki/net-tools on GitHub"
+  ]
+ ],
+ "netbsd": [
+  [
+   "C",
+   "Primary language of NetBSD/src on GitHub"
+  ]
+ ],
+ "netcat-openbsd": [
+  [
+   "C",
+   "3 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "nethogs": [
+  [
+   "C++",
+   "Primary language of raboof/nethogs on GitHub"
+  ]
+ ],
+ "netperf": [
+  [
+   "C",
+   "Primary language of HewlettPackard/netperf on GitHub"
+  ]
+ ],
+ "nettle": [
+  [
+   "C",
+   "411 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Assembly",
+   "197 indexed Assembly source files in the Debian source snapshot"
+  ]
+ ],
+ "network-manager": [
+  [
+   "C",
+   "545 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "nfs-utils": [
+  [
+   "C",
+   "141 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "nftables": [
+  [
+   "C",
+   "51 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "nghttp2": [
+  [
+   "C++",
+   "Primary language of nghttp2/nghttp2 on GitHub"
+  ],
+  [
+   "C",
+   "32 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "nghttp3": [
+  [
+   "C",
+   "Primary language of ngtcp2/nghttp3 on GitHub"
+  ]
+ ],
+ "nginx": [
+  [
+   "C",
+   "Primary language of nginx/nginx on GitHub"
+  ]
+ ],
+ "ngtcp2": [
+  [
+   "C",
+   "Primary language of ngtcp2/ngtcp2 on GitHub"
+  ]
+ ],
+ "nilfs-tools": [
+  [
+   "C",
+   "36 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ninja-build": [
+  [
+   "C++",
+   "Primary language of ninja-build/ninja on GitHub"
+  ]
+ ],
+ "nix": [
+  [
+   "C++",
+   "Primary language of NixOS/nix on GitHub"
+  ]
+ ],
+ "nmap": [
+  [
+   "Lua",
+   "156 indexed Lua source files in the Debian source snapshot"
+  ],
+  [
+   "Python",
+   "115 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "nmon": [
+  [
+   "C",
+   "1 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "nodejs": [
+  [
+   "JavaScript",
+   "Primary language of nodejs/node on GitHub"
+  ],
+  [
+   "C++",
+   "1,329 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "nsd": [
+  [
+   "C",
+   "Primary language of NLnetLabs/nsd on GitHub"
+  ]
+ ],
+ "ntfs-3g": [
+  [
+   "C",
+   "Primary language of tuxera/ntfs-3g on GitHub"
+  ]
+ ],
+ "ntpsec": [
+  [
+   "C",
+   "Primary language of ntpsec/ntpsec on GitHub"
+  ],
+  [
+   "Python",
+   "114 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "numactl": [
+  [
+   "C",
+   "Primary language of numactl/numactl on GitHub"
+  ]
+ ],
+ "nuttcp": [
+  [
+   "C",
+   "2 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "nvme-cli": [
+  [
+   "C",
+   "Primary language of linux-nvme/nvme-cli on GitHub"
+  ]
+ ],
+ "oath-toolkit": [
+  [
+   "C",
+   "213 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "ocaml": [
+  [
+   "OCaml",
+   "Primary language of ocaml/ocaml on GitHub"
+  ],
+  [
+   "C",
+   "242 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "open-iscsi": [
+  [
+   "C",
+   "Primary language of open-iscsi/open-iscsi on GitHub"
+  ]
+ ],
+ "open-isns": [
+  [
+   "C",
+   "Primary language of open-iscsi/open-isns on GitHub"
+  ]
+ ],
+ "openbox": [
+  [
+   "C",
+   "100 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "openbsd": [
+  [
+   "C",
+   "Primary language of openbsd/src on GitHub"
+  ]
+ ],
+ "opendkim": [
+  [
+   "C",
+   "41 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "opendmarc": [
+  [
+   "C",
+   "19 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "openfortivpn": [
+  [
+   "C",
+   "Primary language of adrienverge/openfortivpn on GitHub"
+  ]
+ ],
+ "openjdk-21": [
+  [
+   "Java",
+   "Primary language of openjdk/jdk21u on GitHub"
+  ],
+  [
+   "C++",
+   "4,182 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "openjpeg2": [
+  [
+   "C",
+   "Primary language of uclouvain/openjpeg on GitHub"
+  ]
+ ],
+ "openldap": [
+  [
+   "C",
+   "Primary language of openldap/openldap on GitHub"
+  ]
+ ],
+ "openntpd": [
+  [
+   "C",
+   "50 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "openrc": [
+  [
+   "C",
+   "Primary language of OpenRC/openrc on GitHub"
+  ],
+  [
+   "Shell",
+   "15 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "opensbi": [
+  [
+   "C",
+   "Primary language of riscv-software-src/opensbi on GitHub"
+  ]
+ ],
+ "opensc": [
+  [
+   "C",
+   "Primary language of OpenSC/OpenSC on GitHub"
+  ]
+ ],
+ "openscap": [
+  [
+   "C",
+   "236 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "opensearch": [
+  [
+   "Java",
+   "Implementation of OpenSearch"
+  ]
+ ],
+ "opensmtpd": [
+  [
+   "C",
+   "Primary language of OpenSMTPD/OpenSMTPD on GitHub"
+  ]
+ ],
+ "openssh": [
+  [
+   "C",
+   "Primary language of openssh/openssh-portable on GitHub"
+  ],
+  [
+   "Shell",
+   "117 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "openssl": [
+  [
+   "C",
+   "Primary language of openssl/openssl on GitHub"
+  ]
+ ],
+ "opentofu": [
+  [
+   "Go",
+   "Primary language of opentofu/opentofu on GitHub"
+  ]
+ ],
+ "openvpn": [
+  [
+   "C",
+   "Primary language of OpenVPN/openvpn on GitHub"
+  ]
+ ],
+ "openvswitch": [
+  [
+   "C",
+   "323 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Python",
+   "86 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "openwrt": [
+  [
+   "C",
+   "Primary language of openwrt/openwrt on GitHub"
+  ]
+ ],
+ "openzfs": [
+  [
+   "C",
+   "Primary language of openzfs/zfs on GitHub"
+  ]
+ ],
+ "ostree": [
+  [
+   "C",
+   "Primary language of ostreedev/ostree on GitHub"
+  ]
+ ],
+ "p11-kit": [
+  [
+   "C",
+   "Primary language of p11-glue/p11-kit on GitHub"
+  ]
+ ],
+ "p7zip": [
+  [
+   "Transitional package",
+   "Implementation of p7zip"
+  ]
+ ],
+ "packagekit": [
+  [
+   "C",
+   "89 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "C++",
+   "29 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "pacman-package-manager": [
+  [
+   "C",
+   "53 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "pam": [
+  [
+   "C",
+   "158 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "pam-u2f": [
+  [
+   "C",
+   "Primary language of Yubico/pam-u2f on GitHub"
+  ]
+ ],
+ "parallel": [
+  [
+   "Shell",
+   "2 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "partclone": [
+  [
+   "C",
+   "159 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "parted": [
+  [
+   "C",
+   "192 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "passt": [
+  [
+   "C",
+   "40 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "patch": [
+  [
+   "C",
+   "150 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "pbuilder": [
+  [
+   "Shell",
+   "8 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "pciutils": [
+  [
+   "C",
+   "Primary language of pciutils/pciutils on GitHub"
+  ]
+ ],
+ "pcre2": [
+  [
+   "C",
+   "Primary language of PCRE2Project/pcre2 on GitHub"
+  ]
+ ],
+ "pcsc-lite": [
+  [
+   "Python",
+   "39 indexed Python source files in the Debian source snapshot"
+  ],
+  [
+   "C",
+   "37 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "pdns": [
+  [
+   "C++",
+   "Primary language of PowerDNS/pdns on GitHub"
+  ]
+ ],
+ "pdns-recursor": [
+  [
+   "C++",
+   "185 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "perl": [
+  [
+   "Perl",
+   "1,259 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "pgbackrest": [
+  [
+   "C",
+   "Primary language of pgbackrest/pgbackrest on GitHub"
+  ]
+ ],
+ "pgbouncer": [
+  [
+   "C",
+   "97 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "pgpool2": [
+  [
+   "C",
+   "106 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "pgtap": [
+  [
+   "PLpgSQL",
+   "Primary language of theory/pgtap on GitHub"
+  ],
+  [
+   "Shell",
+   "5 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "php8.4": [
+  [
+   "C",
+   "Primary language of php/php-src on GitHub"
+  ]
+ ],
+ "pinentry": [
+  [
+   "C++",
+   "38 indexed C++ source files in the Debian source snapshot"
+  ],
+  [
+   "C",
+   "14 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "python-pip": [
+  [
+   "Python",
+   "Primary language of pypa/pip on GitHub"
+  ]
+ ],
+ "pipewire": [
+  [
+   "C",
+   "Primary language of PipeWire/pipewire on GitHub"
+  ]
+ ],
+ "pixman": [
+  [
+   "C",
+   "61 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "pkgconf": [
+  [
+   "C",
+   "17 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "podman": [
+  [
+   "Go",
+   "Primary language of podman-container-tools/podman on GitHub"
+  ]
+ ],
+ "policycoreutils": [
+  [
+   "C",
+   "14 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "postfix": [
+  [
+   "C",
+   "672 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "postgis": [
+  [
+   "C",
+   "263 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "postgresql-17": [
+  [
+   "C",
+   "Primary language of postgres/postgres on GitHub"
+  ]
+ ],
+ "pound": [
+  [
+   "C",
+   "Primary language of graygnuorg/pound on GitHub"
+  ]
+ ],
+ "power-profiles-daemon": [
+  [
+   "C",
+   "15 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "powertop": [
+  [
+   "C++",
+   "Primary language of fenrus75/powertop on GitHub"
+  ]
+ ],
+ "ppp": [
+  [
+   "C",
+   "Primary language of ppp-project/ppp on GitHub"
+  ]
+ ],
+ "privoxy": [
+  [
+   "C",
+   "29 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Perl",
+   "9 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "procps": [
+  [
+   "C",
+   "46 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "prometheus": [
+  [
+   "Go",
+   "Primary language of prometheus/prometheus on GitHub"
+  ]
+ ],
+ "prometheus-node-exporter": [
+  [
+   "Go",
+   "Primary language of prometheus/node_exporter on GitHub"
+  ]
+ ],
+ "protobuf": [
+  [
+   "C++",
+   "Primary language of protocolbuffers/protobuf on GitHub"
+  ],
+  [
+   "C#",
+   "214 indexed C# source files in the Debian source snapshot"
+  ]
+ ],
+ "protobuf-c": [
+  [
+   "C++",
+   "Primary language of protobuf-c/protobuf-c on GitHub"
+  ],
+  [
+   "C",
+   "11 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "psmisc": [
+  [
+   "C",
+   "10 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "pulseaudio": [
+  [
+   "C",
+   "327 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "pv": [
+  [
+   "C",
+   "32 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "pypy3": [
+  [
+   "Python",
+   "3,866 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "python-virtualenv": [
+  [
+   "Python",
+   "98 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "qemu": [
+  [
+   "C",
+   "Primary language of qemu/qemu on GitHub"
+  ]
+ ],
+ "qt6-base": [
+  [
+   "C++",
+   "1,607 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "quilt": [
+  [
+   "Shell",
+   "Implementation of quilt"
+  ],
+  [
+   "Perl",
+   "Implementation of quilt"
+  ]
+ ],
+ "rabbitmq-server": [
+  [
+   "JavaScript",
+   "Primary language of rabbitmq/rabbitmq-server on GitHub"
+  ],
+  [
+   "Erlang",
+   "1,153 indexed Erlang source files in the Debian source snapshot"
+  ]
+ ],
+ "racket": [
+  [
+   "Racket",
+   "Primary language of racket/racket on GitHub"
+  ]
+ ],
+ "radvd": [
+  [
+   "C",
+   "15 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "rapidjson": [
+  [
+   "C++",
+   "Primary language of Tencent/rapidjson on GitHub"
+  ]
+ ],
+ "rasdaemon": [
+  [
+   "C",
+   "Primary language of mchehab/rasdaemon on GitHub"
+  ]
+ ],
+ "rclone": [
+  [
+   "Go",
+   "Primary language of rclone/rclone on GitHub"
+  ]
+ ],
+ "rdfind": [
+  [
+   "C++",
+   "Primary language of pauldreik/rdfind on GitHub"
+  ],
+  [
+   "Shell",
+   "14 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "re2": [
+  [
+   "C++",
+   "Primary language of google/re2 on GitHub"
+  ],
+  [
+   "Python",
+   "8 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "re2c": [
+  [
+   "C",
+   "Primary language of skvadrik/re2c on GitHub"
+  ],
+  [
+   "C++",
+   "90 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "readline": [
+  [
+   "C",
+   "38 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "rebar3": [
+  [
+   "Erlang",
+   "Primary language of erlang/rebar3 on GitHub"
+  ]
+ ],
+ "redis": [
+  [
+   "C",
+   "Primary language of redis/redis on GitHub"
+  ]
+ ],
+ "rename": [
+  [
+   "Perl",
+   "7 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "repmgr": [
+  [
+   "C",
+   "Primary language of EnterpriseDB/repmgr on GitHub"
+  ]
+ ],
+ "reprepro": [
+  [
+   "C",
+   "77 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "resolvconf": [
+  [
+   "Shell",
+   "Implementation of resolvconf"
+  ]
+ ],
+ "restic": [
+  [
+   "Go",
+   "Primary language of restic/restic on GitHub"
+  ]
+ ],
+ "rng-tools-debian": [
+  [
+   "C",
+   "11 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "rocksdb": [
+  [
+   "C++",
+   "Primary language of meta/rocksdb on GitHub"
+  ],
+  [
+   "Java",
+   "205 indexed Java source files in the Debian source snapshot"
+  ]
+ ],
+ "rpm": [
+  [
+   "C++",
+   "Primary language of rpm-software-management/rpm on GitHub"
+  ],
+  [
+   "C",
+   "158 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "rrdtool": [
+  [
+   "C",
+   "55 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "rsnapshot": [
+  [
+   "Shell",
+   "15 indexed Shell source files in the Debian source snapshot"
+  ],
+  [
+   "Perl",
+   "5 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "rspamd": [
+  [
+   "C",
+   "Primary language of rspamd/rspamd on GitHub"
+  ],
+  [
+   "Lua",
+   "179 indexed Lua source files in the Debian source snapshot"
+  ]
+ ],
+ "rsync": [
+  [
+   "C",
+   "Primary language of RsyncProject/rsync on GitHub"
+  ]
+ ],
+ "rsyslog": [
+  [
+   "C",
+   "Primary language of rsyslog/rsyslog on GitHub"
+  ]
+ ],
+ "ruby3.3": [
+  [
+   "Ruby",
+   "Primary language of ruby/ruby on GitHub"
+  ]
+ ],
+ "runc": [
+  [
+   "Go",
+   "Primary language of opencontainers/runc on GitHub"
+  ]
+ ],
+ "runit": [
+  [
+   "C",
+   "Primary language of g-pape/runit on GitHub"
+  ]
+ ],
+ "rustc": [
+  [
+   "Rust",
+   "Primary language of rust-lang/rust on GitHub"
+  ]
+ ],
+ "s6": [
+  [
+   "C",
+   "136 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "samba": [
+  [
+   "C",
+   "Primary language of samba-team/samba on GitHub"
+  ]
+ ],
+ "sbcl": [
+  [
+   "Common Lisp",
+   "709 indexed Common Lisp source files in the Debian source snapshot"
+  ]
+ ],
+ "sbsigntool": [
+  [
+   "C",
+   "19 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "sbuild": [
+  [
+   "Perl",
+   "39 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "schroot": [
+  [
+   "C++",
+   "74 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "scons": [
+  [
+   "Python",
+   "Primary language of SCons/scons on GitHub"
+  ]
+ ],
+ "screen": [
+  [
+   "C",
+   "38 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "screenfetch": [
+  [
+   "Shell",
+   "Primary language of KittyKatt/screenFetch on GitHub"
+  ]
+ ],
+ "sdparm": [
+  [
+   "C",
+   "23 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "seabios": [
+  [
+   "C",
+   "127 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "seatd": [
+  [
+   "C",
+   "18 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "sg3-utils": [
+  [
+   "C",
+   "104 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "shaderc": [
+  [
+   "C++",
+   "Primary language of google/shaderc on GitHub"
+  ],
+  [
+   "Shell",
+   "21 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "shadow": [
+  [
+   "Shell",
+   "Primary language of shadow-maint/shadow on GitHub"
+  ],
+  [
+   "C",
+   "197 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "shellcheck": [
+  [
+   "Haskell",
+   "Primary language of koalaman/shellcheck on GitHub"
+  ]
+ ],
+ "shim": [
+  [
+   "C",
+   "551 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "simdjson": [
+  [
+   "C++",
+   "Primary language of simdjson/simdjson on GitHub"
+  ],
+  [
+   "Shell",
+   "17 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "skopeo": [
+  [
+   "Go",
+   "Primary language of podman-container-tools/skopeo on GitHub"
+  ],
+  [
+   "Shell",
+   "14 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "slirp4netns": [
+  [
+   "C",
+   "Primary language of rootless-containers/slirp4netns on GitHub"
+  ]
+ ],
+ "smartmontools": [
+  [
+   "C++",
+   "Primary language of smartmontools/smartmontools on GitHub"
+  ]
+ ],
+ "snappy": [
+  [
+   "C++",
+   "Primary language of google/snappy on GitHub"
+  ]
+ ],
+ "socat": [
+  [
+   "C",
+   "75 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "softhsm2": [
+  [
+   "C++",
+   "169 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "spamassassin": [
+  [
+   "Perl",
+   "163 indexed Perl source files in the Debian source snapshot"
+  ]
+ ],
+ "spatialite": [
+  [
+   "C",
+   "180 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "sphinxsearch": [
+  [
+   "C++",
+   "28 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "spi-tools": [
+  [
+   "C",
+   "Primary language of cpb-/spi-tools on GitHub"
+  ]
+ ],
+ "spice": [
+  [
+   "C",
+   "51 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "C++",
+   "38 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "spice-protocol": [
+  [
+   "C headers",
+   "Implementation of spice-protocol"
+  ]
+ ],
+ "spirv-cross": [
+  [
+   "GLSL",
+   "Primary language of KhronosGroup/SPIRV-Cross on GitHub"
+  ],
+  [
+   "C++",
+   "38 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "spirv-tools": [
+  [
+   "C++",
+   "Primary language of KhronosGroup/SPIRV-Tools on GitHub"
+  ]
+ ],
+ "sqlite3": [
+  [
+   "C",
+   "Primary language of sqlite/sqlite on GitHub"
+  ]
+ ],
+ "sqlitebrowser": [
+  [
+   "C++",
+   "Primary language of sqlitebrowser/sqlitebrowser on GitHub"
+  ]
+ ],
+ "squashfs-tools": [
+  [
+   "C",
+   "Primary language of plougher/squashfs-tools on GitHub"
+  ]
+ ],
+ "squid": [
+  [
+   "C++",
+   "632 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "sssd": [
+  [
+   "C",
+   "Primary language of SSSD/sssd on GitHub"
+  ]
+ ],
+ "strace": [
+  [
+   "C",
+   "Primary language of strace/strace on GitHub"
+  ]
+ ],
+ "stress": [
+  [
+   "C",
+   "Primary language of resurrecting-open-source-projects/stress on GitHub"
+  ]
+ ],
+ "stress-ng": [
+  [
+   "C",
+   "Primary language of ColinIanKing/stress-ng on GitHub"
+  ]
+ ],
+ "strongswan": [
+  [
+   "C",
+   "Primary language of strongswan/strongswan on GitHub"
+  ]
+ ],
+ "stunnel4": [
+  [
+   "C",
+   "24 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "subversion": [
+  [
+   "C",
+   "502 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "sudo": [
+  [
+   "C",
+   "Primary language of sudo-project/sudo on GitHub"
+  ]
+ ],
+ "supervisor": [
+  [
+   "Python",
+   "41 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "suricata": [
+  [
+   "C",
+   "Primary language of OISF/suricata on GitHub"
+  ],
+  [
+   "Rust",
+   "180 indexed Rust source files in the Debian source snapshot"
+  ]
+ ],
+ "sway": [
+  [
+   "C",
+   "Primary language of swaywm/sway on GitHub"
+  ]
+ ],
+ "swi-prolog": [
+  [
+   "Perl",
+   "860 indexed Perl source files in the Debian source snapshot"
+  ],
+  [
+   "C",
+   "626 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "swig": [
+  [
+   "SWIG",
+   "Primary language of swig/swig on GitHub"
+  ],
+  [
+   "C",
+   "43 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "sysbench": [
+  [
+   "C",
+   "Primary language of akopytov/sysbench on GitHub"
+  ],
+  [
+   "Lua",
+   "18 indexed Lua source files in the Debian source snapshot"
+  ]
+ ],
+ "syslinux": [
+  [
+   "C",
+   "721 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "syslog-ng": [
+  [
+   "C",
+   "665 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "sysstat": [
+  [
+   "C",
+   "Primary language of sysstat/sysstat on GitHub"
+  ]
+ ],
+ "systemd": [
+  [
+   "C",
+   "Primary language of systemd/systemd on GitHub"
+  ]
+ ],
+ "systemtap": [
+  [
+   "C",
+   "209 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "C++",
+   "71 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "sysvinit": [
+  [
+   "C",
+   "Primary language of slicer69/sysvinit on GitHub"
+  ]
+ ],
+ "targetcli-fb": [
+  [
+   "Python",
+   "Primary language of open-iscsi/targetcli-fb on GitHub"
+  ]
+ ],
+ "tayga": [
+  [
+   "C",
+   "5 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "tcc": [
+  [
+   "C",
+   "45 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "tcpdump": [
+  [
+   "C",
+   "Primary language of the-tcpdump-group/tcpdump on GitHub"
+  ]
+ ],
+ "tcsh": [
+  [
+   "C",
+   "Primary language of tcsh-org/tcsh on GitHub"
+  ]
+ ],
+ "tgt": [
+  [
+   "C",
+   "Primary language of fujita/tgt on GitHub"
+  ]
+ ],
+ "thermald": [
+  [
+   "C++",
+   "Primary language of intel/thermal_daemon on GitHub"
+  ]
+ ],
+ "thin-provisioning-tools": [
+  [
+   "Rust",
+   "Primary language of device-mapper-utils/thin-provisioning-tools on GitHub"
+  ]
+ ],
+ "tiff": [
+  [
+   "C",
+   "77 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "time": [
+  [
+   "C",
+   "23 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "tinc": [
+  [
+   "C",
+   "44 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "tini": [
+  [
+   "C",
+   "Primary language of krallin/tini on GitHub"
+  ],
+  [
+   "Shell",
+   "5 indexed Shell source files in the Debian source snapshot"
+  ]
+ ],
+ "tinyproxy": [
+  [
+   "C",
+   "Primary language of tinyproxy/tinyproxy on GitHub"
+  ]
+ ],
+ "tmux": [
+  [
+   "C",
+   "Primary language of tmux/tmux on GitHub"
+  ]
+ ],
+ "tor": [
+  [
+   "C",
+   "468 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "tpm2-tools": [
+  [
+   "C",
+   "Primary language of tpm2-software/tpm2-tools on GitHub"
+  ]
+ ],
+ "tpm2-tss": [
+  [
+   "C",
+   "Primary language of tpm2-software/tpm2-tss on GitHub"
+  ]
+ ],
+ "traceroute": [
+  [
+   "C",
+   "15 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "tree": [
+  [
+   "C",
+   "Primary language of Old-Man-Programmer/tree on GitHub"
+  ]
+ ],
+ "tzdata": [
+  [
+   "Time zone data",
+   "Implementation of tzdata"
+  ]
+ ],
+ "u-boot": [
+  [
+   "C",
+   "Primary language of u-boot/u-boot on GitHub"
+  ]
+ ],
+ "udevil": [
+  [
+   "C",
+   "3 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "udftools": [
+  [
+   "C",
+   "Primary language of pali/udftools on GitHub"
+  ]
+ ],
+ "udisks2": [
+  [
+   "C",
+   "Primary language of storaged-project/udisks on GitHub"
+  ]
+ ],
+ "umoci": [
+  [
+   "Go",
+   "Primary language of opencontainers/umoci on GitHub"
+  ]
+ ],
+ "unbound": [
+  [
+   "C",
+   "Primary language of NLnetLabs/unbound on GitHub"
+  ]
+ ],
+ "universal-ctags": [
+  [
+   "C",
+   "390 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "unixodbc": [
+  [
+   "C",
+   "557 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "unzip": [
+  [
+   "C",
+   "76 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "upower": [
+  [
+   "C",
+   "39 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "usbtop": [
+  [
+   "C++",
+   "Primary language of aguinet/usbtop on GitHub"
+  ]
+ ],
+ "usbutils": [
+  [
+   "C",
+   "Primary language of gregkh/usbutils on GitHub"
+  ]
+ ],
+ "utf8proc": [
+  [
+   "C",
+   "Primary language of JuliaStrings/utf8proc on GitHub"
+  ]
+ ],
+ "util-linux": [
+  [
+   "C",
+   "Primary language of util-linux/util-linux on GitHub"
+  ]
+ ],
+ "uwsgi": [
+  [
+   "C",
+   "230 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Python",
+   "148 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "v4l-utils": [
+  [
+   "C",
+   "150 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "C++",
+   "90 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "valgrind": [
+  [
+   "C",
+   "308 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "valkey": [
+  [
+   "C",
+   "Primary language of valkey-io/valkey on GitHub"
+  ]
+ ],
+ "varnish": [
+  [
+   "C",
+   "243 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "varnish-modules": [
+  [
+   "C",
+   "Primary language of varnish/varnish-modules on GitHub"
+  ]
+ ],
+ "vde2": [
+  [
+   "C",
+   "Primary language of virtualsquare/vde-2 on GitHub"
+  ]
+ ],
+ "virglrenderer": [
+  [
+   "C",
+   "91 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "virt-manager": [
+  [
+   "Python",
+   "Primary language of virt-manager/virt-manager on GitHub"
+  ]
+ ],
+ "virt-viewer": [
+  [
+   "C",
+   "25 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "vlan": [
+  [
+   "Shell",
+   "Implementation of vlan"
+  ]
+ ],
+ "vnstat": [
+  [
+   "C",
+   "Primary language of vergoh/vnstat on GitHub"
+  ]
+ ],
+ "vulkan-loader": [
+  [
+   "C",
+   "Primary language of KhronosGroup/Vulkan-Loader on GitHub"
+  ],
+  [
+   "Python",
+   "21 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "vulkan-tools": [
+  [
+   "C++",
+   "Primary language of KhronosGroup/Vulkan-Tools on GitHub"
+  ],
+  [
+   "Python",
+   "10 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "vulkan-validationlayers": [
+  [
+   "C++",
+   "Primary language of KhronosGroup/Vulkan-ValidationLayers on GitHub"
+  ]
+ ],
+ "wabt": [
+  [
+   "C++",
+   "Primary language of WebAssembly/wabt on GitHub"
+  ]
+ ],
+ "wayland": [
+  [
+   "C",
+   "Primary language of wayland-mirror/wayland on GitHub"
+  ]
+ ],
+ "wayland-protocols": [
+  [
+   "XML",
+   "Implementation of wayland-protocols"
+  ]
+ ],
+ "wayland-utils": [
+  [
+   "C",
+   "1 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "websocketpp": [
+  [
+   "C++",
+   "Primary language of zaphoyd/websocketpp on GitHub"
+  ]
+ ],
+ "weston": [
+  [
+   "C",
+   "151 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "wget": [
+  [
+   "C",
+   "364 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Python",
+   "107 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "wget2": [
+  [
+   "C",
+   "401 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "wireguard-tools": [
+  [
+   "C",
+   "Primary language of WireGuard/wireguard-tools on GitHub"
+  ]
+ ],
+ "wireless-regdb": [
+  [
+   "Python",
+   "4 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "wireshark": [
+  [
+   "C",
+   "2,344 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "wlroots": [
+  [
+   "C",
+   "185 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "wolfssl": [
+  [
+   "C",
+   "Primary language of wolfSSL/wolfssl on GitHub"
+  ]
+ ],
+ "xorg-server": [
+  [
+   "C",
+   "681 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "xapian-core": [
+  [
+   "C++",
+   "234 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "xauth": [
+  [
+   "C",
+   "4 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "xdg-desktop-portal": [
+  [
+   "C",
+   "63 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "xen": [
+  [
+   "C",
+   "Primary language of xen-project/xen on GitHub"
+  ]
+ ],
+ "xerces-c": [
+  [
+   "C++",
+   "793 indexed C++ source files in the Debian source snapshot"
+  ]
+ ],
+ "xfsprogs": [
+  [
+   "C",
+   "291 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "xinit": [
+  [
+   "C++",
+   "6 indexed C++ source files in the Debian source snapshot"
+  ],
+  [
+   "C",
+   "5 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "xkeyboard-config": [
+  [
+   "Python",
+   "4 indexed Python source files in the Debian source snapshot"
+  ]
+ ],
+ "xl2tpd": [
+  [
+   "C",
+   "13 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "xserver-xorg-video-nouveau": [
+  [
+   "C",
+   "30 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "xwayland": [
+  [
+   "C",
+   "377 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "xz-utils": [
+  [
+   "C",
+   "119 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "yaml-cpp": [
+  [
+   "C++",
+   "Primary language of jbeder/yaml-cpp on GitHub"
+  ]
+ ],
+ "yara": [
+  [
+   "C",
+   "Primary language of VirusTotal/yara on GitHub"
+  ]
+ ],
+ "yasm": [
+  [
+   "C",
+   "Primary language of yasm/yasm on GitHub"
+  ]
+ ],
+ "yq": [
+  [
+   "Python",
+   "Primary language of kislyuk/yq on GitHub"
+  ]
+ ],
+ "zabbix": [
+  [
+   "PHP",
+   "1,551 indexed PHP source files in the Debian source snapshot"
+  ],
+  [
+   "C",
+   "564 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "zephyr": [
+  [
+   "C",
+   "Primary language of zephyrproject-rtos/zephyr on GitHub"
+  ]
+ ],
+ "zip": [
+  [
+   "C",
+   "74 indexed C source files in the Debian source snapshot"
+  ],
+  [
+   "Assembly",
+   "19 indexed Assembly source files in the Debian source snapshot"
+  ]
+ ],
+ "zlib": [
+  [
+   "C",
+   "Primary language of madler/zlib on GitHub"
+  ]
+ ],
+ "zsh": [
+  [
+   "C",
+   "86 indexed C source files in the Debian source snapshot"
+  ]
+ ],
+ "zstd": [
+  [
+   "C",
+   "Primary language of meta/zstd on GitHub"
+  ]
+ ]
+}

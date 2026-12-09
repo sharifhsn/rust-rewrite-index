@@ -1,0 +1,47 @@
+name: Report a Rust effort
+description: A Rust rewrite, port or alternative that the index is missing. No pull request needed.
+title: "Rust effort: "
+labels: [submission]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project id
+      description: The id in the project page URL, riir.sharifhsn.dev/projects/ID/. Leave blank and use "Suggest a project" if the original isn't indexed.
+      placeholder: coreutils
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes:
+      label: Rust repository
+      placeholder: https://github.com/owner/repo
+    validations: {required: true}
+  - type: dropdown
+    id: status
+    attributes:
+      label: Relationship
+      options:
+        - underway — partial rewrite of the original's interface
+        - implementation — drop-in for a named interface
+        - alternative — its own interface for the same job
+        - component — Rust inside the original project
+        - ported — the original project moved to Rust
+        - native — built in Rust from the start
+    validations: {required: true}
+  - type: textarea
+    id: note
+    attributes:
+      label: Scope
+      description: One or two sentences. What it covers, and what is missing.
+    validations: {required: true}
+  - type: input
+    id: contributor
+    attributes:
+      label: Credit
+      description: GitHub username to credit on the page, if not you.
+  - type: checkboxes
+    id: mine
+    attributes:
+      label: Authorship
+      options:
+        - label: I wrote this (with or without a coding agent).

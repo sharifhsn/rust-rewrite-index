@@ -1,0 +1,27 @@
+name: Suggest a project
+description: An original project the index should cover, with or without a Rust effort.
+title: "New project: "
+labels: [new-project]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Project
+      placeholder: ffmpeg
+    validations: {required: true}
+  - type: input
+    id: upstream
+    attributes:
+      label: Original repository or homepage
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: Its role in a systems stack, its users, or where it was discussed. See riir.sharifhsn.dev/method/.
+    validations: {required: true}
+  - type: textarea
+    id: efforts
+    attributes:
+      label: Known Rust efforts
+      description: Repository links, one per line, with a word on scope.

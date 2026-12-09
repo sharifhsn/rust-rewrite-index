@@ -1,0 +1,878 @@
+{
+  "ack": {
+    "source": "https://beyondgrep.com/favicon.ico?v=2",
+    "sha256": "675b0fcf13925824119f6d7396121c3aba9c5609ec5358053e24a6fb1d99f17d"
+  },
+  "ant": {
+    "source": "https://ant.apache.org/favicon.ico",
+    "sha256": "d652826c0f2a725971de4904aed49414d868e5dc930fbc23b9017b32ff161bde"
+  },
+  "cassandra": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/cassandra/cassandra-original.svg",
+    "sha256": "9609ef64b97ff7babefada34aeb83a758856012e6a511b5573ca80a321301f79"
+  },
+  "apache2": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original.svg",
+    "sha256": "1721a0dd0d47246bf9f8e11512ba49efeecb6b77587caaba75982714f0ba640a"
+  },
+  "kafka": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg",
+    "sha256": "fa1465cad8b0f6a8f5799e2e820a2a4a2dedf0153396ee6c734d3263c6349300"
+  },
+  "lucene": {
+    "source": "https://lucene.apache.org/theme/images/lucene/lucene-favicon.png?v=36aba83d",
+    "sha256": "1d639bb420e5cdde680c67784cf9e8048a42272f5c5e39e3c2f8a27c3bcd8afd"
+  },
+  "solr": {
+    "source": "https://solr.apache.org/theme/images/favicon.ico",
+    "sha256": "028ba3b8c65ecdf405434675db28366358748657656efe36a4334d39b9394be3"
+  },
+  "zookeeper": {
+    "source": "https://zookeeper.apache.org/favicon.ico",
+    "sha256": "3a5f6c776735fc5cc01fda040b1579c98b582cd6e095180f5bc46416faa8f5dc"
+  },
+  "apparmor": {
+    "source": "https://apparmor.net/images/favicon.ico",
+    "sha256": "46b8b7c1ac44cf3fdcce555947527d68f0756c91ab7afc15ddef83c48a792675"
+  },
+  "aptly": {
+    "source": "https://www.aptly.info/favicon.ico",
+    "sha256": "b4872e1b3807d0e07a798b9f3be9c38afb3b1b4c97cd473cc5b8bc10efa18b30"
+  },
+  "atop": {
+    "source": "https://atoptool.nl/images/favicon.ico",
+    "sha256": "03af9c148feb4e3a440fbdee917fa0807bf0c4ecbeb7810cd0123c4f07d6b771"
+  },
+  "bacula": {
+    "source": "https://www.bacula.org/wp-content/uploads/2020/02/favicon-32x32.png",
+    "sha256": "48d5ab8662fb0748f7d9cdfcc79f391c8d6033b59cf9b7f2307a9d554de56c8b"
+  },
+  "bazel-bootstrap": {
+    "source": "https://bazel.build/mintlify-assets/_mintlify/favicons/bazel/PruV1ugoTEmyjX-1/_generated/favicon/android-chrome-192x192.png",
+    "sha256": "072dce47ee29b8498876efadc6a43f23a8e239195ca2c000b52eb063fde257c4"
+  },
+  "boost1.83": {
+    "source": "https://www.boost.org/static/img/favicon.svg",
+    "sha256": "17237b7d2f3a81af2e94e6e16e929e665599b59b42a96b6e30c6e8923dc1d778"
+  },
+  "btrfs-progs": {
+    "source": "https://archive.kernel.org/oldwiki/btrfs.wiki.kernel.org/favicon.ico",
+    "sha256": "b4447d8aa9107e8ffb52d37728b63b55f9ad2057ac8245f948ede057245b736f"
+  },
+  "busybox": {
+    "source": "https://www.busybox.net/favicon.ico",
+    "sha256": "000e8e6731e6f06e10ab2f39554c2ee11f0b8289575399c46526d3568050e2ec"
+  },
+  "cairo": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/cairo/cairo-original.svg",
+    "sha256": "e6fadc04a669007e119ffa888fddacac94356c3717916cf31331a89bdd0b78d7"
+  },
+  "cargo": {
+    "source": "https://doc.rust-lang.org/cargo/favicon-ba9a2803.png",
+    "sha256": "4c378d9fbf560144bd45b9f0427e4865f6a62127aaad522676e24b679b6f1cde"
+  },
+  "chicken": {
+    "source": "https://www.call-cc.org/favicon.ico",
+    "sha256": "15101688fcf85b91cb5e3b389a6c0964315e62006e8fa0351994154ce33e8b17"
+  },
+  "chromium": {
+    "source": "https://www.chromium.org/favicon.ico",
+    "sha256": "726848f636d532804e6e0eeaa6987c69bcbf18e717cdda5c9058fd00961f34db"
+  },
+  "clamav": {
+    "source": "https://www.clamav.net/assets/favicon.ico",
+    "sha256": "5bbd2c69365a262b00f2a4a0957e3f5cf44b49c0439e9d62a7f357b6fd5789c4"
+  },
+  "cmake": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/cmake/cmake-original.svg",
+    "sha256": "26ba14184fe4ce9a593fc4bbbf6ee3c46e40fd00097f6df11c626f9c811212bd"
+  },
+  "collectd": {
+    "source": "https://collectd.org/favicon.ico",
+    "sha256": "8637d0765dbe1b4fd7ed8fea1c5d187714a93930a1a1bc53a623db97030645cf"
+  },
+  "containerd": {
+    "source": "https://containerd.io/favicon.png",
+    "sha256": "042d12226a913ae0bfa952d6fce1932638328c1fdea118656d82a53a2f57d0fd"
+  },
+  "coq": {
+    "source": "https://rocq-prover.org/_/YTlhZTE1YTM5OGJkOGQ0MGQ0NDA2YjcwNmU4ODE3Yzc/logos/favicon.ico",
+    "sha256": "8078d6a8ea93a081981113e2d17abb575dc476171e1804d80c9cf5b0ebdc514f"
+  },
+  "python3.13": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+    "sha256": "27b1af8296cdf09f92614cbb2e3064cdc561a67768a02185d55dc95dc4ced23c"
+  },
+  "curl": {
+    "source": "https://curl.se/favicon.ico",
+    "sha256": "b50d558113a4da266739e18d27ce16706ce6fb5c8f3a69ff022800c456b0a679"
+  },
+  "diffoscope": {
+    "source": "https://diffoscope.org/favicon.ico",
+    "sha256": "a687d4076e206566f40335a23b9c675ea00685486f3403357705504e0933259a"
+  },
+  "distcc": {
+    "source": "https://www.distcc.org/favicon.ico",
+    "sha256": "8871121c3165dfa5af2176692275de829f04ec94c6a1b129771b06debd065f81"
+  },
+  "dnsdist": {
+    "source": "https://www.dnsdist.org/_static/favicon.ico",
+    "sha256": "d63a61b79e12f5db78a08083f31f48d9e3d1a8e57955648ba3fb7d0f7d304550"
+  },
+  "dnsmasq": {
+    "source": "https://thekelleys.org.uk/favicon.ico",
+    "sha256": "2a1dccce7557fb0c5f82e62006716f5c484ee49d9a3cc37dea1256d293c8c06d"
+  },
+  "docker.io": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+    "sha256": "2e7b87996024dbd6edd68e7edec1b22e6a079e29e3f8f2bccf67ecee1f9b5c35"
+  },
+  "dovecot": {
+    "source": "https://dovecot.org/favicon.ico",
+    "sha256": "512afbb3f3d614d3f2ec0d93ca3bf7da698e5643480864d27e527fc57cf80087"
+  },
+  "doxygen": {
+    "source": "https://www.doxygen.nl/favicon.ico",
+    "sha256": "13ce846a35d522019c949c489b37c976cd52501a4c4906b88eb79ed7c52afca5"
+  },
+  "duktape": {
+    "source": "https://duktape.org/favicon.ico",
+    "sha256": "7682927a13e2e3c0752ece168f05c6d1f1d40919da764b0960fe53f89d5f84fc"
+  },
+  "ecl": {
+    "source": "https://ecl.common-lisp.dev/img/favicon.png",
+    "sha256": "48126457503475e55c842d49eab5434531b6eb27d3819217af23f7daf87b5a88"
+  },
+  "envoy": {
+    "source": "https://www.envoyproxy.io/favicon.ico",
+    "sha256": "49d275ee0bace23c65cec802f67abe544892cb4be0d551a59a0a716fa8e0f748"
+  },
+  "erlang": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/erlang/erlang-original.svg",
+    "sha256": "62d387769dc3c9f6b173f6833985c783004ee98e1dbeb9b766977f756f06a876"
+  },
+  "etcd": {
+    "source": "https://etcd.io/favicons/favicon.ico",
+    "sha256": "8103790435a83dbd7137bb0ab52389879da22d82a55b09fdf343bd30bb40e478"
+  },
+  "exim4": {
+    "source": "https://www.exim.org/favicon.ico",
+    "sha256": "ff9bbb0170ad1f973a6f89a85289cfa37bc556783d031efff222060e2bd577e1"
+  },
+  "ffmpeg": {
+    "source": "https://ffmpeg.org/favicon.ico",
+    "sha256": "779ec9120122d403568ae786d3c2c852832a56786a95aa083683b31b7d986a19"
+  },
+  "firecracker": {
+    "source": "https://firecracker-microvm.github.io/img/Favicon.png",
+    "sha256": "a0d0bbcad7b9e6448add8b55732f9475a4dc33db4ef05fedd4e0595e59d63e8c"
+  },
+  "fish": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/fish/fish-original.svg",
+    "sha256": "e27f3efc7ae1b755d6a4f80f727b1220c21da70a653cd968c9fcaaeaa08535fe"
+  },
+  "flashrom": {
+    "source": "https://www.flashrom.org/_static/flashrom_rommy_32x32.ico",
+    "sha256": "1d4a1cbd09c40f436ffabf3715a33f4e7bd5817ac77bf2a931a341a47207fe0a"
+  },
+  "fossil": {
+    "source": "https://fossil-scm.org/favicon.ico",
+    "sha256": "8e80f52eef0ecd6b934607465073116b2b12461ae1b8f5dfffc8ecc088bc65b3"
+  },
+  "freebsd": {
+    "source": "https://www.freebsd.org/favicon.ico",
+    "sha256": "11207aa2fb7d2c628c308a8eeff4a2bb76fe0ae66396eabded59a04205c91f16"
+  },
+  "freeradius": {
+    "source": "https://www.freeradius.org/favicon-32x32.png",
+    "sha256": "e391dbde7a4947dae9cfc18fbf3f629fe231c68a1bb7c6be0b626b55d9479489"
+  },
+  "freetype": {
+    "source": "https://freetype.org/image/favicon.ico",
+    "sha256": "844c90613bb829dffc419d69e252ebe6fb14f4e390d25f5d87800e3c546b6692"
+  },
+  "frr": {
+    "source": "https://www.frrouting.org/img/frrouting.svg",
+    "sha256": "819fba96a08950a02c0ae4cade2c64fce04855a431f8af9869e794af02af62bd"
+  },
+  "gcc-14": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/gcc/gcc-original.svg",
+    "sha256": "3723537d4a7b5fb449ed5c616a6b8c1a47f00ad38d6b31c4c09dc5959aa4c207"
+  },
+  "getdns": {
+    "source": "https://getdnsapi.net/static/favicon.ico?h=e9ddf61d",
+    "sha256": "b66ae34224936e24fde4329172f27265770c7f10d7954663582b97fe390bd61c"
+  },
+  "git": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg",
+    "sha256": "74df5b26064754dd38061c02f4fe946fb3bcff84eeb8ca0eb8df5b8be1c27043"
+  },
+  "git-lfs": {
+    "source": "https://git-lfs.com/favicon.png",
+    "sha256": "28054b58c92275fa251f231a346ef3ebc9fcc0c37be875cbef31a209075d29cd"
+  },
+  "git-annex": {
+    "source": "https://git-annex.branchable.com/favicon.ico",
+    "sha256": "cfd1387666aaa92b7b1c2ccd453c41c6726e5de5532b5e923bbb4f274f52415c"
+  },
+  "glusterfs": {
+    "source": "https://gluster.wpenginepowered.com/wp-content/uploads/2017/05/cropped-gluster-ico-1-32x32.png",
+    "sha256": "ee1d812c64f2d1ebc3134eb8c9e6ee400b2aa6ccb036820c6b3d1ccb559d435e"
+  },
+  "bash": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg",
+    "sha256": "6f0907b9b41f535efc369c4f4e5bd736ec323a0d034ddcd03d066c222fbaac9d"
+  },
+  "gnutls28": {
+    "source": "https://www.gnutls.org/graphics/gnutls-logo-icon.png",
+    "sha256": "7619c6a9f68f901dc5922a8e64d6c29196faeda7db9c80e5f56292ad31ef7af7"
+  },
+  "golang-1.24": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg",
+    "sha256": "fcf1ab855f0f747e4e0e060962a1cca83c8aaad29bd13d200cd73d053294ff11"
+  },
+  "gradle": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original.svg",
+    "sha256": "262a6121665e200325d96b65ed10c5a26f418e512b67ae6c712f1341b16281d9"
+  },
+  "groonga": {
+    "source": "https://groonga.org/favicon.ico",
+    "sha256": "11ec3b0b7b4133017a75e7a379a60ae7c27a8a09aac32955e68ce5f07338fba6"
+  },
+  "gstreamer1.0": {
+    "source": "https://gstreamer.freedesktop.org/images/favicon-32.png",
+    "sha256": "9c48ece5db2d105a4a18e5899c613893c52e0219d4cf939b832fc3d3cee28679"
+  },
+  "gtk4": {
+    "source": "https://www.gtk.org/assets/img/icons/favicon-32x32.png",
+    "sha256": "db6de0b2ece073e4fc73720df63cc828588c72dd6e111354b90fe31f1545f228"
+  },
+  "gunicorn": {
+    "source": "https://gunicorn.org/assets/gunicorn.svg",
+    "sha256": "3c34b8a9b725ab009910ea73b44f3e003f78f0dcfc7a2d9c84d5e3cf849fd8fb"
+  },
+  "haproxy": {
+    "source": "https://www.haproxy.org/favicon.ico",
+    "sha256": "aab98e5fd451ee5504c4d1a7647cd64d5144b97c5f9e1bee9fe9b15496b41b08"
+  },
+  "htop": {
+    "source": "https://htop.dev/images/htop.ico",
+    "sha256": "2c53c545f28cbba4b591dfce629f0f13f4a62c29d811f4ead0a8b1ebf2c23f6c"
+  },
+  "i2pd": {
+    "source": "https://i2pd.website/images/favicon.png",
+    "sha256": "1dec2d68f1f734ad295f2bd5593cb4724febc870447c4585138d9c6c4fee493d"
+  },
+  "i3-wm": {
+    "source": "https://i3wm.org/favicon.ico",
+    "sha256": "fa31320385d739098b2a25221ec29cdfd7a5bda0a341cbc6dbd80ad32e5d2dfa"
+  },
+  "icinga2": {
+    "source": "https://icinga.com/wp-content/uploads/2020/11/cropped-icinga-favicon-512x512px-32x32.png",
+    "sha256": "f3d9be320cc98f7edd8437fd665ec74b60686eb36bf74a94bb0da8c197b3f874"
+  },
+  "icu": {
+    "source": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfp36Uc4NCfmmgdnGMV1C9j7tIIkmMy0ZuKXXJHfv_yPKSXzZV92Izesh3ZpHyLElbpVtO8mpdhpWsB1GndX4Ckw4pOpKHsolvkjR2N1Kb5XXgqoff4mK252oGCN-ki8UoDcScG8tGrdtDupjzzqQTGysQnPgNYNR6DeDr_4C5pfqhugz8tuDYme63xl6j45L5Q_u6t-SJdR7FuhX4S",
+    "sha256": "deea562389f9a31eb43817ffc820177481781ddd5ec9c621574825ff976dbeaf"
+  },
+  "illumos": {
+    "source": "https://illumos.org/favicon.ico",
+    "sha256": "450b460470770522b0e4ea40aa3d23481e955aa369298469bbf1c65972d0ffb4"
+  },
+  "influxdb": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/influxdb/influxdb-original.svg",
+    "sha256": "9a46ba1c422a398fca188b1b9ab8918cef87782ef50057556986e095b17c40aa"
+  },
+  "iperf3": {
+    "source": "https://software.es.net/iperf/_static/favicon.ico",
+    "sha256": "88f9d89e8cb23e5459634b6a9ad37ded6713d029e71ffa8010c73791a2adf6b2"
+  },
+  "jackd2": {
+    "source": "https://jackaudio.org/assets/icons/favicon-32x32.png",
+    "sha256": "23157aa5578016a4d0828c982bd44260e569b58efefd6543c80b240de7cea6d3"
+  },
+  "keepalived": {
+    "source": "https://keepalived.org/images/favicon.png",
+    "sha256": "68591061d9226ec8083c8b0dd1479a2914916135878374b196dfd0573c36a028"
+  },
+  "keepassxc": {
+    "source": "https://keepassxc.org/favicon.ico",
+    "sha256": "8634720626f581b4526dbb4ce5df3d056bc76ed7a35208aad48b6555e1b032dd"
+  },
+  "knot": {
+    "source": "https://www.knot-dns.cz/images/favicons/favicon-32x32.png",
+    "sha256": "972ffab153e7831442617a269462f1a868eb5c6c9fe5e0674c1060fb82931ad9"
+  },
+  "knot-resolver": {
+    "source": "https://www.knot-resolver.cz/images/favicons/favicon-32x32.png",
+    "sha256": "9c81d825b6c4c6ec91b3edaad25cf4b5a8c8b29e4670372fccb92e74bf2275cf"
+  },
+  "kubernetes": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg",
+    "sha256": "ddfa433f439a5e3adb804424c9a70413a3fc0ab610ae85cd51b5e68a8edb6de3"
+  },
+  "kyotocabinet": {
+    "source": "https://dbmx.net/kyotocabinet/icon16.png",
+    "sha256": "460c61043e27aa9973e8d149606356bc81053d96166a3889b28b97e65cc69958"
+  },
+  "labwc": {
+    "source": "https://labwc.github.io/img/labwc.png",
+    "sha256": "5a8517e703dd3b5037838c492c575c3d5730784a141e4d6607103301a0975f56"
+  },
+  "lcms2": {
+    "source": "https://www.littlecms.com/img/brand/favicon.png",
+    "sha256": "0d34485b2634d1cc3e482223ea104ace69d6ae60c0df668f7e697ecd132285f2"
+  },
+  "lftp": {
+    "source": "https://lftp.yar.ru/favicon.ico",
+    "sha256": "30ff75f6ee61506e70bfcdb9cb33233447d8cc5452662a12f42667f29aba5f0d"
+  },
+  "libreswan": {
+    "source": "https://libreswan.org/images/favicon.png",
+    "sha256": "f820f7f83f4dd931f5edd76134b278e76acb90bb4de2e9c4c104d22a30ee3549"
+  },
+  "libsdl2": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/sdl/sdl-original.svg",
+    "sha256": "41906cd2ccfa266b45ed266c7831eeed8fe0806c45f7571eecd096ecc8cada85"
+  },
+  "libsodium": {
+    "source": "https://libsodium.gitbook.io/doc/~gitbook/image?url=https%3A%2F%2F825987491-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-legacy-files%2Fo%2Fspaces%252F-LL5ibwSKuT1aNkrATMC%252Favatar.png%3Fgeneration%3D1535564186986547%26alt%3Dmedia&width=48&height=48&sign=b500a15055d1ec6d131ba3e4f75c1513&sv=3",
+    "sha256": "2978dc3d6e5cde5bcc28baf75ee1fa17615930e0c7b2d21809cd3629912cfbfa"
+  },
+  "libssh": {
+    "source": "https://www.libssh.org/wp-content/uploads/2015/01/libssh_dots.png",
+    "sha256": "ac6d006500e634aa8ccec9cda00e1b4fdd7aae8a299fa42f73fa3f93fc83ce04"
+  },
+  "libvirt": {
+    "source": "https://libvirt.org/favicon-32x32.png",
+    "sha256": "488d425b83b304146763c7486a89f1881a537177950966edda7707c43e7449f9"
+  },
+  "libwebsockets": {
+    "source": "https://libwebsockets.org/favicon.ico",
+    "sha256": "7414fa8566983ebf59df1c18e32cef6c84c54f8da37853792f0a7692240bf2e2"
+  },
+  "libzip": {
+    "source": "https://libzip.org/assets/images/favicon.ico",
+    "sha256": "30e2f8695916e84326f311f6e547517599ee8ee86fea46081fd326a7684f54c3"
+  },
+  "lighttpd": {
+    "source": "https://www.lighttpd.net/light_logo_icon.png",
+    "sha256": "594755792489605aa7ee360d4bc06f278172424b2c9400be8548754588c32997"
+  },
+  "lintian": {
+    "source": "https://lintian.debian.org/favicon.ico",
+    "sha256": "01ea4fd386bbc8e5a2797b4677d0810211c2dc2409a18df9933561d03f2450d9"
+  },
+  "linux": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg",
+    "sha256": "2342a8e3bcb6e0c07458d26e39886ea1343ad3282a7ab04cff81a53922e0db04"
+  },
+  "llvm-toolchain-19": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/llvm/llvm-original.svg",
+    "sha256": "6aeacd59ce00f7b5d1937ba8d4ac7b20e6863df97db6742d07ffd37287be0888"
+  },
+  "lua5.4": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg",
+    "sha256": "a7026d1606af9bf7299b20f5a1d46a4015e94ecdc1f0c764b047a38322a5549b"
+  },
+  "mariadb": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/mariadb/mariadb-original.svg",
+    "sha256": "aeb31e6a410bfa3833f45d52162b51bab586bd5381d5637eedc5a935557008a7"
+  },
+  "maven": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg",
+    "sha256": "2b7344ae061ac9af45cbb8c2f24de46a2e0fbba400fb9efc60071772c9d777ab"
+  },
+  "mercurial": {
+    "source": "https://www.mercurial-scm.org/_static/logo-droplets.svg",
+    "sha256": "360e185307bfb8c57243e18203f31d66a40902ed14d5576231c08b0ecee52dc6"
+  },
+  "mesa": {
+    "source": "https://mesa3d.org/favicon.ico",
+    "sha256": "25959cc438c77bfd0f980e7dd047b60cffb5f57752862be3869a89174f03953d"
+  },
+  "meson": {
+    "source": "https://mesonbuild.com/assets/images/favicon.png",
+    "sha256": "7f426818b7781e066b4853b445a2edc3be2e5090e55868f5d2df2313783b2ee5"
+  },
+  "mininet": {
+    "source": "https://mininet.org/favicon.png",
+    "sha256": "71a2c3e02cc2c8044f2d311aa4c9ce9dc4454110d080679f8a64c486a229077b"
+  },
+  "monit": {
+    "source": "https://mmonit.com/favicon.ico",
+    "sha256": "753e06a2160b72cd8faef3b0d82a48a66af86969e6a1cfe750438bce39fec5b3"
+  },
+  "monitoring-plugins": {
+    "source": "https://www.monitoring-plugins.org/resources/favicon.ico",
+    "sha256": "7bcbf3c5d43998baccd2146fc4e7f31d1b6395c9432f318ee7c0aad81d6c3bff"
+  },
+  "mosquitto": {
+    "source": "https://mosquitto.org/favicon-16x16.png",
+    "sha256": "4a195ed2882d8c435190676a54b325300495706398776bef3ae0f60fa1f15d2f"
+  },
+  "firefox-esr": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/firefox/firefox-original.svg",
+    "sha256": "7f103fdcd7baeeddcf8a7f7109f7c349d367346a78f2c947ed08d92cb279811e"
+  },
+  "munin": {
+    "source": "https://munin-monitoring.org/assets/favicons/favicon-32x32.png",
+    "sha256": "94257a829bad48cdb607df79172ac6bd2de240e474821c56730841c175090504"
+  },
+  "musl": {
+    "source": "https://musl.libc.org/musl5.svg",
+    "sha256": "6be7ed210fceb2313238951e0d3855ead03fbdcfed9d90f758a1924bb3929673"
+  },
+  "mutter": {
+    "source": "https://mutter.gnome.org/assets/favicon.png",
+    "sha256": "2e4df7af3722b5a6325244d8dfe73eaa72a29cf28a9bff2753ddf613d883d8ed"
+  },
+  "nagios4": {
+    "source": "https://www.nagios.org/wp-content/uploads/2026/08/favicon-96x96-1.png",
+    "sha256": "21cebc559316875145cd8a3db02b11423cba685f39e470b0ebc7cac2830d9f3e"
+  },
+  "nasm": {
+    "source": "https://www.nasm.us/favicon.ico",
+    "sha256": "0893e87add1253b82ca5589b4dde068c9f98106c2555864133ca90faa769fd9f"
+  },
+  "network-manager": {
+    "source": "https://networkmanager.dev/favicon.png",
+    "sha256": "dc6601e49117ce90cfe73d7f467be6920d29de345ba5b6cf0b32340d40c3e70f"
+  },
+  "nginx": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg",
+    "sha256": "030a14629a174fafa4431e8c5ad9a08758f4f29b72cc84165fda9a1525ff017c"
+  },
+  "nix": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nixos/nixos-original.svg",
+    "sha256": "12904fc47fc4695d598a2cc667aa8f1e57f4cfe3ff853039828508dafe6346bb"
+  },
+  "nmap": {
+    "source": "https://nmap.org/shared/images/tiny-eyeicon.png",
+    "sha256": "7860d3859c8323d67cd72e4e658917ad62e57d17dfbd320cea4ab33164e96855"
+  },
+  "nodejs": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg",
+    "sha256": "4070c56d06f8dfaea8a2ffaafd2f3ef857060131005e16c99a7e9ac501402098"
+  },
+  "ntpsec": {
+    "source": "https://www.ntpsec.org/favicon.ico",
+    "sha256": "dc4993cbe793995ba7160c58e265f5f9a3ffe0e819c794129c494a3ba23e8fe2"
+  },
+  "ocaml": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/ocaml/ocaml-original.svg",
+    "sha256": "191aa828a218a0055f429ac99c6d577583759cb9ddfd2c8daaaaeb2c1ea4496e"
+  },
+  "openjdk-21": {
+    "source": "https://openjdk.org/images/nanoduke.ico",
+    "sha256": "b3fcb202784bd8ca5a85e8341037d02f0fe601fa1122332f8ca9fd9eae9dc284"
+  },
+  "openjpeg2": {
+    "source": "https://www.openjpeg.org/assets/images/favicon.ico",
+    "sha256": "fbffa8baf6d218b44541c870baba637e3fbecb2c544960db2ea6055a97d3564f"
+  },
+  "openldap": {
+    "source": "https://www.openldap.org/favicon.ico",
+    "sha256": "abeda1f9e10e0808425cfd8564ec390e773fc1d67fe70d5dea1fbdc74eefe014"
+  },
+  "openssl": {
+    "source": "https://openssl-library.org/favicon.ico",
+    "sha256": "67a7601071fdbb994ad22426329549a085922c4e1af04774a9226af03018db91"
+  },
+  "opentofu": {
+    "source": "https://opentofu.org/favicons/favicon.svg",
+    "sha256": "88b25a90e551f2171dc3d99112b326f3d3426b885207a4acdf6ec824558e75cf"
+  },
+  "openvpn": {
+    "source": "https://openvpn.net/favicon.ico",
+    "sha256": "d070c490946bce9c6d9706202bd73caf4fccdb62fd0db2d98bda69c7a8eb6955"
+  },
+  "openzfs": {
+    "source": "https://openzfs.org/favicon.ico",
+    "sha256": "82028d2b3a717a1855d2ad4d3648d7a586fb5f191923bce78c69482aefda0938"
+  },
+  "partclone": {
+    "source": "https://partclone.org/images/partclone-easy-logo.png",
+    "sha256": "04c16471e7fae2fbad399cf4d605af5cafde038968386e48cac9f0b3b699ebee"
+  },
+  "pcsc-lite": {
+    "source": "https://pcsclite.apdu.fr/favicon.ico",
+    "sha256": "029cc9fa33d960ac4e5a308b72c203511b43c98b449c588a94e87cb3e3949e8e"
+  },
+  "perl": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/perl/perl-original.svg",
+    "sha256": "7e27326cc73fe0c88a4b79aa89ba5fddfd65c0dee5ad9f0c7fef0a27fec9685f"
+  },
+  "pgbackrest": {
+    "source": "https://pgbackrest.org/logo.svg",
+    "sha256": "5b9387cdbd2c5638f75e8bbd16528886ad38d51b6c6b2e676784a35e88f80f2a"
+  },
+  "pgbouncer": {
+    "source": "https://www.pgbouncer.org/images/pgbouncer-logo.svg",
+    "sha256": "850e600240b060bda2238cc62cbe349519b9a5f2c7192d3462a65b8f77d36b5b"
+  },
+  "pgpool2": {
+    "source": "https://www.pgpool.net/assets/images/pgpool-II_elephant_150x150.png",
+    "sha256": "52ef47567c64c8d4e4598a32fe83f44f86afe6f56fd423b5455a49ad4e0fab39"
+  },
+  "php8.4": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg",
+    "sha256": "fd3a18820d1e9fb612df278db1be0e5eb88908907b229d9e4117ff8a41ed204d"
+  },
+  "pipewire": {
+    "source": "https://pipewire.org/favicon.png",
+    "sha256": "c75a6865fab9da28081b32801c85edff2d1a8e6c9e9bf859e370ea03a0b46fad"
+  },
+  "pixman": {
+    "source": "https://pixman.org/parrot.jpg",
+    "sha256": "a3b63298d00c6cb382dff8f929be77eacbf10357fa61196249b6fc8e5ad08186"
+  },
+  "podman": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/podman/podman-original.svg",
+    "sha256": "821c3e132d06cdddca1d47632c9087ddc5aa6466924f71633efb58d388036fd8"
+  },
+  "postfix": {
+    "source": "https://www.postfix.org/favicon.ico",
+    "sha256": "aa8656f9b216a9a94f20338d3f86dc4ae12695263eeaaef98fc08c31df8bcb05"
+  },
+  "postgis": {
+    "source": "https://postgis.net/favicon/favicon.svg",
+    "sha256": "17c6425cfd5f0cd466e8d17cb71b5c9b88ad0e48df4030090710dc3c31905424"
+  },
+  "postgresql-17": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+    "sha256": "b8c75beab5f580a070e945fcf4e63c764f2e6f5f8c0f44f9df881faa53545486"
+  },
+  "privoxy": {
+    "source": "https://www.privoxy.org/favicon.ico",
+    "sha256": "5f4d28407b9d0b53cf08202b300337937b403716f79ffa72d1d29538cff75629"
+  },
+  "prometheus": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg",
+    "sha256": "0139a733c36144a1f2f748c2d2a2056f98b7d093e3e880fe44b82ac7e351073a"
+  },
+  "pypy3": {
+    "source": "https://pypy.org/favicon2.ico",
+    "sha256": "1331ddd6ee0366a8d4a31075b9d2d49069ab7dd80e92b980578e6a7a4bfa5376"
+  },
+  "python-virtualenv": {
+    "source": "https://virtualenv.pypa.io/en/latest/_static/virtualenv.svg",
+    "sha256": "ac10f2dffafebbab4ffbe5c4527999573d5a6665e4a6c22bd83ed775b9776cf6"
+  },
+  "qemu": {
+    "source": "https://www.qemu.org/assets/favicons/favicon-32x32.png",
+    "sha256": "8dff91c55109bef0018511fd76b72ba5a2df3a9e2a45cf33d054fe4654dfd2b3"
+  },
+  "qt6-base": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/qt/qt-original.svg",
+    "sha256": "ac151f17ba10ceebd48902746ac97df9f5a8483ed73917f44be09464651d72c6"
+  },
+  "rabbitmq-server": {
+    "source": "https://www.rabbitmq.com/img/rabbitmq-logo.svg",
+    "sha256": "09897333feeb6821c41e420d788ef91c0ef737e115c83607d39affa2687a4066"
+  },
+  "racket": {
+    "source": "https://www.racket-lang.org/favicon.ico",
+    "sha256": "bd57227c406accb19a7aac99a15b8053a52a32fa0e76541436684241644c85be"
+  },
+  "re2c": {
+    "source": "https://re2c.org/_static/favicon.ico",
+    "sha256": "2d01fa958b5e6d72c87c245ccc4a325669ae66c4867521ef45087da6f06c0d98"
+  },
+  "rebar3": {
+    "source": "https://www.rebar3.org/favicons/favicon.ico",
+    "sha256": "93c95cbdc221849f19e19dbcdf6a7290a76e533267a2da0288580cc277293880"
+  },
+  "redis": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg",
+    "sha256": "c3e3be5e6eadfacffbea15285f4a6f45e6b88412996261d261628d9b82e2efb9"
+  },
+  "repmgr": {
+    "source": "https://www.repmgr.org/favicon.ico",
+    "sha256": "525a1fc2f61705fd9eb8d8387d3cd45154a2b527c38c48dc323246b23d0f48d2"
+  },
+  "rocksdb": {
+    "source": "https://rocksdb.org/static/favicon.png",
+    "sha256": "213334613b3b7b628abf9f08a90e6e5a71a8c40a5b4b1605cfec4dcea2846bc4"
+  },
+  "rpm": {
+    "source": "https://rpm.org/favicon.ico",
+    "sha256": "01e077e58e0b4b3af8fc9e9ddbd575458a4108e694681adba1de61d877892d3d"
+  },
+  "rrdtool": {
+    "source": "https://oss.oetiker.ch/rrdtool/inc/favicon.ico",
+    "sha256": "dbfad7fc9f80bce19490ac0ce80e2510f3504db2cbc9544896d150b52fe090c5"
+  },
+  "rspamd": {
+    "source": "https://rspamd.com/favicon.ico",
+    "sha256": "d6ef812c77da5ed862498ef1cbf64de907a840e26f619c7f9862fe17b1be7c6a"
+  },
+  "rsyslog": {
+    "source": "https://www.rsyslog.com/files/2018/02/cropped-rsyslog-logo-512x512-32x32.png",
+    "sha256": "25d612d2905aba0c05d8554c466bfff361aa03ece8a0a3879f4b523013ba195d"
+  },
+  "ruby3.3": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg",
+    "sha256": "8bf7fe2d94ff1d93672a04831ac9fd784c887be587e1e4fde5eb6660bde455cb"
+  },
+  "rustc": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg",
+    "sha256": "2bfebc18d4322446502fcdc3f4661ab9247134426073d76b0efb6b73df2dbc8e"
+  },
+  "samba": {
+    "source": "https://www.samba.org/samba/style/2010/grey/favicon.ico",
+    "sha256": "55b181d0e13fb5206e18c4a448da984e3603346606ef9eaa6f63b1607630cb9a"
+  },
+  "seabios": {
+    "source": "https://www.seabios.org/assets/images/favicon.png",
+    "sha256": "9eddcf047a36bb0f6e2a978e19c5d8c83acf63f751eea4372abfc832058a1d3b"
+  },
+  "shellcheck": {
+    "source": "https://www.shellcheck.net/favicon.ico",
+    "sha256": "6d6a2e30e054cceab9280906b70f0d3468d731b12023dcab0b66167123f50c9b"
+  },
+  "sqlite3": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg",
+    "sha256": "d525cb8c954537b6adec7d8e43bcc9934dd12dc2eaf1cddad2c65d688aa68fce"
+  },
+  "sqlitebrowser": {
+    "source": "https://sqlitebrowser.org/favicon.ico",
+    "sha256": "32b6b3a89afd20841647738e9f914b5e1dadee54e29ca6fa08f5d71df2b9ed27"
+  },
+  "squid": {
+    "source": "https://www.squid-cache.org/favicon.ico",
+    "sha256": "686ae7dd1084ee5c25d27281f597f8984624867428108afc109172a7667792dd"
+  },
+  "strace": {
+    "source": "https://strace.io/favicon-32x32.png",
+    "sha256": "3e1b8bf12cbd4e3b85d58ddf558f4fbdff0280db974233c9d79e8a53e909f176"
+  },
+  "subversion": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/subversion/subversion-original.svg",
+    "sha256": "850a2bf42a5cf741d60ac6fee9f4b573526c0e6658b23472db490f6a2e1f2206"
+  },
+  "sudo": {
+    "source": "https://www.sudo.ws/favicon/favicon-32x32.png",
+    "sha256": "8d03b20af635304668016931860f000780bfd6c8928e2d2665c1a852ffa49d2d"
+  },
+  "sway": {
+    "source": "https://swaywm.org/favicon.ico",
+    "sha256": "0ae32189b62c6651f77b20db504324426dd2d7004a3e554b12c05c7a5f155f8f"
+  },
+  "swi-prolog": {
+    "source": "https://www.swi-prolog.org/favicon.ico",
+    "sha256": "8bcdb29f9536dfd2e240e7836d6118c497547a3f99163f80cd13ae0b58ad6042"
+  },
+  "swig": {
+    "source": "https://www.swig.org/favicon.ico",
+    "sha256": "f6acf6aa5177d2aaf65a96bd386b6d70245ba90b972d7c47b07493dd64498d9a"
+  },
+  "systemd": {
+    "source": "https://systemd.io/favicon.png",
+    "sha256": "1b1df1c620c352b4c8c620529887ba47b30d360d20a2b5a88f929f8fe4db2122"
+  },
+  "tinc": {
+    "source": "https://www.tinc-vpn.org/favicon.ico",
+    "sha256": "45953a9711b57dfdf658f133db5eed02383e1557c8bbcb169a84346a8397d8e5"
+  },
+  "tor": {
+    "source": "https://www.torproject.org/static/images/favicon/favicon.ico",
+    "sha256": "b8a777f465c56b0f7cac3238a5fcd74c0135a2b7f08170f7e8afa0921b7264b7"
+  },
+  "umoci": {
+    "source": "https://umo.ci/images/favicon.png",
+    "sha256": "74f48790586bbb4851f234f56744a65276faaf41ef07d0bd5c41347f0e496d9e"
+  },
+  "universal-ctags": {
+    "source": "https://ctags.io/public/favicon.ico",
+    "sha256": "90d4e62e80732e9202984e4cd5e2ce3bba01d0c9b5e814581492b5e3d091e779"
+  },
+  "unixodbc": {
+    "source": "https://www.unixodbc.org/favicon.ico",
+    "sha256": "b19dc93569fca9b768a695549352d122e54ce5790733905d0cb39408d855947c"
+  },
+  "valgrind": {
+    "source": "https://valgrind.org/favicon.ico",
+    "sha256": "0f7698e95a1f9c5a5858d5e5cd48b722e87f2a74344f71ebe28ffba8ef4e8f82"
+  },
+  "valkey": {
+    "source": "https://valkey.io/img/favicon/favicon-32x32.png",
+    "sha256": "ef0707c0699f03d3f3f6b68a11821094b09029a05a4a86901366299bb3c47567"
+  },
+  "varnish": {
+    "source": "https://vinyl-cache.org/_static/vinyl-cache-symbol-crop-square.svg",
+    "sha256": "3d68f4aa52c130eaa7379b52f0649e8fa22aa40a570673bb8faf2500daea7248"
+  },
+  "wireguard-tools": {
+    "source": "https://www.wireguard.com/img/icons/favicon-16.png",
+    "sha256": "4b038981646716464450fbb9e7e1ec193580abf130dd4f360f56edaa91e802f4"
+  },
+  "wireshark": {
+    "source": "https://www.wireshark.org/favicon.ico",
+    "sha256": "774c3fe399769cd57505a7fb49225d0435c8063df7a651499e0bc689534f7853"
+  },
+  "wolfssl": {
+    "source": "https://www.wolfssl.com/wordpress/wp-content/uploads/2017/07/cropped-wolf-square-32x32.png",
+    "sha256": "0ffeddc374a18a8837cae3ee64e7668817af5196855f08ed500c617638f59037"
+  },
+  "xapian-core": {
+    "source": "https://xapian.org/apple-touch-icon-precomposed.png",
+    "sha256": "eeb29157a986ffba37114f845f8072b76ab23173abce628d9d3497fd3da3aa40"
+  },
+  "xen": {
+    "source": "https://xenproject.org/favicon-32x32.png",
+    "sha256": "30a0a5c654b9c0fa8dd5580f5527475a49b266359f3056a9e76547cf34ba6766"
+  },
+  "xerces-c": {
+    "source": "https://xerces.apache.org/favicon.ico",
+    "sha256": "f453f202cbc58786213d57f9b43cda0734c75f34d47ae7ae2e726d18963e2fd0"
+  },
+  "xz-utils": {
+    "source": "https://tukaani.org/images/tukaani_32x32.png",
+    "sha256": "94ce0990538008998130d767a1dc4537e7852e1aa0f5b305f78284465681103e"
+  },
+  "zabbix": {
+    "source": "https://www.zabbix.com/favicon_48x48.png",
+    "sha256": "80b7ddc0989bed81c398fac3ead09b3cb3f5c447abec9b8453d7fa6fc304a253"
+  },
+  "zephyr": {
+    "source": "https://www.zephyrproject.org/wp-content/uploads/2023/04/cropped-zephyr_logo_r_color_negative_minimum-150x150.png",
+    "sha256": "8cc05d6b0f3267b1f5ae321944661ea5b00114174ea3f4d521915f91646c8f2f"
+  },
+  "zlib": {
+    "source": "https://zlib.net/favicon.ico",
+    "sha256": "12869ef7b796604cf87f7ec168eea618d6725f658b967988caf13a8ce86d1960"
+  },
+  "zsh": {
+    "source": "https://www.zsh.org/favicon.svg",
+    "sha256": "40720724b95314bb155346c936a7dba733e318db1d191a8deb6648166825ee95"
+  },
+  "openssh": {
+    "source": "https://www.openssh.org/images/openssh.gif",
+    "sha256": "c4468b2c17cf17716a1bbb0bcf4e07ac4093b78bd322150c6a31dae5f058a4ba"
+  },
+  "rsync": {
+    "source": "https://rsync.samba.org/newrsynclogo.jpg",
+    "sha256": "f7c94b90477e16634e098fc8c8a5f4ee3f055e60756edf32684583216db69fd6"
+  },
+  "yara": {
+    "source": "https://virustotal.github.io/yara/images/logo.png",
+    "sha256": "b004e25f09a763458270d1cbfe530c39c02e84680912b11227e29dc36292b97e"
+  },
+  "bzip2": {
+    "source": "https://www.sourceware.org/bzip2/images/bzip2-logo.png",
+    "sha256": "8fad7c28a1eb10b60a8ab61b2ff351f36e11c054acc27dc6dedc0e7d36206d90"
+  },
+  "jq": {
+    "source": "https://jqlang.org/jq.svg",
+    "sha256": "063b611d95eba490ca23468432dd373bfa9251a3608e18c1e526cf521816bf1d"
+  },
+  "caddy": {
+    "source": "https://caddyserver.com/resources/images/favicon.png",
+    "sha256": "75d517c4b90c6fefd87e6787aebc16e58a939c8774bf774c5c219f8421d41e40"
+  },
+  "7zip": {
+    "source": "https://raw.githubusercontent.com/ip7z/7zip/HEAD/CPP/7zip/UI/FileManager/7zipLogo.ico",
+    "sha256": "883c1f39a08a634c6ed6bc4e1b11fab0015ee28bf987625c9869ed66425060cb"
+  },
+  "age": {
+    "source": "https://raw.githubusercontent.com/FiloSottile/age/HEAD/logo/logo.png",
+    "sha256": "cfa2c10c8e0a5272e48632bdc4c70afee80611b5bccc2cd671ff94421448f8de"
+  },
+  "amanda": {
+    "source": "https://raw.githubusercontent.com/zmanda/amanda/HEAD/rest-server/public/favicon.ico",
+    "sha256": "807fa49b7dc88b46bc6c9d432ad96d28ed42a71e0ce8817301dec8dd75592d96"
+  },
+  "appstream": {
+    "source": "https://raw.githubusercontent.com/ximion/appstream/HEAD/docs/images/src/png/appstream-logo.png",
+    "sha256": "c7bfe28c62cdf59002f8fa810c02f5b880eb51cf9d34ce9b0bed877205ac0f1f"
+  },
+  "borgbackup": {
+    "source": "https://raw.githubusercontent.com/borgbackup/borg/HEAD/docs/_static/logo.png",
+    "sha256": "bc761100ae8f6b0e206b68cb4ecd1270e03a7b62c0b9af5eca31697c7e5e8868"
+  },
+  "bpftrace": {
+    "source": "https://raw.githubusercontent.com/iovisor/bpftrace/HEAD/images/bpftrace_Full_Logo-Black.svg",
+    "sha256": "0b4ea2091c86349ce9b4fde54dc328e9fce716986954362476ecdbe7679947c2"
+  },
+  "btop": {
+    "source": "https://raw.githubusercontent.com/aristocratos/btop/HEAD/Img/logo.png",
+    "sha256": "6ca86d910a29074065097c185b3db173b809d814de5432a2a9d00583be2fec60"
+  },
+  "can-utils": {
+    "source": "https://raw.githubusercontent.com/linux-can/can-logos/master/png/SocketCAN-logo-60dpi.png",
+    "sha256": "7c21d668af9d9568be19e30df20e879fde0ff225f7949bef9c580979aee1c315"
+  },
+  "ceph": {
+    "source": "https://raw.githubusercontent.com/ceph/ceph/HEAD/doc/logo.png",
+    "sha256": "c24a5a5e65f21a6230c61ed572818950ed9a70717a12e17e9ac5eb667fe997d7"
+  },
+  "colord": {
+    "source": "https://raw.githubusercontent.com/hughsie/colord/HEAD/doc/website/favicon.ico",
+    "sha256": "7a09033d29e5aa59273785a1c88a55a4a6553c90249a14865c43c73db01d2cd8"
+  },
+  "dav1d": {
+    "source": "https://raw.githubusercontent.com/videolan/dav1d/HEAD/doc/dav1d_logo.png",
+    "sha256": "1c87ca7200f0bb6e2f6b5f539f7e705a98ffd463103c20062192c705a877b780"
+  },
+  "graphite-web": {
+    "source": "https://raw.githubusercontent.com/graphite-project/graphite-web/HEAD/webapp/content/img/favicon.ico",
+    "sha256": "d8f0d1f6df92efec2849084236e33d378a2cb2882a1064d35ae2bceb5b30e97a"
+  },
+  "incus": {
+    "source": "https://raw.githubusercontent.com/lxc/incus/HEAD/doc/.sphinx/_static/favicon.ico",
+    "sha256": "7baf0097a2d4bfaf9e2fb71daed75768bcaa345fadb77d060b9b57eb9f444931"
+  },
+  "kwin": {
+    "source": "https://raw.githubusercontent.com/KDE/kwin/HEAD/logo.png",
+    "sha256": "527ff446017339413b789d03dcb81db0dc01a3bd9eaadadb9f03054dff7b3baf"
+  },
+  "nats-server": {
+    "source": "https://raw.githubusercontent.com/nats-io/nats-server/HEAD/logos/nats-horizontal-color.png",
+    "sha256": "0859bc2eb022dc2d49336dc01a0c839aceba854cd08385d0a82fe6c5788a21c1"
+  },
+  "ndpi": {
+    "source": "https://raw.githubusercontent.com/ntop/nDPI/HEAD/doc/img/logo.png",
+    "sha256": "42b9a1d282d66aa0e3000f0437c115aa6edb810525eec40afdf1c2bfa78764d4"
+  },
+  "nsd": {
+    "source": "https://raw.githubusercontent.com/NLnetLabs/nsd/HEAD/doc/manual/resources/favicon.ico",
+    "sha256": "3c119bcad0b843c15d564d9fc288f55977cfbe29b4b84439555907cbdd5a9f67"
+  },
+  "opensbi": {
+    "source": "https://raw.githubusercontent.com/riscv-software-src/opensbi/HEAD/docs/riscv_opensbi_logo_final_color.png",
+    "sha256": "21522892aa761f3186011dbffb6410e23b8ab0a7974599973e4adde8884c7cb5"
+  },
+  "openvswitch": {
+    "source": "https://raw.githubusercontent.com/openvswitch/ovs/HEAD/Documentation/_static/logo.png",
+    "sha256": "54629dafcf904ac1ce25c6ade085ffc56fcbe7579041a7bd42dbdda3ee7c97f6"
+  },
+  "rclone": {
+    "source": "https://rclone.org/img/logo_on_light__horizontal_color.svg",
+    "sha256": "8a45c7214d6818b8e71ea9de26fb0ce3895ba49f6ed08291cc2ecfcceb90daeb"
+  },
+  "restic": {
+    "source": "https://raw.githubusercontent.com/restic/restic/HEAD/doc/logo/logo.png",
+    "sha256": "75cb6000d32b03d6be369c610c62e395e16dfa893f3c79c3114c7fc700a7a729"
+  },
+  "simdjson": {
+    "source": "https://raw.githubusercontent.com/lemire/simdjson/HEAD/images/logo.png",
+    "sha256": "a93e7a293e9e9bd3639680673683f265a49ccc1da0c0c0f9e785a3c5355861c4"
+  },
+  "u-boot": {
+    "source": "https://raw.githubusercontent.com/u-boot/u-boot/HEAD/tools/logos/u-boot_logo.svg",
+    "sha256": "7adc77c0f2f6f8266deedf95cebdf08c54a784be020a3e9556f1bc8143d909f8"
+  },
+  "uwsgi": {
+    "source": "https://raw.githubusercontent.com/unbit/uwsgi/HEAD/logo_uWSGI.png",
+    "sha256": "c0f9a144f5534d0d5fe056a9f62142f042c73fc69f9d99ce0dd20ef2fa751637"
+  },
+  "xdg-desktop-portal": {
+    "source": "https://raw.githubusercontent.com/flatpak/xdg-desktop-portal/HEAD/doc/favicon.ico",
+    "sha256": "abd6b0e62eb8abbca03b7c21773341cb7e5af9f1686e044cae8abde589599bcc"
+  },
+  "zstd": {
+    "source": "https://raw.githubusercontent.com/facebook/zstd/dev/doc/images/zstd_logo86.png",
+    "sha256": "0361792ed7247fd0061ed0a8265a915d973fe5209fdc9ee1aebe31ad2bacca1b"
+  }
+}

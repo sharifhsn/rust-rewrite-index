@@ -1,0 +1,49 @@
+"""Check all published local paths and source-backed status relationships."""
+import json
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote,urlsplit,parse_qs
+root=Path(__file__).resolve().parent/'dist'
+projects=json.loads((root/'catalog.json').read_text())
+class Links(HTMLParser):
+    def handle_starttag(self,tag,attrs):
+        for key,value in attrs:
+            if key in ('src','href') and value and value.startswith('/'):
+                dest=root/unquote(urlsplit(value).path).lstrip('/')
+                assert dest.exists(),(file,value)
+                if dest.is_dir():assert (dest/'index.html').is_file(),(file,value)
+for file in root.rglob('*.html'):
+    Links().feed(file.read_text())
+assert len({p['id'] for p in projects})==len(projects)
+assert len(list((root/'projects').glob('*/index.html')))==len(projects)
+for p in projects:
+    assert bool(p['cases'])==(p['status'] not in ('research','searched','unassessed'))
+    assert all(c['checked'] and c['url'].startswith('https://') for c in p['cases'])
+    assert p['upstream'] or p.get('source')
+    assert p['architecture'] or p.get('layout') or p['parts']
+print('Passed all local paths and project record checks.',len(projects),'projects.')
+# The Software Map is not linked from this site (Sharif, Dec 8).
+assert not any('software-map.pages.dev' in f.read_text() for f in root.rglob('*.html'))
+print('Verified no Software Map links.')
+# Browser-cache compatibility: HTML must point to the JS/CSS for this release.
+import hashlib,re
+home=(root/'index.html').read_text()
+for name in ('style.css','directory.js','repo-preview.js'):
+    content=(root/name).read_bytes()
+    base=Path(name)
+    url=f"/assets/{base.stem}.{hashlib.sha256(content).hexdigest()[:16]}{base.suffix}"
+    assert '"'+url+'"' in home,name
+    assert (root/url.lstrip('/')).read_bytes()==content,name
+    assert f'="{"/"+name}"' not in home,name
+data=json.loads(re.search(r'id="directory-data">(.*?)</script>',home,re.S)[1])
+for row in data['rows']:
+    for peer in ([row['effort']] if row['effort'] else []):
+        check=peer.get('coverage')
+        if check:
+            assert check['brief'] and check['gap'],row['id']
+            assert f'id="{check["anchor"]}"' in (root/'projects'/row['id']/'index.html').read_text()
+assert len(data['rows'])==sum(max(1,len({c['status'] for c in p['cases']})) for p in projects)
+assert len({(row['id'],row['scope']) for row in data['rows']})==len(data['rows'])
+assert len({(row['id'],row['anchor']) for row in data['rows']})==len(data['rows'])
+assert not any('Coverage spot check' in f.read_text() for f in (root/'projects').rglob('index.html'))
+print('Verified versioned UI assets; no coverage spot checks shown.')

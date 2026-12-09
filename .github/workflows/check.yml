@@ -1,0 +1,34 @@
+name: Check
+on:
+  pull_request:
+    paths: ['contributions/**', 'site/**', '.github/workflows/check.yml']
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Changed submission files
+        id: changed
+        run: |
+          files=$(git diff --name-only --diff-filter=AM "origin/${{ github.base_ref }}...HEAD" -- 'contributions/*.json' | tr '\n' ' ')
+          echo "files=$files" >> "$GITHUB_OUTPUT"
+      - name: Check submissions against GitHub
+        if: steps.changed.outputs.files != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 site/check_contribution.py ${{ steps.changed.outputs.files }}
+      - name: Other open pull requests for the same projects
+        if: steps.changed.outputs.files != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 site/claims.py --pr ${{ github.event.pull_request.number }} ${{ steps.changed.outputs.files }}
+      - name: Build and verify the site
+        run: python3 site/build.py && python3 site/verify.py

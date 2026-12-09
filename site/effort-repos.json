@@ -1,0 +1,15 @@
+{
+  "https://rust-for-linux.com/": "rust-for-linux/linux",
+  "https://cranelift.dev/": "bytecodealliance/wasmtime",
+  "https://www.qemu.org/docs/master/devel/rust.html": "qemu/qemu",
+  "https://docs.ruby-lang.org/en/3.3/yjit/yjit_md.html": "ruby/ruby",
+  "https://www.chromium.org/Home/chromium-security/quarterly-updates/": "chromium/chromium",
+  "https://docs.rs/fuse3/latest/fuse3/": "sherlock-holo/fuse3",
+  "https://docs.rs/netlink_arena/latest/netlink_arena/": "nocduro/netlink_arena",
+  "https://docs.rs/lrlex/latest/lrlex/": "softdevteam/grmtools",
+  "https://docs.rs/crabtables/latest/crabtables/": "finnbear/crabtables",
+  "https://docs.rs/crate/rust-fs-xfs/0.12.1": "antimatter-studios/rust-fs-xfs",
+  "https://docs.rs/fs-xfs/latest/fs_xfs/": "danifunker/rusty-backup",
+  "https://docs.rs/ruzstd/latest/ruzstd/": "killingspark/zstd-rs",
+  "https://docs.rs/unearth/latest/unearth/mdraid/index.html": "marcelroozekrans/unearth"
+}

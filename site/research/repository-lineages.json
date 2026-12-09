@@ -1,0 +1,391 @@
+{
+  "parallel": {
+    "https://github.com/mmstick/parallel": {
+      "url": "https://gitlab.redox-os.org/redox-os/parallel",
+      "updated": "2023-03-21",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "master",
+      "sha": "b3160a832d3cc9833a5f712065f50ef3a8270ed1",
+      "note": "The archived mmstick repository points to the Redox rewrite on GitLab. On November 30, 2026 the successor’s Git endpoint advertised master at b3160a832d3c. Its tip is the March 21, 2023 merge “Fixes and upgrades.” Software Heritage independently preserved the same branch tip in April 2024. December 4, 2017 dates the retired GitHub repository.",
+      "sources": [
+        {
+          "title": "Maintainer’s successor notice",
+          "url": "https://github.com/mmstick/parallel"
+        },
+        {
+          "title": "Archived GitLab origin and branch snapshot",
+          "url": "https://archive.softwareheritage.org/browse/snapshot/ca5cf9c8d12187e4871b854cba6535a043ebfa85/"
+        },
+        {
+          "title": "Dated successor commit",
+          "url": "https://archive.softwareheritage.org/browse/revision/b3160a832d3cc9833a5f712065f50ef3a8270ed1/"
+        },
+        {
+          "title": "Redox GitLab commit",
+          "url": "https://gitlab.redox-os.org/redox-os/parallel/-/commit/b3160a832d3cc9833a5f712065f50ef3a8270ed1"
+        }
+      ]
+    }
+  },
+  "swi-prolog": {
+    "https://github.com/mthom/scryer-prolog": {
+      "url": "https://codeberg.org/mthom/scryer-prolog",
+      "updated": "2026-12-02",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "master",
+      "sha": "b7d848cb7931dec3d081da5a882379533afcbbb3",
+      "note": "Scryer’s own project website links the Codeberg repository. On November 30 its Git endpoint advertised master at 46d960129111, whose commit is dated November 29, 2026. The previously indexed GitHub master tip 47f2c4e7cf92 was dated November 15; the sources do not establish that GitHub has formally been retired.",
+      "sources": [
+        {
+          "title": "Scryer project website and source link",
+          "url": "https://www.scryer.pl/"
+        },
+        {
+          "title": "Checked Codeberg commit",
+          "url": "https://codeberg.org/mthom/scryer-prolog/commit/46d96012911119e8448d177b9bb9797b5f4e89e1"
+        },
+        {
+          "title": "Previously indexed GitHub repository",
+          "url": "https://github.com/mthom/scryer-prolog"
+        }
+      ]
+    }
+  },
+  "glibc": {
+    "https://github.com/redox-os/relibc": {
+      "url": "https://gitlab.redox-os.org/redox-os/relibc",
+      "updated": "2026-12-07",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "master",
+      "sha": "ca464470fba5777014f9e1b75e6d98504f664d22",
+      "note": "The indexed GitHub repository identifies itself as a mirror of this GitLab source. On 2026-11-30, Git transport advertised master at fb9c8eb0a7d1cccffa6ba0e541f08e0113091e3a; the fetched commit is dated 2026-11-28. The date is the repository tip, not a claim about every feature.",
+      "sources": [
+        {
+          "title": "Indexed repository identifies canonical mirror source",
+          "url": "https://github.com/redox-os/relibc"
+        },
+        {
+          "title": "Verified GitLab branch commit",
+          "url": "https://gitlab.redox-os.org/redox-os/relibc/-/commit/fb9c8eb0a7d1cccffa6ba0e541f08e0113091e3a"
+        }
+      ]
+    }
+  },
+  "musl": {
+    "https://github.com/redox-os/relibc": {
+      "url": "https://gitlab.redox-os.org/redox-os/relibc",
+      "updated": "2026-12-07",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "master",
+      "sha": "ca464470fba5777014f9e1b75e6d98504f664d22",
+      "note": "The indexed GitHub repository identifies itself as a mirror of this GitLab source. On 2026-11-30, Git transport advertised master at fb9c8eb0a7d1cccffa6ba0e541f08e0113091e3a; the fetched commit is dated 2026-11-28. The date is the repository tip, not a claim about every feature.",
+      "sources": [
+        {
+          "title": "Indexed repository identifies canonical mirror source",
+          "url": "https://github.com/redox-os/relibc"
+        },
+        {
+          "title": "Verified GitLab branch commit",
+          "url": "https://gitlab.redox-os.org/redox-os/relibc/-/commit/fb9c8eb0a7d1cccffa6ba0e541f08e0113091e3a"
+        }
+      ]
+    }
+  },
+  "klibc": {
+    "https://github.com/redox-os/relibc": {
+      "url": "https://gitlab.redox-os.org/redox-os/relibc",
+      "updated": "2026-12-07",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "master",
+      "sha": "ca464470fba5777014f9e1b75e6d98504f664d22",
+      "note": "The indexed GitHub repository identifies itself as a mirror of this GitLab source. On 2026-11-30, Git transport advertised master at fb9c8eb0a7d1cccffa6ba0e541f08e0113091e3a; the fetched commit is dated 2026-11-28. The date is the repository tip, not a claim about every feature.",
+      "sources": [
+        {
+          "title": "Indexed repository identifies canonical mirror source",
+          "url": "https://github.com/redox-os/relibc"
+        },
+        {
+          "title": "Verified GitLab branch commit",
+          "url": "https://gitlab.redox-os.org/redox-os/relibc/-/commit/fb9c8eb0a7d1cccffa6ba0e541f08e0113091e3a"
+        }
+      ]
+    }
+  },
+  "grub2": {
+    "https://github.com/redox-os/bootloader": {
+      "url": "https://gitlab.redox-os.org/redox-os/bootloader",
+      "updated": "2026-11-05",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "master",
+      "sha": "f3d9261b5fc81418c259c5059f46ee7087e86ed8",
+      "note": "The indexed GitHub repository identifies itself as a mirror of this GitLab source. On 2026-11-30, Git transport advertised master at f3d9261b5fc81418c259c5059f46ee7087e86ed8; the fetched commit is dated 2026-11-05. The date is the repository tip, not a claim about every feature.",
+      "sources": [
+        {
+          "title": "Indexed repository identifies canonical mirror source",
+          "url": "https://github.com/redox-os/bootloader"
+        },
+        {
+          "title": "Verified GitLab branch commit",
+          "url": "https://gitlab.redox-os.org/redox-os/bootloader/-/commit/f3d9261b5fc81418c259c5059f46ee7087e86ed8"
+        }
+      ]
+    }
+  },
+  "librsvg": {
+    "https://github.com/GNOME/librsvg": {
+      "url": "https://gitlab.gnome.org/GNOME/librsvg",
+      "updated": "2026-11-13",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "main",
+      "sha": "a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e",
+      "note": "The indexed GitHub repository identifies itself as a mirror of this GitLab source. On 2026-11-30, Git transport advertised main at a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e; the fetched commit is dated 2026-11-13. The date is the repository tip, not a claim about every feature.",
+      "sources": [
+        {
+          "title": "Indexed repository identifies canonical mirror source",
+          "url": "https://github.com/GNOME/librsvg"
+        },
+        {
+          "title": "Verified GitLab branch commit",
+          "url": "https://gitlab.gnome.org/GNOME/librsvg/-/commit/a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e"
+        }
+      ]
+    }
+  },
+  "openssh": {
+    "https://github.com/warp-tech/russh": {
+      "url": "https://github.com/Eugeny/russh",
+      "updated": "2026-12-05",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "main",
+      "sha": "047b5ae8b3dfa49fa1d5dd4d01bf32c5aef8c57d",
+      "note": "The indexed GitHub URL redirects to Eugeny/russh. On November 30, 2026 its Git endpoint advertised main at the cited commit, dated November 22. This verifies the repository location and tip, not founding authorship or OpenSSH stewardship.",
+      "sources": [
+        {
+          "title": "Indexed repository redirect",
+          "url": "https://github.com/warp-tech/russh"
+        },
+        {
+          "title": "Verified current repository commit",
+          "url": "https://github.com/Eugeny/russh/commit/ba6e2c165ccc71761004560cbd590d64db09b25d"
+        }
+      ]
+    }
+  },
+  "systemd": {
+    "https://docs.openeuler.org/en/docs/25.03/server/administration/sysmaster/overview.html": {
+      "url": "https://atomgit.com/openeuler/sysmaster",
+      "updated": "2026-12-08",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "master",
+      "sha": "244826630dbbcaf81369261d9f6d648d31714139",
+      "note": "The project’s GitHub README says development migrated to AtomGit. Its current Git transport advertised master at e67f6fc19be3 on November 30, 2026; the fetched tip is a documentation merge dated November 12. This is a repository tip, not proof of a substantive code change on that date.",
+      "sources": [
+        {
+          "title": "Project migration notice",
+          "url": "https://github.com/sysmaster-online/sysmaster"
+        },
+        {
+          "title": "Canonical AtomGit repository",
+          "url": "https://atomgit.com/openeuler/sysmaster"
+        },
+        {
+          "title": "openEuler sysMaster documentation",
+          "url": "https://docs.openeuler.org/en/docs/25.03/server/administration/sysmaster/overview.html"
+        }
+      ]
+    }
+  },
+  "tar": {
+    "https://github.com/alexcrichton/tar-rs": {
+      "url": "https://github.com/composefs/tar-rs",
+      "updated": "2026-12-01",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "main",
+      "sha": "a7a9f7ce0d7390977d14d63ce66dc183dd172268",
+      "note": "The indexed GitHub URL redirects to composefs/tar-rs. On November 30, 2026 Git transport advertised main at the cited commit, dated November 24. The redirect establishes repository location, not the original tar project’s stewardship.",
+      "sources": [
+        {
+          "title": "Indexed repository redirect",
+          "url": "https://github.com/alexcrichton/tar-rs"
+        },
+        {
+          "title": "Current source commit",
+          "url": "https://github.com/composefs/tar-rs/commit/e0127f17781a00f460330373a79196e3b5e30d56"
+        }
+      ]
+    }
+  },
+  "btrfs-progs": {
+    "https://github.com/rustutils/btrfsutils": {
+      "url": "https://gitlab.com/rustutils/btrfsutils",
+      "updated": "2026-11-24",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "master",
+      "sha": "6d4b35a28ef99f24d3e04999613e8a43c91912cb",
+      "note": "rustutils describes GitLab as its development home and GitHub as a mirror. On November 30, 2026 both Git transports advertised master at the cited release commit dated November 24.",
+      "sources": [
+        {
+          "title": "rustutils hosting and mirror policy",
+          "url": "https://rustutils.com/"
+        },
+        {
+          "title": "Canonical GitLab repository",
+          "url": "https://gitlab.com/rustutils/btrfsutils"
+        },
+        {
+          "title": "GitHub mirror",
+          "url": "https://github.com/rustutils/btrfsutils"
+        }
+      ]
+    }
+  },
+  "libssh2": {
+    "https://github.com/warp-tech/russh": {
+      "url": "https://github.com/Eugeny/russh",
+      "updated": "2026-12-05",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "main",
+      "sha": "047b5ae8b3dfa49fa1d5dd4d01bf32c5aef8c57d",
+      "note": "The indexed GitHub URL redirects to Eugeny/russh. On November 30, 2026 its Git endpoint advertised main at the cited commit, dated November 22. This verifies the repository location and tip, not founding authorship or OpenSSH stewardship.",
+      "sources": [
+        {
+          "title": "Indexed repository redirect",
+          "url": "https://github.com/warp-tech/russh"
+        },
+        {
+          "title": "Verified current repository commit",
+          "url": "https://github.com/Eugeny/russh/commit/ba6e2c165ccc71761004560cbd590d64db09b25d"
+        }
+      ]
+    }
+  },
+  "coreutils": {
+    "https://github.com/AiBrush/coreutils-rs": {
+      "url": "https://github.com/AiBrush/fcoreutils",
+      "updated": "2026-03-17",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "main",
+      "sha": "29d0bfab6616bff965663bba21cf40510731631a",
+      "note": "The indexed repository was archived on February 23, 2026. The 0.22.0 published crate README links AiBrush/fcoreutils; on November 30 its Git main advertised the cited March 17 tip. Fetched Git history contains indexed tip ac554c0fbb5c as an ancestor, confirming continuity rather than an owner-name inference.",
+      "sources": [
+        {
+          "title": "Indexed archived repository",
+          "url": "https://github.com/AiBrush/coreutils-rs"
+        },
+        {
+          "title": "Published 0.22.0 crate README",
+          "url": "https://docs.rs/crate/fcoreutils/0.22.0/source/README.md"
+        },
+        {
+          "title": "Verified current repository tip",
+          "url": "https://github.com/AiBrush/fcoreutils/commit/29d0bfab6616bff965663bba21cf40510731631a"
+        }
+      ]
+    }
+  },
+  "arm-trusted-firmware": {
+    "https://github.com/RustedFirmware-A/rusted-firmware-a": {
+      "url": "https://git.trustedfirmware.org/RF-A/rusted-firmware-a",
+      "updated": "2026-12-07",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "main",
+      "sha": "17e848f9189237e11bf49dfee31f395c957fdad9",
+      "note": "The indexed GitHub repository identifies itself as a read-only mirror; its .gitreview names the Trusted Firmware project. On November 30, 2026 the canonical Git endpoint, Gerrit endpoint and GitHub mirror all advertised main at the cited November 27 commit.",
+      "sources": [
+        {
+          "title": "Indexed mirror and project README",
+          "url": "https://github.com/RustedFirmware-A/rusted-firmware-a"
+        },
+        {
+          "title": "Project Gerrit configuration",
+          "url": "https://github.com/RustedFirmware-A/rusted-firmware-a/blob/8dbab4b00f2e333407b4cd588252aceaaeb0aaa1/.gitreview"
+        },
+        {
+          "title": "Canonical Trusted Firmware source",
+          "url": "https://git.trustedfirmware.org/RF-A/rusted-firmware-a.git"
+        }
+      ]
+    }
+  },
+  "netbsd": {
+    "https://github.com/redox-os/redox": {
+      "url": "https://gitlab.redox-os.org/redox-os/redox",
+      "updated": "2026-12-07",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "master",
+      "sha": "e9f9b7c35861667fb13cf1d9554d34ca619dc6cf",
+      "note": "The GitHub repository identifies itself as a mirror of this GitLab repository. Git transport verified master HEAD and its November 29, 2026 commit; this is activity of the Redox build-system repository, not a claim about all OS components.",
+      "sources": [
+        {
+          "title": "GitHub mirror identification",
+          "url": "https://github.com/redox-os/redox"
+        },
+        {
+          "title": "Canonical GitLab commit",
+          "url": "https://gitlab.redox-os.org/redox-os/redox/-/commit/598c9002a60adaec9c1b4a1a0f1be09ca6871f95"
+        }
+      ]
+    }
+  },
+  "rclone": {
+    "https://github.com/Mearman/cascade": {
+      "url": "https://github.com/ExaDev/cascade",
+      "updated": "2026-12-08",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "main",
+      "sha": "9cb4ab7ba7eac37cced45dec0c5012e9a9cc50b7",
+      "note": "The indexed GitHub URL returns an HTTP 301 to ExaDev/cascade. Git transport for both URLs advertised the same main HEAD, whose fetched commit is dated November 16, 2026. This records the project source move, not rclone stewardship.",
+      "sources": [
+        {
+          "title": "Original Cascade URL and redirect",
+          "url": "https://github.com/Mearman/cascade"
+        },
+        {
+          "title": "Cascade current source and scope",
+          "url": "https://github.com/ExaDev/cascade"
+        },
+        {
+          "title": "Verified current commit",
+          "url": "https://github.com/ExaDev/cascade/commit/66f5762f8e33f325a65afaa53c02792716a9f0e0"
+        }
+      ]
+    }
+  },
+  "pacman-package-manager": {
+    "https://github.com/archlinux/alpm": {
+      "url": "https://gitlab.archlinux.org/archlinux/alpm/alpm",
+      "updated": "2026-11-30",
+      "checked": "2026-11-30",
+      "observed_at": "2026-12-08",
+      "branch": "main",
+      "sha": "5932292b5f7ba977b03dfb861c08d245332cb09b",
+      "note": "The indexed GitHub project identifies itself as a read-only mirror; its README links the canonical Arch GitLab project. Git transport for both sources advertised the same main HEAD and the fetched commit is dated November 29, 2026.",
+      "sources": [
+        {
+          "title": "Arch ALPM source and scope",
+          "url": "https://github.com/archlinux/alpm"
+        },
+        {
+          "title": "Canonical GitLab commit",
+          "url": "https://gitlab.archlinux.org/archlinux/alpm/alpm/-/commit/3c62a90ca1b72c42c6d30a17c50e39644138281c"
+        }
+      ]
+    }
+  }
+}

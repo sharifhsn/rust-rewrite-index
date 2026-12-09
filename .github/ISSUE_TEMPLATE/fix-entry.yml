@@ -1,0 +1,23 @@
+name: Fix an entry
+description: Wrong status, dead or moved link, a listed effort that isn't Rust, or a better headline effort.
+title: "Fix entry: "
+labels: [correction]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project id
+      placeholder: coreutils
+    validations: {required: true}
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the text or name the effort, and say what it should be.
+    validations: {required: true}
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links that show it. A README, release note or upstream announcement beats a forum post.
+    validations: {required: true}

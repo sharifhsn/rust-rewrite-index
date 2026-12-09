@@ -1,0 +1,2 @@
+@primer/octicons 19.43.0
+https://registry.npmjs.org/@primer/octicons/-/octicons-19.43.0.tgz

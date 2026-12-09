@@ -1,0 +1,17 @@
+name: Improve the site
+description: Something on riir.sharifhsn.dev that is wrong, confusing or missing.
+title: "Site: "
+labels: [site]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      placeholder: https://riir.sharifhsn.dev/projects/coreutils/
+    validations: {required: true}
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong
+      description: What you saw, and what you expected instead.
+    validations: {required: true}

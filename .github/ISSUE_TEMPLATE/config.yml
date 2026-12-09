@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Add your own Rust rewrite
+    url: https://riir.sharifhsn.dev/contribute/
+    about: Each project page has an "Add your rewrite" button that opens a prefilled file.
