@@ -15967,5 +15967,2089 @@
    }
   ],
   "cases": []
+ },
+ "rea": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'rea reverse engineer anything' and 'rea reverse engineering agent' with language:Rust, and crates.io for 'rea'. The repository is TypeScript-dominant with no Rust code, and the Rust hits were name collisions or unrelated tools. One Rust port is listed; its compatibility with REA's tool interface was not checked.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=rea+reverse+engineer+anything+language:Rust",
+    "title": "GitHub search: rea reverse engineer anything"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=rea+reverse+engineering+agent+rust+language:Rust",
+    "title": "GitHub search: rea reverse engineering agent"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=rea",
+    "title": "crates.io search: rea"
+   },
+   {
+    "url": "https://github.com/qompassai/fathom",
+    "title": "qompassai/fathom"
+   }
+  ],
+  "cases": [
+   {
+    "name": "fathom",
+    "url": "https://github.com/qompassai/fathom",
+    "status": "alternative",
+    "note": "Self-described Rust port of REA: a clean-room reverse-engineering MCP server with its own 1.0.0 release line. Its compatibility with REA's tool interface was not verified; 0 stars, created October 2026."
+   }
+  ]
+ },
+ "freecodecamp": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'freecodecamp rust' with language:Rust, and crates.io for 'freecodecamp'. The repository has no Rust code. The hits were course exercises, a client for a freeCodeCamp radio stream and other unrelated projects, so no attempt was found.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=freecodecamp+rust+language:Rust",
+    "title": "GitHub search: freecodecamp rust"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=freecodecamp",
+    "title": "crates.io search: freecodecamp"
+   },
+   {
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "title": "freeCodeCamp/freeCodeCamp"
+   }
+  ],
+  "cases": []
+ },
+ "openclaw": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'openclaw' and 'openclaw rust rewrite' with language:Rust, and crates.io for 'openclaw'. Several Rust agent projects use the name for their own systems and are listed as alternatives; a fork, a Home Assistant add-on and a companion host agent were also found. The openclaw-rs repository that crates.io links for openclaw-core returned not found on GitHub, so it is not counted.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=openclaw+language:Rust",
+    "title": "GitHub search: openclaw"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=openclaw+rust+rewrite+language:Rust",
+    "title": "GitHub search: openclaw rust rewrite"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=openclaw",
+    "title": "crates.io search: openclaw"
+   },
+   {
+    "url": "https://github.com/openclaw/openclaw/tree/main/crates",
+    "title": "openclaw/openclaw crates directory"
+   }
+  ],
+  "cases": [
+   {
+    "name": "OpenClaw Rust crates",
+    "url": "https://github.com/openclaw/openclaw/tree/main/crates",
+    "status": "component",
+    "note": "Rust crates the project itself includes (node host, gateway client, iroh bindings), plus a Tauri Linux app under apps/linux."
+   },
+   {
+    "name": "IronClaw",
+    "url": "https://github.com/nearai/ironclaw",
+    "status": "alternative",
+    "note": "Rust agent OS for a personal assistant with a security focus, built as its own project. Its compatibility with OpenClaw's interfaces was not checked."
+   },
+   {
+    "name": "LibreFang",
+    "url": "https://github.com/librefang/librefang",
+    "status": "alternative",
+    "note": "Rust agent operating system with its own interfaces and many crates. Its compatibility with OpenClaw was not checked."
+   },
+   {
+    "name": "OpenClaw HAOS add-on (Rust)",
+    "url": "https://github.com/sunboss/OpenClawHAOSAddon-Rust",
+    "status": "underway",
+    "note": "Rewrites only the Home Assistant add-on layer in Rust and keeps the upstream OpenClaw runtimes unchanged, so the agent itself is not Rust here. Created April 2026, 0 stars."
+   }
+  ]
+ },
+ "deepseek-harness": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'deepseek harness' and 'dsh cordis rust' with language:Rust, and crates.io for 'deepseek-harness' and 'dsh'. Many hits were Tauri desktop packagings of the TypeScript app and SDK clients, which were not counted. The cordis-rust kernel is a dependency of one port rather than a port of the harness itself.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=deepseek+harness+language:Rust",
+    "title": "GitHub search: deepseek harness"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=dsh+cordis+rust+language:Rust",
+    "title": "GitHub search: dsh cordis rust"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=deepseek-harness",
+    "title": "crates.io search: deepseek-harness"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=dsh",
+    "title": "crates.io search: dsh"
+   },
+   {
+    "url": "https://github.com/itongxiaojun/dsh-rs",
+    "title": "itongxiaojun/dsh-rs"
+   }
+  ],
+  "cases": [
+   {
+    "name": "dsh-rs (itongxiaojun)",
+    "url": "https://github.com/itongxiaojun/dsh-rs",
+    "status": "underway",
+    "note": "Standalone Rust port of DeepSeek Harness, built on cordis-rust and using the TypeScript version's behaviour as its reference. 18 stars, last pushed August 2026."
+   },
+   {
+    "name": "deepseek-harness-rs (xizheyin)",
+    "url": "https://github.com/xizheyin/deepseek-harness-rs",
+    "status": "underway",
+    "note": "Rust terminal coding agent for DeepSeek that uses the harness kernel as its behavioural reference. Its README marks it as a 0.1.0-alpha.0 pre-release with no stable release or crates.io publication."
+   },
+   {
+    "name": "deepseek-harness-rust-optimize",
+    "url": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize",
+    "status": "alternative",
+    "note": "Rust rewrite in the style of DeepSeek Harness, with a CLI, terminal UI, web workbench and Windows desktop app that defaults to DeepSeek models. 77 stars."
+   }
+  ]
+ },
+ "hermes-agent": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'hermes agent' and 'hermes-agent rust' with language:Rust, and crates.io for 'hermes-agent'. Several Rust rewrites and desktop apps were found, and some derive from one another. The crates.io hits were unrelated names or migration tools.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=hermes+agent+language:Rust",
+    "title": "GitHub search: hermes agent"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=hermes-agent+rust+language:Rust",
+    "title": "GitHub search: hermes-agent rust"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=hermes-agent",
+    "title": "crates.io search: hermes-agent"
+   },
+   {
+    "url": "https://github.com/Lumio-Research/hermes-agent-rs",
+    "title": "Lumio-Research/hermes-agent-rs"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Bootstrap installer (Tauri)",
+    "url": "https://github.com/NousResearch/hermes-agent/tree/main/apps/bootstrap-installer",
+    "status": "component",
+    "note": "Rust code in the project's own repository: a Tauri installer. It is installer code, not the agent."
+   },
+   {
+    "name": "hermes-agent-rs",
+    "url": "https://github.com/Lumio-Research/hermes-agent-rs",
+    "status": "underway",
+    "note": "Rust rewrite of Hermes Agent by a separate group, at v0.1 with the features its README lists (10 LLM providers, 30+ tools). Compatibility with the Python agent is still in progress by its own status."
+   },
+   {
+    "name": "Reformed Agent",
+    "url": "https://github.com/yungSNAT/reformed-agent",
+    "status": "underway",
+    "note": "Rust port of Hermes Agent that runs without Python or Node.js, per its description. 530 stars, last pushed December 2026."
+   },
+   {
+    "name": "Mercury",
+    "url": "https://github.com/itsflownium/mercury-hermes-rust-rewrite",
+    "status": "alternative",
+    "note": "Native Rust desktop app and agent engine for Hermes, with its own interface and no Electron. Described as a rewrite of the Hermes desktop app."
+   }
+  ]
+ },
+ "react": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'react' and 'react rust renderer' with language:Rust, and crates.io for 'react'. Hits were Rust UI frameworks that borrow React's style, renderers and SSR wrappers that still run React's JavaScript, and a 0.1.0 SSR crate described as very early. None re-implements React. The React Compiler's Rust crates in this repository are listed as a component.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=react+language:Rust",
+    "title": "GitHub search: react"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=react+rust+renderer+language:Rust",
+    "title": "GitHub search: react rust renderer"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=react",
+    "title": "crates.io search: react"
+   },
+   {
+    "url": "https://github.com/facebook/react/tree/main/compiler/crates",
+    "title": "facebook/react compiler/crates"
+   }
+  ],
+  "cases": [
+   {
+    "name": "React Compiler Rust crates",
+    "url": "https://github.com/facebook/react/tree/main/compiler/crates",
+    "status": "component",
+    "note": "Rust crates for the React Compiler, shipped from the React repository alongside JavaScript packages such as the Babel plugin. They are not a Rust reimplementation of the React runtime."
+   }
+  ]
+ },
+ "opencode": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'opencode' and 'opencode rust rewrite' with language:Rust, and crates.io for 'opencode'. The original repository contains Rust code (a native CLI and a PTY daemon), listed as a component. Several outside rewrites were found; SDKs and clients for OpenCode's server were not counted.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=opencode+language:Rust",
+    "title": "GitHub search: opencode"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=opencode+rust+rewrite+language:Rust",
+    "title": "GitHub search: opencode rust rewrite"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=opencode",
+    "title": "crates.io search: opencode"
+   },
+   {
+    "url": "https://github.com/anomalyco/opencode/tree/main/packages/cli-rs",
+    "title": "anomalyco/opencode packages/cli-rs"
+   }
+  ],
+  "cases": [
+   {
+    "name": "OpenCode native CLI (packages/cli-rs)",
+    "url": "https://github.com/anomalyco/opencode/tree/main/packages/cli-rs",
+    "status": "component",
+    "note": "The OpenCode CLI and TUI written in Rust inside the original repository. Its README says it is a client of the TypeScript server and does not ship yet. A Rust process-daemon PTY service is in packages/ too."
+   },
+   {
+    "name": "OpenCode-Rust",
+    "url": "https://github.com/Eternal130/OpenCode-Rust",
+    "status": "implementation",
+    "note": "Full Rust rewrite of OpenCode v2 (CLI, server, TUI and plugin runtime), ported from v2.0.24. The README claims parity checks against the OpenAPI contract and TUI golden frames. 2 stars."
+   },
+   {
+    "name": "OpenCodeRust",
+    "url": "https://github.com/ChrisFeldmeier/OpenCodeRust",
+    "status": "underway",
+    "note": "Rust implementation with CLI, TUI and server components, but its last push was February 2026, so the state of the port is unclear. 76 stars."
+   },
+   {
+    "name": "AetherCode",
+    "url": "https://github.com/Impure-King/aethercode",
+    "status": "underway",
+    "note": "Coding-agent harness in Rust that describes itself as a rewrite of OpenCode, with its own provider routing. Compatibility with OpenCode's interfaces was not checked. 0 stars."
+   },
+   {
+    "name": "OpenCode Desktop (Rune)",
+    "url": "https://github.com/anomalyco/opencode-rune",
+    "status": "underway",
+    "note": "Desktop client for OpenCode rewritten in Rust on the Rune engine, in the OpenCode organisation's repository. Its README describes the desktop client as the rewritten part."
+   }
+  ]
+ },
+ "firecrawl": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'firecrawl' and 'firecrawl rust' with language:Rust, and crates.io for 'firecrawl'. Two Rust servers target the Firecrawl API. Rust MCP servers, CLIs and SDKs for Firecrawl are clients and were not counted.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=firecrawl+language:Rust",
+    "title": "GitHub search: firecrawl"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=firecrawl+rust+language:Rust",
+    "title": "GitHub search: firecrawl rust"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=firecrawl",
+    "title": "crates.io search: firecrawl"
+   },
+   {
+    "url": "https://github.com/firecrawl/firecrawl/tree/main/apps/api/native",
+    "title": "firecrawl/firecrawl apps/api/native"
+   }
+  ],
+  "cases": [
+   {
+    "name": "firecrawl-core native module",
+    "url": "https://github.com/firecrawl/firecrawl/tree/main/apps/api/native",
+    "status": "component",
+    "note": "Rust crate with crawler code and bindings, built inside the API app. The repository also includes a Rust SDK in apps/rust-sdk."
+   },
+   {
+    "name": "crw",
+    "url": "https://github.com/fastcrw/crw",
+    "status": "implementation",
+    "note": "Rust server with Firecrawl-compatible /scrape, /crawl and /search endpoints and an MCP server, which its README presents as a drop-in. 1371 stars."
+   },
+   {
+    "name": "fire_ctrl",
+    "url": "https://github.com/cipher-rc5/fire_ctrl",
+    "status": "implementation",
+    "note": "Self-hosted Firecrawl runtime in Rust that serves only the v2 endpoints, per its README. 3 stars."
+   }
+  ]
+ },
+ "n8n": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'n8n' and 'n8n rust workflow' with language:Rust, and crates.io for 'n8n'. Rust hits were MCP clients, Kubernetes operators or unrelated projects. Windmill has a Rust backend, but Rust is about a third of its code, so it is not counted as mostly Rust.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=n8n+language:Rust",
+    "title": "GitHub search: n8n"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=n8n+rust+workflow+language:Rust",
+    "title": "GitHub search: n8n rust workflow"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=n8n",
+    "title": "crates.io search: n8n"
+   },
+   {
+    "url": "https://github.com/z8run/z8run",
+    "title": "z8run/z8run"
+   }
+  ],
+  "cases": [
+   {
+    "name": "z8run",
+    "url": "https://github.com/z8run/z8run",
+    "status": "alternative",
+    "note": "Visual flow engine with a Rust backend and React front end, presented as a self-hosted alternative to n8n and Node-RED. 53 stars."
+   },
+   {
+    "name": "n8n-rs",
+    "url": "https://github.com/louismarie/n8n-rs",
+    "status": "underway",
+    "note": "Clean-room Rust reimplementation of n8n's workflow execution and webhook server, aimed at n8n's JSON workflow graphs and checked against n8n in a parity harness. Created December 2026, 0 stars."
+   }
+  ]
+ },
+ "vue": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'vue' and 'vue.js rust rewrite' with language:Rust, and crates.io for 'vue'. One Rust project reimplements Vue's template compiler. Other hits were Vue tooling, scaffolds, or a Skia rendering library that is not a Vue port. Compatibility with Vue 2's compiler output was not checked.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=vue+language:Rust",
+    "title": "GitHub search: vue"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=vue.js+rust+rewrite+language:Rust",
+    "title": "GitHub search: vue.js rust rewrite"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=vue",
+    "title": "crates.io search: vue"
+   },
+   {
+    "url": "https://github.com/HerringtonDarkholme/vue-compiler",
+    "title": "HerringtonDarkholme/vue-compiler"
+   }
+  ],
+  "cases": [
+   {
+    "name": "vue-compiler",
+    "url": "https://github.com/HerringtonDarkholme/vue-compiler",
+    "status": "implementation",
+    "note": "Vue's template compiler reimplemented in Rust, with a wasm playground. It targets Vue's template syntax; output compatibility with Vue 2's compiler was not checked. 1117 stars."
+   }
+  ]
+ },
+ "tensorflow": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'tensorflow' and 'tensorflow rust rewrite' with language:Rust, and crates.io for 'tensorflow'. The main Rust hits are bindings to TensorFlow's C API (the tensorflow and tensorflow-sys crates; the GitHub repository is archived), which are not counted. The inference engine tract is listed as an alternative.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=tensorflow+language:Rust",
+    "title": "GitHub search: tensorflow"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=tensorflow+rust+rewrite+language:Rust",
+    "title": "GitHub search: tensorflow rust rewrite"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=tensorflow",
+    "title": "crates.io search: tensorflow"
+   },
+   {
+    "url": "https://github.com/sonos/tract",
+    "title": "sonos/tract"
+   }
+  ],
+  "cases": [
+   {
+    "name": "tract",
+    "url": "https://github.com/sonos/tract",
+    "status": "alternative",
+    "note": "Rust inference engine for ONNX and NNEF models, with TensorFlow support listed in its description. It does inference only, not training. 3156 stars."
+   }
+  ]
+ },
+ "markitdown": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'markitdown' and 'markitdown rust' with language:Rust, and crates.io for 'markitdown'. Several Rust rewrites exist. Repositories that only wrap MarkItDown or apps built on it were not counted; the crates.io 'markitdown' crate has the same description as the uhobnil library.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=markitdown+language:Rust",
+    "title": "GitHub search: markitdown"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=markitdown+rust+language:Rust",
+    "title": "GitHub search: markitdown rust"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=markitdown",
+    "title": "crates.io search: markitdown"
+   },
+   {
+    "url": "https://github.com/majiayu000/markitdown-rs",
+    "title": "majiayu000/markitdown-rs"
+   }
+  ],
+  "cases": [
+   {
+    "name": "markitdown-rs (majiayu000)",
+    "url": "https://github.com/majiayu000/markitdown-rs",
+    "status": "implementation",
+    "note": "Rust CLI, Python API and MCP server that converts PDF, Office, HTML and EPUB files. Its crate description claims byte-identical output to Microsoft's; the README cites compatibility tests, which I did not run. 4 stars."
+   },
+   {
+    "name": "markitdown-rs (uhobnil)",
+    "url": "https://github.com/uhobnil/markitdown-rs",
+    "status": "implementation",
+    "note": "Rust library that describes itself as an implementation of the Python markitdown library. The README lists Excel, Word, PowerPoint, PDF, images and HTML as supported and audio as not done. 78 stars."
+   },
+   {
+    "name": "markitdown-fast",
+    "url": "https://github.com/tatarenstas/markitdown-fast",
+    "status": "implementation",
+    "note": "Rust drop-in replacement for MarkItDown with a CLI and built-in MCP server. Created December 2026, 0 stars; Python is about a quarter of the repository's code."
+   },
+   {
+    "name": "markitdown-rs (Eswar809)",
+    "url": "https://github.com/Eswar809/markitdown-rs",
+    "status": "implementation",
+    "note": "Rust port whose description reports parity checks and a 6.9x speed-up over the Python original. 2 stars; Python is 12% of the repository."
+   }
+  ]
+ },
+ "vscode": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'vscode' and 'vscode rust editor' with language:Rust, and crates.io for 'vscode'. The repository contains Rust code for its command-line tool, listed as a component. Zed and Lapce are listed as Rust editors. Most other hits were extensions or unrelated tools.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=vscode+language:Rust",
+    "title": "GitHub search: vscode"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=vscode+rust+editor+language:Rust",
+    "title": "GitHub search: vscode rust editor"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=vscode",
+    "title": "crates.io search: vscode"
+   },
+   {
+    "url": "https://github.com/microsoft/vscode/tree/main/cli",
+    "title": "microsoft/vscode cli"
+   }
+  ],
+  "cases": [
+   {
+    "name": "VS Code CLI (cli/)",
+    "url": "https://github.com/microsoft/vscode/tree/main/cli",
+    "status": "component",
+    "note": "Rust command-line component inside the editor repository, with a copilot_shim crate beside it. It is a companion tool, not the editor's core."
+   },
+   {
+    "name": "Zed",
+    "url": "https://github.com/zed-industries/zed",
+    "status": "alternative",
+    "note": "High-performance multiplayer code editor written in Rust, with its own interface and extension system rather than VS Code's. 96k stars."
+   },
+   {
+    "name": "Lapce",
+    "url": "https://github.com/lapce/lapce",
+    "status": "alternative",
+    "note": "Code editor written in pure Rust, with a Floem UI and wgpu rendering. Its extension compatibility with VS Code was not checked."
+   }
+  ]
+ },
+ "oh-my-zsh": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'oh-my-zsh' and 'oh my zsh rust' with language:Rust, and crates.io for 'oh-my-zsh'. Two Rust shell frameworks or plugin managers cover parts of the same job and are listed. The prompt Starship and the GUI and TUI managers were not counted, since they do not replace the framework.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=oh-my-zsh+language:Rust",
+    "title": "GitHub search: oh-my-zsh"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=oh+my+zsh+rust+language:Rust",
+    "title": "GitHub search: oh my zsh rust"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=oh-my-zsh",
+    "title": "crates.io search: oh-my-zsh"
+   },
+   {
+    "url": "https://github.com/paiml/pzsh",
+    "title": "paiml/pzsh"
+   }
+  ],
+  "cases": [
+   {
+    "name": "sheldon",
+    "url": "https://github.com/rossmacarthur/sheldon",
+    "status": "alternative",
+    "note": "Fast shell plugin manager written in Rust and configured with a TOML file. It replaces the plugin loading part of the framework, not the bundled plugins and themes. 1614 stars."
+   },
+   {
+    "name": "pzsh",
+    "url": "https://github.com/paiml/pzsh",
+    "status": "alternative",
+    "note": "Rust shell framework that describes itself as like oh-my-zsh with sub-10 ms start-up. Its scope and plugin coverage were not compared in detail. 4 stars."
+   }
+  ]
+ },
+ "ollama": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'ollama' and 'ollama rust server compatible' with language:Rust, and crates.io for 'ollama'. Most Rust hits were client libraries such as ollama-rs. A proxy and a decision-model server share the name without replacing Ollama. Two Rust servers with Ollama-compatible APIs were found.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=ollama+language:Rust",
+    "title": "GitHub search: ollama"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=ollama+rust+server+compatible+language:Rust",
+    "title": "GitHub search: ollama rust server compatible"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=ollama",
+    "title": "crates.io search: ollama"
+   },
+   {
+    "url": "https://github.com/foolish-dev/ogre",
+    "title": "foolish-dev/ogre"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Ogre",
+    "url": "https://github.com/foolish-dev/ogre",
+    "status": "implementation",
+    "note": "Ollama-compatible local LLM server in Rust on llama.cpp, with a model store, a Hugging Face downloader and the HTTP API. Created December 2026, 0 stars."
+   },
+   {
+    "name": "Superfluid",
+    "url": "https://github.com/basecompute/superfluid",
+    "status": "alternative",
+    "note": "Local inference server in Rust that runs llama.cpp and MLX models, including across several machines. It has its own interface; compatibility with Ollama's API was not checked."
+   }
+  ]
+ },
+ "flutter": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'flutter' and 'flutter rust' with language:Rust, and crates.io for 'flutter'. Most Rust hits bridge Rust into Flutter apps (flutter_rust_bridge, rinf) rather than replacing Flutter, so they were not counted. Three Rust UI frameworks are listed as alternatives; Flutter-inspired projects with few stars were skipped.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=flutter+language:Rust",
+    "title": "GitHub search: flutter"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=flutter+rust+language:Rust",
+    "title": "GitHub search: flutter rust"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=flutter",
+    "title": "crates.io search: flutter"
+   },
+   {
+    "url": "https://github.com/DioxusLabs/dioxus",
+    "title": "DioxusLabs/dioxus"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Dioxus",
+    "url": "https://github.com/DioxusLabs/dioxus",
+    "status": "alternative",
+    "note": "Rust framework for web, desktop and mobile apps with signals-based state and hot reload. It uses its own Rust API rather than Flutter's Dart widgets. 40k stars."
+   },
+   {
+    "name": "Slint",
+    "url": "https://github.com/slint-ui/slint",
+    "status": "alternative",
+    "note": "Declarative GUI toolkit with its own .slint language and Rust, C++, JavaScript and Python bindings. Its scope is native UI rather than a full app platform."
+   },
+   {
+    "name": "Iced",
+    "url": "https://github.com/iced-rs/iced",
+    "status": "alternative",
+    "note": "Elm-inspired cross-platform GUI library for Rust, aimed at desktop and web. It is a GUI library, not a complete app toolchain."
+   }
+  ]
+ },
+ "bootstrap": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'bootstrap css' and 'bootstrap rust' with language:Rust, and crates.io for 'bootstrap'. The Rust hits were Yew component libraries that wrap Bootstrap classes, and unrelated uses of the name. Wrappers were not counted as implementations, so no attempt was found.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=bootstrap+rust+language:Rust",
+    "title": "GitHub search: bootstrap rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=bootstrap+css+language:Rust",
+    "title": "GitHub search: bootstrap css"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=bootstrap",
+    "title": "crates.io search: bootstrap"
+   },
+   {
+    "url": "https://github.com/wiseaidev/yew-components-bootstrap",
+    "title": "wiseaidev/yew-components-bootstrap"
+   }
+  ],
+  "cases": []
+ },
+ "stable-diffusion-webui": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for 'stable-diffusion-webui' and 'stable diffusion webui rust' with language:Rust, and crates.io for 'stable-diffusion-webui' (no results). Most hits were API clients, bots and scripts for the web UI. The Rust front end StableFlow is listed; it sits in front of a different backend.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=stable-diffusion-webui+language:Rust",
+    "title": "GitHub search: stable-diffusion-webui"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=stable+diffusion+webui+rust+language:Rust",
+    "title": "GitHub search: stable diffusion webui rust"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=6&q=stable-diffusion-webui",
+    "title": "crates.io search: stable-diffusion-webui"
+   },
+   {
+    "url": "https://github.com/dividebysandwich/stableflow",
+    "title": "dividebysandwich/stableflow"
+   }
+  ],
+  "cases": [
+   {
+    "name": "StableFlow",
+    "url": "https://github.com/dividebysandwich/stableflow",
+    "status": "alternative",
+    "note": "Rust and Leptos web app that queues txt2img jobs for a Stable Diffusion Forge instance and collects the results. It is not a drop-in for this UI and targets a different backend. Created May 2026, 0 stars."
+   }
+  ]
+ },
+ "dify": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for Rust repositories named dify and crates.io for dify. The hits were unrelated tools or client libraries for the Dify API (dify-client, dify-sdk-rs), so no Rust reimplementation was found; private or unindexed repositories are not covered.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=dify+language:Rust",
+    "title": "GitHub repository search: dify (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=dify",
+    "title": "crates.io search: dify"
+   },
+   {
+    "url": "https://hn.algolia.com/api/v1/items/40121318",
+    "title": "HN thread"
+   }
+  ],
+  "cases": []
+ },
+ "open-webui": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for Rust repositories named open-webui and crates.io. One Rust full-stack rewrite targets Open WebUI 0.11.3 and is at its scaffolding milestone; the other hits were API clients or unrelated projects.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=open-webui+language:Rust",
+    "title": "GitHub repository search: open-webui (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=open-webui",
+    "title": "crates.io search: open-webui"
+   },
+   {
+    "url": "https://github.com/Astral-Sphere/Rusty-Chat",
+    "title": "Rusty-Chat repository README"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Rusty-Chat",
+    "url": "https://github.com/Astral-Sphere/Rusty-Chat",
+    "status": "underway",
+    "note": "A Rust rewrite with an axum backend and Dioxus frontend that aims at database and REST API compatibility with Open WebUI 0.11.3. Its README reports only the M0 scaffold as complete, so most compatibility work remains."
+   }
+  ]
+ },
+ "graphify": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub and crates.io for graphify in Rust. Four Rust projects target graphify or are inspired by it; the crate graphify-rs is the same project as one of them, and the Rust hits were otherwise unrelated.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=graphify+language:Rust",
+    "title": "GitHub repository search: graphify (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=graphify",
+    "title": "crates.io search: graphify"
+   },
+   {
+    "url": "https://github.com/TtTRz/graphify-rs",
+    "title": "graphify-rs README"
+   },
+   {
+    "url": "https://github.com/bunkerlab-net/graphify",
+    "title": "bunkerlab-net/graphify repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "graphify-rs",
+    "url": "https://github.com/TtTRz/graphify-rs",
+    "status": "implementation",
+    "note": "A Rust rewrite of graphify that its README says produces fully compatible graph.json output. Its CLI and feature coverage against the Python tool are not verified here."
+   },
+   {
+    "name": "graphify (bunkerlab-net)",
+    "url": "https://github.com/bunkerlab-net/graphify",
+    "status": "implementation",
+    "note": "A small Rust reimplementation of graphify (about 3 stars) whose README describes the same output files as the original. Compatibility was not tested."
+   },
+   {
+    "name": "graf",
+    "url": "https://github.com/ctxrs/graf",
+    "status": "alternative",
+    "note": "Described as graphify rebuilt in Rust with the graph stored in SQLite for faster queries. Its own CLI and output format are not shown to match the original."
+   },
+   {
+    "name": "Compass",
+    "url": "https://github.com/crabbuild/compass",
+    "status": "alternative",
+    "note": "A local-first Rust knowledge graph workbench described as inspired by graphify and extending beyond it, with its own interface."
+   }
+  ]
+ },
+ "claude-code": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub and crates.io for claude-code in Rust. Four Rust projects are agent or frontend implementations for the same job; the claude-code and claude-codes crates are wrapper and SDK libraries and were not counted. Name search only, so differently named projects could be missed.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=claude-code+language:Rust",
+    "title": "GitHub repository search: claude-code (Rust)"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=claude+code+rust+language:Rust",
+    "title": "GitHub repository search: claude code rust (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=claude-code",
+    "title": "crates.io search: claude-code"
+   },
+   {
+    "url": "https://github.com/srothgan/claude-code-rust",
+    "title": "claude-code-rust README"
+   },
+   {
+    "url": "https://github.com/Kuberwastaken/claurst",
+    "title": "claurst README"
+   },
+   {
+    "url": "https://github.com/1jehuang/jcode",
+    "title": "jcode README"
+   },
+   {
+    "url": "https://github.com/soongenwong/claudecode",
+    "title": "claudecode README"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Claurst",
+    "url": "https://github.com/Kuberwastaken/claurst",
+    "status": "alternative",
+    "note": "A multi-provider terminal coding agent in Rust that began as a clean-room reimplementation of Claude Code's behavior and has since added its own features and UI."
+   },
+   {
+    "name": "Claude Code Rust",
+    "url": "https://github.com/srothgan/claude-code-rust",
+    "status": "alternative",
+    "note": "An alternative terminal frontend for Claude Code written in Rust, with its own terminal interface rather than a replacement for the agent engine."
+   },
+   {
+    "name": "jcode",
+    "url": "https://github.com/1jehuang/jcode",
+    "status": "alternative",
+    "note": "A Rust coding-agent harness aimed at running many agents in parallel. Its README presents its own harness rather than a port of Claude Code."
+   },
+   {
+    "name": "ClaudeCode (open source)",
+    "url": "https://github.com/soongenwong/claudecode",
+    "status": "alternative",
+    "note": "Describes itself as an independent Rust implementation inspired by Claude Code. Its name refers to a leaked source; provenance was not evaluated."
+   }
+  ]
+ },
+ "scrcpy": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub and crates.io for scrcpy in Rust. scrcpy-mask is a Rust client with its own key-mapping interface; the scrcpy-protocol, scrcpy-tui and scrcpyt crates are a protocol library, a companion TUI and a wrapper, and were not counted.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=scrcpy+language:Rust",
+    "title": "GitHub repository search: scrcpy (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=scrcpy",
+    "title": "crates.io search: scrcpy"
+   },
+   {
+    "url": "https://github.com/AkiChase/scrcpy-mask",
+    "title": "scrcpy-mask README"
+   }
+  ],
+  "cases": [
+   {
+    "name": "scrcpy-mask",
+    "url": "https://github.com/AkiChase/scrcpy-mask",
+    "status": "alternative",
+    "note": "A Scrcpy client built with Rust, Bevy and React, focused on mouse and keyboard mapping for games rather than general mirroring. It uses the scrcpy server, so it is a different client on the same device protocol."
+   }
+  ]
+ },
+ "spec-kit": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub and crates.io for spec-kit in Rust. spec-kit-mcp is a Rust MCP server that reimplements the toolkit's workflow commands for assistants; spectatui is a dashboard and the speccoder crates are an orchestrator, so neither was counted.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=spec-kit+language:Rust",
+    "title": "GitHub repository search: spec-kit (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=spec-kit",
+    "title": "crates.io search: spec-kit"
+   },
+   {
+    "url": "https://github.com/lsendel/spec-kit-mcp",
+    "title": "spec-kit-mcp README"
+   }
+  ],
+  "cases": [
+   {
+    "name": "spec-kit-mcp",
+    "url": "https://github.com/lsendel/spec-kit-mcp",
+    "status": "alternative",
+    "note": "A Rust MCP server that exposes spec-driven development tools to AI assistants using the spec-kit methodology. It is an MCP interface rather than a drop-in replacement for the Python CLI."
+   }
+  ]
+ },
+ "comfyui": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub and crates.io for comfyui in Rust. The Rust hits are API clients (rucomfyui, comfyui-kit), proxies and a desktop front end; none reimplements ComfyUI's graph engine, so no case is recorded.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=comfyui+language:Rust",
+    "title": "GitHub repository search: comfyui (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=comfyui",
+    "title": "crates.io search: comfyui"
+   },
+   {
+    "url": "https://github.com/philpax/rucomfyui",
+    "title": "rucomfyui repository"
+   }
+  ],
+  "cases": []
+ },
+ "langchain": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub and crates.io for langchain in Rust. Three Rust projects offer LangChain-style APIs for the same job; they are not drop-in compatible with the Python packages. Other crates named langchain were not opened.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=langchain+language:Rust",
+    "title": "GitHub repository search: langchain (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=langchain",
+    "title": "crates.io search: langchain"
+   },
+   {
+    "url": "https://github.com/Abraxas-365/langchain-rust",
+    "title": "langchain-rust README"
+   },
+   {
+    "url": "https://github.com/sobelio/llm-chain",
+    "title": "llm-chain README"
+   },
+   {
+    "url": "https://github.com/atliliw/langchainrust",
+    "title": "langchainrust README"
+   }
+  ],
+  "cases": [
+   {
+    "name": "langchain-rust",
+    "url": "https://github.com/Abraxas-365/langchain-rust",
+    "status": "alternative",
+    "note": "A Rust implementation of LangChain's concepts and API shape for building LLM programs, with its own crate interface rather than the Python package."
+   },
+   {
+    "name": "llm-chain",
+    "url": "https://github.com/sobelio/llm-chain",
+    "status": "alternative",
+    "note": "A set of Rust crates for chains, prompt templates and agents over LLM providers. Its last push in the index is from 2024, so it may be stale."
+   },
+   {
+    "name": "langchainrust",
+    "url": "https://github.com/atliliw/langchainrust",
+    "status": "alternative",
+    "note": "A LangChain-inspired Rust workspace of crates covering agents, retrieval and LangGraph-style workflows, with its own public API."
+   }
+  ]
+ },
+ "nextjs": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub and crates.io for Next.js in Rust. No separate Rust reimplementation of Next.js was found; the nextjs_react_compiler_* crates port React's compiler rather than Next.js and were not counted. The Rust crates inside the Next.js repository itself are recorded as a component.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=nextjs+language:Rust",
+    "title": "GitHub repository search: nextjs (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=nextjs",
+    "title": "crates.io search: nextjs"
+   },
+   {
+    "url": "https://github.com/vercel/next.js/tree/canary/crates",
+    "title": "next.js repository crates directory"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Next.js Rust crates",
+    "url": "https://github.com/vercel/next.js/tree/canary/crates",
+    "status": "component",
+    "note": "Rust crates inside the Next.js repository, including next-core, next-api, next-build and next-napi-bindings, that the project builds and ships. They are a small part of a JavaScript-majority repository."
+   }
+  ]
+ },
+ "gstack": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub and crates.io for gstack in Rust. The hits were unrelated projects with similar names, such as a stacked-branch CLI and a WireGuard helper crate.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=gstack+language:Rust",
+    "title": "GitHub repository search: gstack (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=gstack",
+    "title": "crates.io search: gstack"
+   }
+  ],
+  "cases": []
+ },
+ "youtube-dl": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub and crates.io for youtube-dl and yt-dlp in Rust. Most hits are GUIs or wrappers around youtube-dl or yt-dlp, which are not counted; rusty_ytdl is a pure-Rust library that covers YouTube only.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=youtube-dl+language:Rust",
+    "title": "GitHub repository search: youtube-dl (Rust)"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=yt-dlp+language:Rust",
+    "title": "GitHub repository search: yt-dlp (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=youtube-dl",
+    "title": "crates.io search: youtube-dl"
+   },
+   {
+    "url": "https://github.com/Mithronn/rusty_ytdl",
+    "title": "rusty_ytdl README"
+   }
+  ],
+  "cases": [
+   {
+    "name": "rusty_ytdl",
+    "url": "https://github.com/Mithronn/rusty_ytdl",
+    "status": "alternative",
+    "note": "A pure-Rust library for searching and downloading YouTube videos. It covers only YouTube and offers a library interface rather than a command-line program."
+   }
+  ]
+ },
+ "llama-cpp": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for llama.cpp in Rust and llama-cpp, mistral.rs and llama-rs, and searched crates.io. Binding crates around llama.cpp (llama-cpp-rs and similar) are wrappers and were not counted; the three inference engines below are separate Rust projects for the same job.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=llama.cpp+language:Rust",
+    "title": "GitHub repository search: llama.cpp (Rust)"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=llama-cpp+language:Rust",
+    "title": "GitHub repository search: llama-cpp (Rust)"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=mistral.rs+language:Rust",
+    "title": "GitHub repository search: mistral.rs (Rust)"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=llama-rs+language:Rust",
+    "title": "GitHub repository search: llama-rs (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=llama.cpp",
+    "title": "crates.io search: llama.cpp"
+   },
+   {
+    "url": "https://github.com/Michael-A-Kuykendall/shimmy",
+    "title": "shimmy README"
+   },
+   {
+    "url": "https://github.com/EricLBuehler/mistral.rs",
+    "title": "mistral.rs README"
+   },
+   {
+    "url": "https://github.com/lucasjinreal/Crane",
+    "title": "Crane README"
+   }
+  ],
+  "cases": [
+   {
+    "name": "shimmy",
+    "url": "https://github.com/Michael-A-Kuykendall/shimmy",
+    "status": "alternative",
+    "note": "A pure-Rust inference engine with a WebGPU backend that reads GGUF models and serves an OpenAI-compatible API. It does not use llama.cpp."
+   },
+   {
+    "name": "mistral.rs",
+    "url": "https://github.com/EricLBuehler/mistral.rs",
+    "status": "alternative",
+    "note": "A Rust LLM inference engine with GGUF support and its own server and Rust API. It covers much of the same local-inference job with a different interface."
+   },
+   {
+    "name": "Crane",
+    "url": "https://github.com/lucasjinreal/Crane",
+    "status": "alternative",
+    "note": "A Rust inference framework built on the Candle library, positioned as an alternative to llama.cpp for a range of models on CPU and GPU."
+   }
+  ]
+ },
+ "shadcn-ui": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub and crates.io for shadcn in Rust. Three Rust component kits target the same job with their own interfaces; the one for Leptos and Yew is archived. Other hits were MCP helpers or unrelated crates.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=shadcn+language:Rust",
+    "title": "GitHub repository search: shadcn (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=shadcn",
+    "title": "crates.io search: shadcn"
+   },
+   {
+    "url": "https://github.com/RustForWeb/shadcn-ui",
+    "title": "RustForWeb shadcn-ui README"
+   },
+   {
+    "url": "https://github.com/rust-ui/ui",
+    "title": "rust-ui README"
+   },
+   {
+    "url": "https://github.com/FerrisMind/shadcn-rs",
+    "title": "shadcn-rs README"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Rust shadcn/ui (RustForWeb)",
+    "url": "https://github.com/RustForWeb/shadcn-ui",
+    "status": "alternative",
+    "note": "A Rust port of shadcn/ui components for the Leptos and Yew frameworks. The README marks it unmaintained and archived."
+   },
+   {
+    "name": "Rust/UI",
+    "url": "https://github.com/rust-ui/ui",
+    "status": "alternative",
+    "note": "A shadcn-inspired copy-paste component registry for the Dioxus framework. Its README describes it as early-stage and experimental."
+   },
+   {
+    "name": "shadcn-rs",
+    "url": "https://github.com/FerrisMind/shadcn-rs",
+    "status": "alternative",
+    "note": "A shadcn-styled component system for the iced and egui GUI toolkits, not for web frontends."
+   }
+  ]
+ },
+ "react-native": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub and crates.io for react-native in Rust. Most hits are Rust helpers for writing React Native native modules (craby, jsi-rs, uniffi-bindgen-react-native), which are not counted. One Rust project renders React Native apps on the GPUI toolkit for desktop.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=react-native+language:Rust",
+    "title": "GitHub repository search: react-native (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=react-native",
+    "title": "crates.io search: react-native"
+   },
+   {
+    "url": "https://github.com/streetwriters/react-native-gpui",
+    "title": "react-native-gpui README"
+   }
+  ],
+  "cases": [
+   {
+    "name": "react-native-gpui",
+    "url": "https://github.com/streetwriters/react-native-gpui",
+    "status": "implementation",
+    "note": "React Native for macOS, Windows and Linux, rendered with the GPUI toolkit, with the stated aim that existing React Native components and libraries carry over. Scope is desktop only, and its own CLI is used to set up apps."
+   }
+  ]
+ },
+ "pi": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for Rust ports of pi and crates.io. Several Rust ports exist at different scopes and maturity; the README of each was read, and the crate named pi is an unrelated library.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=earendil+pi+language:Rust",
+    "title": "GitHub repository search: earendil pi (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=pi",
+    "title": "crates.io search: pi"
+   },
+   {
+    "url": "https://github.com/nktkt/pi",
+    "title": "nktkt/pi README"
+   },
+   {
+    "url": "https://github.com/a7garden/pi-rs",
+    "title": "a7garden/pi-rs README"
+   },
+   {
+    "url": "https://github.com/xiaotubaobiu/pi-rust",
+    "title": "xiaotubaobiu/pi-rust README"
+   },
+   {
+    "url": "https://github.com/OdradekAI/opi",
+    "title": "OdradekAI/opi README"
+   },
+   {
+    "url": "https://github.com/rcarmo/rs-ai",
+    "title": "rcarmo/rs-ai README"
+   }
+  ],
+  "cases": [
+   {
+    "name": "pi (nktkt)",
+    "url": "https://github.com/nktkt/pi",
+    "status": "underway",
+    "note": "A Rust port focused on the core coding-agent loop, the multi-provider LLM API and the CLI. Its README notes the upstream is about 189k lines, so the port is partial."
+   },
+   {
+    "name": "pi-rs (a7garden)",
+    "url": "https://github.com/a7garden/pi-rs",
+    "status": "underway",
+    "note": "A Rust port that tracks upstream releases, with headless agent surfaces ported and the TUI excluded. Upstream baseline is v1.1.0."
+   },
+   {
+    "name": "pi-rust (xiaotubaobiu)",
+    "url": "https://github.com/xiaotubaobiu/pi-rust",
+    "status": "implementation",
+    "note": "A Rust clone that describes itself as behavior-compatible with pi. It has very few stars, and compatibility was not tested here."
+   },
+   {
+    "name": "opi",
+    "url": "https://github.com/OdradekAI/opi",
+    "status": "alternative",
+    "note": "A Rust agent toolkit and terminal coding agent that follows pi's small-core design with its own interfaces, including an RPC mode and embeddable crates."
+   },
+   {
+    "name": "rs-ai",
+    "url": "https://github.com/rcarmo/rs-ai",
+    "status": "underway",
+    "note": "A Rust port of the pi-ai unified LLM API. Its author halted the project and archived it, so the work is incomplete."
+   }
+  ]
+ },
+ "tradingagents": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for TradingAgents in Rust, for tradingagents rust and for trading agents rust port, and searched crates.io. No Rust effort was found; the one Rust hit, bastion-rs, is a port of a different trading agent CLI.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=TradingAgents+language:Rust",
+    "title": "GitHub repository search: TradingAgents (Rust)"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=tradingagents+rust+language:Rust",
+    "title": "GitHub repository search: tradingagents rust (Rust)"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=trading+agents+rust+port+language:Rust",
+    "title": "GitHub repository search: trading agents rust port (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=tradingagents",
+    "title": "crates.io search: tradingagents"
+   }
+  ],
+  "cases": []
+ },
+ "caveman": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for caveman in Rust and crates.io. Most hits are unrelated (a game asset format, a fuzzing exercise, a Rust project named for a different compression idea). One Rust CLI proxy overlaps with the tool-output part of the job and is recorded.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=caveman+language:Rust",
+    "title": "GitHub repository search: caveman (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=caveman",
+    "title": "crates.io search: caveman"
+   },
+   {
+    "url": "https://github.com/sonyarianto/miskin",
+    "title": "miskin repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Miskin",
+    "url": "https://github.com/sonyarianto/miskin",
+    "status": "alternative",
+    "note": "A Rust CLI proxy that compresses command output and injects caveman-style prompts to save tokens. It covers only part of the original's job and has its own interface."
+   }
+  ]
+ },
+ "electron": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for electron in Rust and tauri, and searched crates.io. Tauri is a Rust framework for the same job using system webviews; electrico is an experimental Electron-compatible container in Rust. Electron-specific tools such as electron-hardener were not counted.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=electron+language:Rust",
+    "title": "GitHub repository search: electron (Rust)"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=tauri+language:Rust",
+    "title": "GitHub repository search: tauri (Rust)"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=electron",
+    "title": "crates.io search: electron"
+   },
+   {
+    "url": "https://github.com/tauri-apps/tauri",
+    "title": "tauri README"
+   },
+   {
+    "url": "https://github.com/thomastschurtschenthaler/electrico",
+    "title": "electrico README"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Tauri",
+    "url": "https://github.com/tauri-apps/tauri",
+    "status": "alternative",
+    "note": "A Rust framework for desktop and mobile apps with web frontends, rendered in the system webview rather than a bundled Chromium. It has its own app model and APIs."
+   },
+   {
+    "name": "electrico",
+    "url": "https://github.com/thomastschurtschenthaler/electrico",
+    "status": "underway",
+    "note": "An experimental Rust and JavaScript container meant to run Electron-compatible apps on the wry webview library. Its last push is from 2025, so it may be stale."
+   }
+  ]
+ },
+ "browser-use": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for browser-use with Rust terms and crates.io for browser-use. Found one Rust library that automates Chrome over the DevTools Protocol with its own API; a second, smaller project is also Rust. Search covers names and descriptions only, so other Rust agents may exist.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=browser-use+rust+language%3ARust",
+    "title": "GitHub repository search: browser-use rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=browser+use+rust+agent+language%3ARust",
+    "title": "GitHub repository search: browser use rust agent"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=browser-use",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://browser-use.com",
+    "title": "Browser Use upstream"
+   },
+   {
+    "url": "https://github.com/BB-fat/browser-use-rs",
+    "title": "browser-use-rs repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "browser-use-rs",
+    "url": "https://github.com/BB-fat/browser-use-rs",
+    "status": "alternative",
+    "note": "A Rust library that automates Chrome through the DevTools Protocol, with a built-in MCP server. Its README describes its own API rather than the Python library's, and it has 44 stars."
+   }
+  ]
+ },
+ "sherlock": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for sherlock with Rust terms and crates.io for sherlock. Found a Rust port that keeps the upstream usage and a second, newer Rust rewrite that is unfinished. Compatibility of output formats was not checked for either.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=sherlock+rust+language%3ARust",
+    "title": "GitHub repository search: sherlock rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=sherlock-rs+osint+username+language%3ARust",
+    "title": "GitHub repository search: sherlock-rs osint username"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=sherlock",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://sherlockproject.xyz",
+    "title": "Sherlock upstream"
+   },
+   {
+    "url": "https://github.com/jonaylor89/sherlock-rs",
+    "title": "sherlock-rs (jonaylor89) repository"
+   },
+   {
+    "url": "https://github.com/NPCmillionaire/sherlock-rs",
+    "title": "sherlock-rs (NPCmillionaire) repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "sherlock-rs (jonaylor89)",
+    "url": "https://github.com/jonaylor89/sherlock-rs",
+    "status": "implementation",
+    "note": "A single-binary Rust port of the Python tool. Its README keeps the upstream usage and credits the original; it has 70 stars. Output compatibility was not verified."
+   },
+   {
+    "name": "sherlock-rs (NPCmillionaire)",
+    "url": "https://github.com/NPCmillionaire/sherlock-rs",
+    "status": "underway",
+    "note": "A Rust rewrite with its own detection engine. Its README lists importing the full upstream catalog of 400+ sites as an open task, so compatibility work remains."
+   }
+  ]
+ },
+ "godot": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for godot with Rust terms and crates.io for godot. Found many Rust bindings and tutorials, such as gdext, which lets Rust code run inside Godot; those are bindings to Godot rather than alternatives, so they are not recorded as cases. Two Rust engines were checked as alternatives.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=godot+rust+engine+language%3ARust",
+    "title": "GitHub repository search: godot rust engine"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=godot-rust+engine+language%3ARust",
+    "title": "GitHub repository search: godot-rust engine"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=godot",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://godotengine.org",
+    "title": "Godot Engine upstream"
+   },
+   {
+    "url": "https://github.com/bevyengine/bevy",
+    "title": "Bevy repository"
+   },
+   {
+    "url": "https://github.com/FyroxEngine/Fyrox",
+    "title": "Fyrox repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Bevy",
+    "url": "https://github.com/bevyengine/bevy",
+    "status": "alternative",
+    "note": "A data-driven game engine built in Rust around an entity-component-system design. It is code-first, with no Godot-style scene editor, so the interface differs."
+   },
+   {
+    "name": "Fyrox",
+    "url": "https://github.com/FyroxEngine/Fyrox",
+    "status": "alternative",
+    "note": "A 3D and 2D game engine written in Rust, as its repository describes it. It targets the same job with its own engine interface."
+   }
+  ]
+ },
+ "three.js": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for threejs and three.js with Rust terms and crates.io. Found a Rust 3D renderer that targets native and web, plus several demo projects that use Rust with Three.js in the browser. Only the renderer is recorded as a case.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=threejs+rust+language%3ARust",
+    "title": "GitHub repository search: threejs rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=three.js+rust+3d+library+language%3ARust",
+    "title": "GitHub repository search: three.js rust 3d library"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=three.js",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://threejs.org/",
+    "title": "three.js upstream"
+   },
+   {
+    "url": "https://github.com/asny/three-d",
+    "title": "three-d repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "three-d",
+    "url": "https://github.com/asny/three-d",
+    "status": "alternative",
+    "note": "A 2D and 3D renderer in Rust that also builds for the web. It is a rendering library with its own Rust API, not a port of the JavaScript scene graph."
+   }
+  ]
+ },
+ "supabase": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for supabase with Rust terms and crates.io. Found several Rust clients for the Supabase APIs and a Rust crate for PostgreSQL bindings. Clients do not replace the platform, so none is recorded. No Rust rewrite of the platform was found.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=supabase+rust+language%3ARust",
+    "title": "GitHub repository search: supabase rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=supabase+rust+postgres+platform+language%3ARust",
+    "title": "GitHub repository search: supabase rust postgres platform"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=supabase",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://supabase.com",
+    "title": "Supabase upstream"
+   }
+  ],
+  "cases": []
+ },
+ "typescript": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for typescript with Rust terms and crates.io. Found two Rust toolchains that handle JavaScript and TypeScript transforms; they are recorded as alternatives with scope limits. Type-checking parity with tsc was not verified.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=typescript+rust+compiler+language%3ARust",
+    "title": "GitHub repository search: typescript rust compiler"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=typescript+rewrite+rust+language%3ARust",
+    "title": "GitHub repository search: typescript rewrite rust"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=TypeScript",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://www.typescriptlang.org",
+    "title": "TypeScript upstream"
+   },
+   {
+    "url": "https://github.com/swc-project/swc",
+    "title": "swc repository"
+   },
+   {
+    "url": "https://github.com/oxc-project/oxc",
+    "title": "oxc repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "swc",
+    "url": "https://github.com/swc-project/swc",
+    "status": "alternative",
+    "note": "A Rust-based platform for web tooling whose transpiler strips TypeScript types to JavaScript. It covers emit and transforms, not the tsc type checker."
+   },
+   {
+    "name": "oxc",
+    "url": "https://github.com/oxc-project/oxc",
+    "status": "alternative",
+    "note": "A Rust collection of JavaScript and TypeScript tools, including a parser, transformer and linter. This note does not establish that its type checking matches tsc."
+   }
+  ]
+ },
+ "open-design": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for open-design with Rust terms and crates.io. The results were name collisions or unrelated tools, so no Rust effort is recorded. The search covered names and descriptions only.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=open-design+rust+language%3ARust",
+    "title": "GitHub repository search: open-design rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=open+design+agent+rust+language%3ARust",
+    "title": "GitHub repository search: open design agent rust"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=open-design",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://open-design.ai",
+    "title": "Open Design upstream"
+   }
+  ],
+  "cases": []
+ },
+ "frp": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for frp with Rust terms and crates.io, then opened the README of the two most relevant projects. One Rust rewrite states wire compatibility with Go frp; the others are independent tunnelling tools. The search covers names and descriptions only.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=frp+rust+language%3ARust",
+    "title": "GitHub repository search: frp rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=frp-rs+reverse+proxy+language%3ARust",
+    "title": "GitHub repository search: frp-rs reverse proxy"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=frp",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://github.com/fatedier/frp",
+    "title": "frp upstream"
+   },
+   {
+    "url": "https://github.com/viogus/frp-rs",
+    "title": "frp-rs (viogus) repository"
+   },
+   {
+    "url": "https://github.com/rathole-org/rathole",
+    "title": "rathole repository"
+   },
+   {
+    "url": "https://github.com/ekzhang/bore",
+    "title": "bore repository"
+   },
+   {
+    "url": "https://github.com/lihongjie0209/frp-rs",
+    "title": "frp-rs (lihongjie0209) repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "frp-rs (viogus)",
+    "url": "https://github.com/viogus/frp-rs",
+    "status": "implementation",
+    "note": "A Rust reverse proxy whose README states it speaks the same wire protocol as Go frp v0.72.0, with a test matrix against that release. It is pre-1.0 and has 5 stars."
+   },
+   {
+    "name": "rathole",
+    "url": "https://github.com/rathole-org/rathole",
+    "status": "alternative",
+    "note": "A reverse proxy for NAT traversal written in Rust, with its own design and configuration. It targets the same job but is not presented as a frp-compatible implementation."
+   },
+   {
+    "name": "bore",
+    "url": "https://github.com/ekzhang/bore",
+    "status": "alternative",
+    "note": "A Rust command-line tool that makes TCP tunnels to localhost. Its scope is narrower than frp's: no HTTP routing or multi-service configuration."
+   },
+   {
+    "name": "frp-rs (lihongjie0209)",
+    "url": "https://github.com/lihongjie0209/frp-rs",
+    "status": "alternative",
+    "note": "A Rust reverse proxy with mandatory Noise_IK encryption and its own control protocol, as its README describes. It is not described as compatible with Go frp."
+   }
+  ]
+ },
+ "gemini-cli": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for gemini-cli with Rust terms and crates.io. Found a Rust terminal coding agent and a Rust agent framework that overlap its job; both are recorded as alternatives. An older Gemini-only chat CLI in Rust exists but is not an agent and is not recorded.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=gemini-cli+rust+language%3ARust",
+    "title": "GitHub repository search: gemini-cli rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=gemini+cli+rust+agent+language%3ARust",
+    "title": "GitHub repository search: gemini cli rust agent"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=gemini-cli",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://geminicli.com",
+    "title": "Gemini CLI upstream"
+   },
+   {
+    "url": "https://github.com/openai/codex",
+    "title": "Codex CLI repository"
+   },
+   {
+    "url": "https://github.com/aaif-goose/goose",
+    "title": "goose repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Codex CLI",
+    "url": "https://github.com/openai/codex",
+    "status": "alternative",
+    "note": "A lightweight coding agent in Rust that runs in the terminal. It does the same job as Gemini CLI with a different model backend and its own interface."
+   },
+   {
+    "name": "goose",
+    "url": "https://github.com/aaif-goose/goose",
+    "status": "alternative",
+    "note": "An extensible open-source AI agent that is mostly Rust, with TypeScript and Python parts. It overlaps with Gemini CLI as an agent but uses its own interface and extension model."
+   }
+  ]
+ },
+ "axios": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for axios with Rust terms and crates.io, and opened the two Rust HTTP clients that describe themselves as axios-style. Both are small Rust libraries with their own API. Other crates named axios are unrelated.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=axios+rust+language%3ARust",
+    "title": "GitHub repository search: axios rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=axios+rust+http+client+language%3ARust",
+    "title": "GitHub repository search: axios rust http client"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=axios",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://axios-http.com",
+    "title": "Axios upstream"
+   },
+   {
+    "url": "https://github.com/dbidwell94/raxios",
+    "title": "raxios repository"
+   },
+   {
+    "url": "https://github.com/StarcevAlexander/axios-guru",
+    "title": "axios-guru repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "raxios",
+    "url": "https://github.com/dbidwell94/raxios",
+    "status": "alternative",
+    "note": "A Rust library that describes itself as a pseudo port of axios. It is archived, last pushed in 2022, and has its own Rust API."
+   },
+   {
+    "name": "axios-guru",
+    "url": "https://github.com/StarcevAlexander/axios-guru",
+    "status": "alternative",
+    "note": "A Rust HTTP client with axios-style instance defaults, interceptors and query parameters. It is a recent, small project with its own API."
+   }
+  ]
+ },
+ "pytorch": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for pytorch with Rust terms and crates.io. Found two Rust deep learning frameworks with their own tensor APIs, recorded as alternatives. Rust bindings to libtorch such as tch-rs wrap PyTorch's C++ library and are not recorded as cases.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=pytorch+rust+language%3ARust",
+    "title": "GitHub repository search: pytorch rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=libtorch+rust+language%3ARust",
+    "title": "GitHub repository search: libtorch rust"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=pytorch",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://pytorch.org",
+    "title": "PyTorch upstream"
+   },
+   {
+    "url": "https://github.com/tracel-ai/burn",
+    "title": "Burn repository"
+   },
+   {
+    "url": "https://github.com/huggingface/candle",
+    "title": "candle repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Burn",
+    "url": "https://github.com/tracel-ai/burn",
+    "status": "alternative",
+    "note": "A deep learning framework in Rust with its own tensor API and multiple backends. It targets the same job with a separate interface, not PyTorch's API."
+   },
+   {
+    "name": "candle",
+    "url": "https://github.com/huggingface/candle",
+    "status": "alternative",
+    "note": "A minimalist machine learning framework in Rust from Hugging Face, with CUDA and Metal backends and its own tensor API."
+   }
+  ]
+ },
+ "terminal": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for Windows Terminal with Rust terms and crates.io. Found Rust terminal emulators that cover the same job on other platforms, recorded as alternatives. No Rust port of the Windows console host was found.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=windows+terminal+rust+language%3ARust",
+    "title": "GitHub repository search: windows terminal rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=rust+terminal+emulator+windows+language%3ARust",
+    "title": "GitHub repository search: rust terminal emulator windows"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=terminal",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://github.com/microsoft/terminal",
+    "title": "Windows Terminal upstream"
+   },
+   {
+    "url": "https://github.com/alacritty/alacritty",
+    "title": "Alacritty repository"
+   },
+   {
+    "url": "https://github.com/wezterm/wezterm",
+    "title": "WezTerm repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Alacritty",
+    "url": "https://github.com/alacritty/alacritty",
+    "status": "alternative",
+    "note": "A cross-platform, OpenGL terminal emulator written in Rust. It runs on Windows too, but it is not a replacement for the Windows console host."
+   },
+   {
+    "name": "WezTerm",
+    "url": "https://github.com/wezterm/wezterm",
+    "status": "alternative",
+    "note": "A GPU-accelerated terminal emulator and multiplexer written in Rust that runs on Windows, Linux and macOS."
+   }
+  ]
+ },
+ "fastapi": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for fastapi with Rust terms and crates.io. Found a Python package with a Rust core that presents itself as a drop-in replacement, plus Rust frameworks inspired by FastAPI. The Rust frameworks are recorded as alternatives. General Rust web frameworks such as axum are not recorded because their interfaces are not modeled on FastAPI.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=fastapi+rust+language%3ARust",
+    "title": "GitHub repository search: fastapi rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=fastapi+rust+web+framework+language%3ARust",
+    "title": "GitHub repository search: fastapi rust web framework"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=fastapi",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://fastapi.tiangolo.com/",
+    "title": "FastAPI upstream"
+   },
+   {
+    "url": "https://github.com/ppmpreetham/fastrapi",
+    "title": "FastrAPI repository"
+   },
+   {
+    "url": "https://github.com/Dicklesworthstone/fastapi_rust",
+    "title": "fastapi_rust repository"
+   },
+   {
+    "url": "https://github.com/ssraavi/siderite",
+    "title": "siderite repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "FastrAPI",
+    "url": "https://github.com/ppmpreetham/fastrapi",
+    "status": "underway",
+    "note": "A Python package with a Rust core built on Axum and PyO3, presented as a drop-in FastAPI replacement. Its README points to a PARITY.md listing unsupported features."
+   },
+   {
+    "name": "fastapi_rust",
+    "url": "https://github.com/Dicklesworthstone/fastapi_rust",
+    "status": "alternative",
+    "note": "A Rust web framework inspired by FastAPI, with type-safe routing and zero-copy parsing. Its API is its own and it is not a Python package."
+   },
+   {
+    "name": "siderite",
+    "url": "https://github.com/ssraavi/siderite",
+    "status": "alternative",
+    "note": "An async Rust web framework with FastAPI-style routing and Pydantic-style validation. It is a young project with 3 stars."
+   }
+  ]
+ },
+ "neovim": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for neovim with Rust terms and crates.io. Found Rust clients and bindings, such as neovide, nvim-rs and nvim-oxi, which connect to or extend Neovim rather than replace it, so they are not recorded as cases. One Rust modal editor is recorded as an alternative.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=neovim+rust+language%3ARust",
+    "title": "GitHub repository search: neovim rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=neovim+rust+client+language%3ARust",
+    "title": "GitHub repository search: neovim rust client"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=neovim",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://neovim.io",
+    "title": "Neovim upstream"
+   },
+   {
+    "url": "https://github.com/helix-editor/helix",
+    "title": "Helix repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "Helix",
+    "url": "https://github.com/helix-editor/helix",
+    "status": "alternative",
+    "note": "A modal text editor written in Rust with tree-sitter syntax support and its own configuration. It is a separate editor, not a Vim-compatible fork."
+   }
+  ]
+ },
+ "localsend": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for localsend with Rust terms and crates.io, then opened the official repository's Cargo workspace. The official repository includes Rust packages, so it is recorded as a component. Three independent Rust protocol implementations were opened, and one mixed Flutter and Rust client was recorded.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=localsend+rust+language%3ARust",
+    "title": "GitHub repository search: localsend rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=localsend+rust+protocol+language%3ARust",
+    "title": "GitHub repository search: localsend rust protocol"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=localsend",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://localsend.org",
+    "title": "LocalSend upstream"
+   },
+   {
+    "url": "https://github.com/localsend/localsend",
+    "title": "LocalSend Rust packages repository"
+   },
+   {
+    "url": "https://github.com/wylited/localsend",
+    "title": "localsend (wylited) repository"
+   },
+   {
+    "url": "https://github.com/CrossCopy/localsend-rs",
+    "title": "localsend-rs (CrossCopy) repository"
+   },
+   {
+    "url": "https://github.com/pepa65/localsnd",
+    "title": "localsnd repository"
+   },
+   {
+    "url": "https://github.com/tom8zds/localsend_rs",
+    "title": "localsend_rs (tom8zds) repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "LocalSend Rust packages",
+    "url": "https://github.com/localsend/localsend",
+    "status": "component",
+    "note": "The official repository's Cargo workspace includes a core package, an isolate bridge for the Flutter app, a server and a CLI. The Flutter app is the main product."
+   },
+   {
+    "name": "localsend (wylited)",
+    "url": "https://github.com/wylited/localsend",
+    "status": "implementation",
+    "note": "A Rust library and CLI for LocalSend protocol v2.2. Its README says it interoperates with the official app; v3 is not implemented."
+   },
+   {
+    "name": "localsend-rs (CrossCopy)",
+    "url": "https://github.com/CrossCopy/localsend-rs",
+    "status": "implementation",
+    "note": "A Rust library and CLI/TUI for LocalSend protocol v2.1 with discovery and HTTPS. Its README says it interoperates with official clients."
+   },
+   {
+    "name": "localsnd",
+    "url": "https://github.com/pepa65/localsnd",
+    "status": "implementation",
+    "note": "A Rust command-line implementation of LocalSend. The repository is archived."
+   },
+   {
+    "name": "localsend_rs (tom8zds)",
+    "url": "https://github.com/tom8zds/localsend_rs",
+    "status": "implementation",
+    "note": "A LocalSend v2 implementation with a Flutter front end and a Rust core. It is mixed-language, with Rust and Dart roughly comparable in size."
+   }
+  ]
+ },
+ "ghidra": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for ghidra with Rust terms and crates.io. Found a Rust port of the C++ decompiler, a Rust parser for its SLEIGH format, and a Rust framework described as an alternative. Command-line wrappers that drive Ghidra are not recorded as cases.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=ghidra+rust+language%3ARust",
+    "title": "GitHub repository search: ghidra rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=ghidra+rust+decompiler+language%3ARust",
+    "title": "GitHub repository search: ghidra rust decompiler"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=ghidra",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://github.com/NationalSecurityAgency/ghidra",
+    "title": "Ghidra upstream"
+   },
+   {
+    "url": "https://github.com/koute/ghidra-decompiler",
+    "title": "ghidra-decompiler repository"
+   },
+   {
+    "url": "https://github.com/rbran/sleigh-rs",
+    "title": "sleigh-rs repository"
+   },
+   {
+    "url": "https://github.com/mjbommar/glaurung",
+    "title": "Glaurung repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "ghidra-decompiler",
+    "url": "https://github.com/koute/ghidra-decompiler",
+    "status": "underway",
+    "note": "A Rust port of Ghidra's C++ decompiler pinned to Ghidra 12.2. Its README reports identical output on its test corpora; it is a library, not Ghidra's plugin interface."
+   },
+   {
+    "name": "sleigh-rs",
+    "url": "https://github.com/rbran/sleigh-rs",
+    "status": "underway",
+    "note": "A Rust parser for Ghidra's SLEIGH specification language. Its README says the project is unfinished and not ready for use."
+   },
+   {
+    "name": "Glaurung",
+    "url": "https://github.com/mjbommar/glaurung",
+    "status": "alternative",
+    "note": "A pre-1.0 reverse engineering framework with a Rust core and Python bindings. Its README says it is not yet a drop-in replacement for Ghidra."
+   }
+  ]
+ },
+ "playwright": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for playwright with Rust terms and crates.io, and opened the README of the Rust clients and the browser automation projects. The Rust clients expose Playwright's API, and one project has its own engine with a Playwright-compatible API. The search covers names and descriptions only. Language bindings that drive the Node.js library (playwright-rust, playwright-rs) are not counted as Rust efforts.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=playwright+rust+language%3ARust",
+    "title": "GitHub repository search: playwright rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=playwright+rust+binding+language%3ARust",
+    "title": "GitHub repository search: playwright rust binding"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=playwright",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://playwright.dev",
+    "title": "Playwright upstream"
+   },
+   {
+    "url": "https://github.com/octaltree/playwright-rust",
+    "title": "playwright-rust (octaltree) repository"
+   },
+   {
+    "url": "https://github.com/padamson/playwright-rust",
+    "title": "playwright-rs (padamson) repository"
+   },
+   {
+    "url": "https://github.com/salamaashoush/ferridriver",
+    "title": "ferridriver repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "ferridriver",
+    "url": "https://github.com/salamaashoush/ferridriver",
+    "status": "underway",
+    "note": "A browser automation library in Rust with a Playwright-compatible API over several backends. It is pre-1.0 with 12 stars and has its own engine."
+   }
+  ]
+ },
+ "autoresearch": {
+  "checked": "2026-12-10",
+  "note": "Searched GitHub for autoresearch with Rust terms and crates.io, and opened the READMEs of the two Rust efforts that name the original. One is a Rust fork that reframes the loop, and the other is a Rust-first rewrite of parts of the pipeline. Other matches are unrelated projects.",
+  "sources": [
+   {
+    "url": "https://api.github.com/search/repositories?q=autoresearch+rust+language%3ARust",
+    "title": "GitHub repository search: autoresearch rust"
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=autoresearch+rust+agent+language%3ARust",
+    "title": "GitHub repository search: autoresearch rust agent"
+   },
+   {
+    "url": "https://crates.io/api/v1/crates?per_page=10&q=autoresearch",
+    "title": "crates.io search"
+   },
+   {
+    "url": "https://github.com/karpathy/autoresearch",
+    "title": "autoresearch upstream"
+   },
+   {
+    "url": "https://github.com/wolven-tech/autoresearch-rs",
+    "title": "autoresearch-rs (wolven-tech) repository"
+   },
+   {
+    "url": "https://github.com/YASSERRMD/autoresearch-rust",
+    "title": "autoresearch-rust (YASSERRMD) repository"
+   }
+  ],
+  "cases": [
+   {
+    "name": "autoresearch-rs (wolven-tech)",
+    "url": "https://github.com/wolven-tech/autoresearch-rs",
+    "status": "alternative",
+    "note": "A Rust fork of autoresearch that reframes the loop as frozen gates with one candidate per Git worktree. Its design differs from the original's training loop."
+   },
+   {
+    "name": "autoresearch-rust (YASSERRMD)",
+    "url": "https://github.com/YASSERRMD/autoresearch-rust",
+    "status": "underway",
+    "note": "A self-described Rust-first implementation of autoresearch with Python bindings. Its README lists data preparation parts, and does not claim the full training loop yet."
+   }
+  ]
  }
 }

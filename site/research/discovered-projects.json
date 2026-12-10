@@ -47774,5 +47774,3243 @@
         ]
       ]
     }
+  },
+  "rea": {
+    "id": "rea",
+    "name": "REA (Reverse Engineer Anything)",
+    "cat": "Developer tools",
+    "summary": "Agent toolkit that runs reverse-engineering analysis of apps and native binaries through MCP tools and skills.",
+    "architecture": "A TypeScript and JavaScript codebase that exposes analysis tools to agents over MCP, with smaller Python, Java and C++ parts.",
+    "upstream": "https://github.com/morluto/rea",
+    "github_repo": "morluto/rea",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Tool",
+      "mention": {
+        "title": "REA Reverse – Engineer Anything",
+        "url": "https://rea.tools/"
+      },
+      "submissions": [
+        {
+          "title": "Show HN: A MCP for Agents to reverse engineer binary code",
+          "url": "https://news.ycombinator.com/item?id=48901763",
+          "date": "2026-07-14"
+        },
+        {
+          "title": "REA: Reverse Engineer Anything",
+          "url": "https://news.ycombinator.com/item?id=49980896",
+          "date": "2026-10-06"
+        },
+        {
+          "title": "Reverse Engineer Anything",
+          "url": "https://news.ycombinator.com/item?id=50012930",
+          "date": "2026-10-08"
+        },
+        {
+          "title": "REA Reverse – Engineer Anything",
+          "url": "https://news.ycombinator.com/item?id=50028275",
+          "date": "2026-10-10"
+        },
+        {
+          "title": "REA: Reverse Engineer Anything is now #1 trending repo on GitHub",
+          "url": "https://news.ycombinator.com/item?id=50028294",
+          "date": "2026-10-10"
+        },
+        {
+          "title": "Reverse engineer anything with agents, from app behavior down to native binaries",
+          "url": "https://news.ycombinator.com/item?id=50058850",
+          "date": "2026-10-12"
+        }
+      ],
+      "discussion": {
+        "title": "REA Reverse – Engineer Anything",
+        "url": "https://news.ycombinator.com/item?id=50028275",
+        "note": "A commenter said REA's Android support still depended on a jadx-based MCP that takes tens of minutes to preprocess a large APK, which limits bulk analysis. Other comments discussed how cheap LLM decompilation is changing reverse engineering of games."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/morluto/rea"
+        ]
+      ]
+    }
+  },
+  "freecodecamp": {
+    "id": "freecodecamp",
+    "name": "freeCodeCamp",
+    "cat": "Applications",
+    "summary": "Open-source learning platform and curriculum for web development, math and computer science, served as a website.",
+    "architecture": "A TypeScript codebase for the learning website and its services, with the curriculum kept in the same repository.",
+    "upstream": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "github_repo": "freeCodeCamp/freeCodeCamp",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Here's a full list of the improvements we made this week",
+        "url": "https://github.com/FreeCodeCamp/FreeCodeCamp/wiki/Updates-February-11-2015"
+      },
+      "submissions": [
+        {
+          "title": "Open-source codebase and curriculum. Practice coding by helping nonprofits",
+          "url": "https://news.ycombinator.com/item?id=9982145",
+          "date": "2015-07-31"
+        },
+        {
+          "title": "Yay - you can now submit links on this subreddit. Here's one you should read.",
+          "url": "https://www.reddit.com/r/FreeCodeCamp/comments/45fpo8/",
+          "date": "2016-02-12"
+        },
+        {
+          "title": "Here's a full list of the improvements we made this week",
+          "url": "https://www.reddit.com/r/FreeCodeCamp/comments/45ne1w/",
+          "date": "2016-02-13"
+        },
+        {
+          "title": "Open source codebase and curriculum. Learn to code and help nonprofits",
+          "url": "https://news.ycombinator.com/item?id=11980394",
+          "date": "2016-06-26"
+        },
+        {
+          "title": "Free Code Camp's open source codebase and curriculum",
+          "url": "https://news.ycombinator.com/item?id=12759532",
+          "date": "2016-10-21"
+        },
+        {
+          "title": "FreeCodeCamp Open Source codebase and curriculum.Learn to code and help nonprofits",
+          "url": "https://news.ycombinator.com/item?id=13696106",
+          "date": "2017-02-21"
+        }
+      ],
+      "discussion": {
+        "title": "Here's a full list of the improvements we made this week",
+        "url": "https://www.reddit.com/r/FreeCodeCamp/comments/45ne1w/",
+        "note": "Learners discussed the curriculum changes. One said the new placement of the front-end projects made later ones feel more advanced, and another liked the JSON lessons moving earlier while asking for that section to be expanded."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/freeCodeCamp/freeCodeCamp"
+        ]
+      ]
+    }
+  },
+  "openclaw": {
+    "id": "openclaw",
+    "name": "OpenClaw",
+    "cat": "AI & machine learning",
+    "summary": "Self-hosted personal AI assistant that runs an agent gateway for chat apps, devices and tools.",
+    "architecture": "A TypeScript application with a gateway and native apps, plus Rust crates in the same repository for a node host, gateway client and iroh bindings.",
+    "upstream": "https://openclaw.ai",
+    "github_repo": "openclaw/openclaw",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "OpenClaw – Moltbot Renamed Again",
+        "url": "https://openclaw.ai/blog/introducing-openclaw"
+      },
+      "submissions": [
+        {
+          "title": "OpenClaw – Moltbot Renamed Again",
+          "url": "https://news.ycombinator.com/item?id=46820783",
+          "date": "2026-01-30"
+        },
+        {
+          "title": "Show HN: OpenClaw – Open-source personal AI agent that lives on your machine",
+          "url": "https://news.ycombinator.com/item?id=47057712",
+          "date": "2026-02-18"
+        },
+        {
+          "title": "Anthropic says OpenClaw-style Claude CLI usage is allowed again",
+          "url": "https://news.ycombinator.com/item?id=47844269",
+          "date": "2026-04-21"
+        },
+        {
+          "title": "OpenClaw had a rough week",
+          "url": "https://news.ycombinator.com/item?id=48056003",
+          "date": "2026-05-07"
+        },
+        {
+          "title": "Where OpenClaw Security Is Heading",
+          "url": "https://news.ycombinator.com/item?id=48172952",
+          "date": "2026-05-17"
+        },
+        {
+          "title": "OpenClaw 2.0, Accidentally",
+          "url": "https://news.ycombinator.com/item?id=49505310",
+          "date": "2026-08-31"
+        }
+      ],
+      "discussion": {
+        "title": "OpenClaw – Moltbot Renamed Again",
+        "url": "https://news.ycombinator.com/item?id=46820783",
+        "note": "Commenters debated what the assistant is for, with some calling it an early version of agent-driven interfaces. Security came up repeatedly: one commenter asked how prompt injection is handled, and others said running it on a personal machine is risky."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/openclaw/openclaw"
+        ]
+      ]
+    }
+  },
+  "deepseek-harness": {
+    "id": "deepseek-harness",
+    "name": "DeepSeek Harness",
+    "cat": "AI & machine learning",
+    "summary": "Plugin-based agent harness for DeepSeek models in which nearly all behaviour is supplied by plugins.",
+    "architecture": "A TypeScript harness built on the cordis plugin kernel, with hot-reloadable plugins and an append-only session log of model inputs and tool calls.",
+    "upstream": "https://deepseek.com/harness",
+    "github_repo": "deepseek-ai/deepseek-harness",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Framework",
+      "mention": {
+        "title": "DeepSeek Harness developer preview",
+        "url": "https://deepseek.com/harness/en/"
+      },
+      "submissions": [
+        {
+          "title": "DeepSeek Harness developer preview",
+          "url": "https://news.ycombinator.com/item?id=49285244",
+          "date": "2026-08-13"
+        },
+        {
+          "title": "DeepSeek Harness official website launched",
+          "url": "https://news.ycombinator.com/item?id=49285631",
+          "date": "2026-08-13"
+        },
+        {
+          "title": "DeepSeek Harness developer preview: Everything is a plugin",
+          "url": "https://news.ycombinator.com/item?id=49296046",
+          "date": "2026-08-14"
+        },
+        {
+          "title": "DeepSeek Harness",
+          "url": "https://news.ycombinator.com/item?id=49345565",
+          "date": "2026-08-18"
+        },
+        {
+          "title": "DeepSeek harness: what doors does config over code open?",
+          "url": "https://news.ycombinator.com/item?id=49382410",
+          "date": "2026-08-21"
+        },
+        {
+          "title": "Everything is a plugin (to the model context)",
+          "url": "https://news.ycombinator.com/item?id=50501551",
+          "date": "2026-11-14"
+        }
+      ],
+      "discussion": {
+        "title": "DeepSeek Harness developer preview",
+        "url": "https://news.ycombinator.com/item?id=49285244",
+        "note": "Commenters compared the harness with other plugin-first coding agents and asked what the plugin model added. One commenter called the append-only session log useful because it records what the model saw, and another reported that a build pulled in about 1.5 GB of dependencies."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/deepseek-ai/deepseek-harness"
+        ]
+      ]
+    }
+  },
+  "hermes-agent": {
+    "id": "hermes-agent",
+    "name": "Hermes Agent",
+    "cat": "AI & machine learning",
+    "summary": "Personal AI agent that uses tools and many model providers, with a web UI and desktop installers.",
+    "architecture": "A mainly Python agent core, with a Tauri-based bootstrap installer in apps/ and a web UI.",
+    "upstream": "https://hermesagent.com",
+    "github_repo": "NousResearch/hermes-agent",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Release Hermes Agent v1.0.0 — The Olympus Release · NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0"
+      },
+      "submissions": [
+        {
+          "title": "NousResearch/hermes-agent: The agent that grows with you",
+          "url": "https://news.ycombinator.com/item?id=47264225",
+          "date": "2026-03-05"
+        },
+        {
+          "title": "Hermes v0.14.0 (v2026.5.16) Foundation Release — Hermes Agent installs and runs anywhere now",
+          "url": "https://www.reddit.com/r/hermesagent/comments/1teu9u4/",
+          "date": "2026-05-16"
+        },
+        {
+          "title": "Hermes Agent - The self-improving AI agent built by Nous Research",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ubh4y5/",
+          "date": "2026-06-21"
+        },
+        {
+          "title": "Release Hermes Agent v0.19.0 (2026.7.20) — The Quicksilver Release",
+          "url": "https://www.reddit.com/r/hermesagent/comments/1v1vey8/",
+          "date": "2026-07-20"
+        },
+        {
+          "title": "Release Hermes Agent v1.0.0 — The Olympus Release · NousResearch/hermes-agent",
+          "url": "https://www.reddit.com/r/hermesagent/comments/1yfx980/",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google Gemini sub plugin released (silently)",
+          "url": "https://www.reddit.com/r/hermesagent/comments/1yfxn19/",
+          "date": "2026-12-08"
+        }
+      ],
+      "discussion": {
+        "title": "Release Hermes Agent v1.0.0 — The Olympus Release · NousResearch/hermes-agent",
+        "url": "https://www.reddit.com/r/hermesagent/comments/1yfx980/",
+        "note": "Users said the new UI was better but that patch updates often broke their setups. One user said they maintained private forks and patches because releases changed too much and too fast."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/NousResearch/hermes-agent"
+        ]
+      ]
+    }
+  },
+  "react": {
+    "id": "react",
+    "name": "React",
+    "cat": "Web frameworks",
+    "summary": "JavaScript library for building user interfaces from components, with state and hooks.",
+    "architecture": "A JavaScript library whose renderer runs in browsers and native hosts; the same repository also holds the React Compiler, which has Rust crates.",
+    "upstream": "https://react.dev",
+    "github_repo": "react/react",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Library",
+      "mention": {
+        "title": "Introducing react.dev",
+        "url": "https://react.dev/blog/2023/03/16/introducing-react-dev"
+      },
+      "submissions": [
+        {
+          "title": "Introducing react.dev",
+          "url": "https://news.ycombinator.com/item?id=35186812",
+          "date": "2023-03-16"
+        },
+        {
+          "title": "You might not need an effect",
+          "url": "https://news.ycombinator.com/item?id=35270877",
+          "date": "2023-03-23"
+        },
+        {
+          "title": "React Labs: What We've Been Working On – February 2024",
+          "url": "https://news.ycombinator.com/item?id=39522031",
+          "date": "2024-02-27"
+        },
+        {
+          "title": "Sunsetting Create React App",
+          "url": "https://news.ycombinator.com/item?id=43051961",
+          "date": "2025-02-14"
+        },
+        {
+          "title": "Denial of service and source code exposure in React Server Components",
+          "url": "https://news.ycombinator.com/item?id=46236924",
+          "date": "2025-12-11"
+        },
+        {
+          "title": "Port React Compiler to Rust",
+          "url": "https://news.ycombinator.com/item?id=48473662",
+          "date": "2026-06-10"
+        }
+      ],
+      "discussion": {
+        "title": "Introducing react.dev",
+        "url": "https://news.ycombinator.com/item?id=35186812",
+        "note": "Commenters argued over class components versus hooks. One side said hooks made logic reuse easier than higher-order components; the other said hooks poorly emulate the lifecycle model of classes."
+      },
+      "tags": [
+        [
+          "JavaScript",
+          "https://github.com/react/react"
+        ]
+      ]
+    }
+  },
+  "opencode": {
+    "id": "opencode",
+    "name": "OpenCode",
+    "cat": "Developer tools",
+    "summary": "Open-source AI coding agent with a terminal UI, a desktop app and a server that clients can drive remotely.",
+    "architecture": "A TypeScript client-server agent: a server exposes an HTTP API to terminal, web and desktop clients, and the repository also holds Rust CLI and PTY-daemon packages.",
+    "upstream": "https://opencode.ai",
+    "github_repo": "anomalyco/opencode",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "OpenCode – Open source AI coding agent",
+        "url": "https://opencode.ai/"
+      },
+      "submissions": [
+        {
+          "title": "Anthropic blocks third-party use of Claude Code subscriptions",
+          "url": "https://news.ycombinator.com/item?id=46549823",
+          "date": "2026-01-09"
+        },
+        {
+          "title": "Anthropic takes legal action against OpenCode",
+          "url": "https://news.ycombinator.com/item?id=47444748",
+          "date": "2026-03-19"
+        },
+        {
+          "title": "OpenCode – Open source AI coding agent",
+          "url": "https://news.ycombinator.com/item?id=47460525",
+          "date": "2026-03-20"
+        },
+        {
+          "title": "Anomalyco/OpenCode, Aider-AI/aider, and Cline Review",
+          "url": "https://news.ycombinator.com/item?id=49471644",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "Major security regression merged into OpenCode V2",
+          "url": "https://news.ycombinator.com/item?id=50075319",
+          "date": "2026-10-13"
+        },
+        {
+          "title": "OpenCode Browse",
+          "url": "https://news.ycombinator.com/item?id=50523459",
+          "date": "2026-11-16"
+        }
+      ],
+      "discussion": {
+        "title": "OpenCode – Open source AI coding agent",
+        "url": "https://news.ycombinator.com/item?id=47460525",
+        "note": "A commenter said OpenCode sends telemetry even when a local model is used, with no setting to turn it off, and contrasted this with a Claude Code environment flag. Another commenter compared OpenCode's bugs and derivative features with Codex."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/anomalyco/opencode"
+        ]
+      ]
+    }
+  },
+  "firecrawl": {
+    "id": "firecrawl",
+    "name": "Firecrawl",
+    "cat": "Servers & proxies",
+    "summary": "Web crawling and extraction API that turns sites into clean Markdown or structured data for AI agents.",
+    "architecture": "A TypeScript API and SDKs, with a Rust native module (firecrawl-core) for crawling inside apps/api and a Rust SDK.",
+    "upstream": "https://firecrawl.dev",
+    "github_repo": "firecrawl/firecrawl",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Server",
+      "mention": {
+        "title": "How to Build an AI Software Factory: Agents That Open, Review, and Merge PRs",
+        "url": "https://www.firecrawl.dev/blog/ai-software-factory"
+      },
+      "submissions": [
+        {
+          "title": "Turn entire websites into LLM-ready data",
+          "url": "https://news.ycombinator.com/item?id=40026782",
+          "date": "2024-04-13"
+        },
+        {
+          "title": "Show HN: API to turn entire websites into Markdown",
+          "url": "https://news.ycombinator.com/item?id=40055103",
+          "date": "2024-04-16"
+        },
+        {
+          "title": "Show HN: Llms.txt Generator – Turn websites into a text file to feed to any LLM",
+          "url": "https://news.ycombinator.com/item?id=42207756",
+          "date": "2024-11-21"
+        },
+        {
+          "title": "What Is Kimi K3? A Complete Developer Guide for 2026",
+          "url": "https://news.ycombinator.com/item?id=49290202",
+          "date": "2026-08-13"
+        },
+        {
+          "title": "How to Build an AI Software Factory: Agents That Open, Review, and Merge PRs",
+          "url": "https://news.ycombinator.com/item?id=49666960",
+          "date": "2026-09-11"
+        },
+        {
+          "title": "Firecrawl Local",
+          "url": "https://news.ycombinator.com/item?id=50713881",
+          "date": "2026-12-01"
+        }
+      ],
+      "discussion": {
+        "title": "How to Build an AI Software Factory: Agents That Open, Review, and Merge PRs",
+        "url": "https://news.ycombinator.com/item?id=49666960",
+        "note": "Commenters described their own review-and-merge agent pipelines and questioned the 'software factory' framing. One commenter flagged text on the linked page that addressed AI agents directly and pushed a sign-up path."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/firecrawl/firecrawl"
+        ]
+      ]
+    }
+  },
+  "n8n": {
+    "id": "n8n",
+    "name": "n8n",
+    "cat": "Productivity",
+    "summary": "Fair-code workflow automation platform that connects apps and APIs with visual workflows and custom code.",
+    "architecture": "A TypeScript codebase with a Vue editor and a Node.js workflow engine, plus some Python tooling.",
+    "upstream": "https://n8n.io",
+    "github_repo": "n8n-io/n8n",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "N8n.io – Workflow automation alternative to Zapier",
+        "url": "https://n8n.io/"
+      },
+      "submissions": [
+        {
+          "title": "N8n.io – Workflow automation alternative to Zapier",
+          "url": "https://news.ycombinator.com/item?id=21191676",
+          "date": "2019-10-08"
+        },
+        {
+          "title": "N8n is not open source and your project is gaslighting its users",
+          "url": "https://news.ycombinator.com/item?id=32797853",
+          "date": "2022-09-11"
+        },
+        {
+          "title": "n8n.io - A powerful workflow automation tool",
+          "url": "https://news.ycombinator.com/item?id=37274052",
+          "date": "2023-08-26"
+        },
+        {
+          "title": "N8n – Flexible AI workflow automation for technical teams",
+          "url": "https://news.ycombinator.com/item?id=43879282",
+          "date": "2025-05-03"
+        },
+        {
+          "title": "N8n added native persistent storage with DataTables",
+          "url": "https://news.ycombinator.com/item?id=45450044",
+          "date": "2025-10-02"
+        },
+        {
+          "title": "N8n raises $180M",
+          "url": "https://news.ycombinator.com/item?id=45525336",
+          "date": "2025-10-09"
+        }
+      ],
+      "discussion": {
+        "title": "N8n.io – Workflow automation alternative to Zapier",
+        "url": "https://news.ycombinator.com/item?id=21191676",
+        "note": "Much of the thread argued about the Commons Clause licence. One commenter argued the consulting limit would be hard to enforce in practice, and others said the project is not open source under that licence."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/n8n-io/n8n"
+        ]
+      ]
+    }
+  },
+  "vue": {
+    "id": "vue",
+    "name": "Vue.js",
+    "cat": "Web frameworks",
+    "summary": "Progressive JavaScript framework for user interfaces with templates and reactive components; this repository is the Vue 2 line.",
+    "architecture": "A JavaScript and TypeScript library with a template compiler that produces render functions, plus a reactive runtime and virtual DOM.",
+    "upstream": "https://v2.vuejs.org",
+    "github_repo": "vuejs/vue",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Framework",
+      "mention": {
+        "title": "Vue.js 3",
+        "url": "https://github.com/vuejs/vue-next/releases/tag/v3.0.0"
+      },
+      "submissions": [
+        {
+          "title": "Vue.js 2.1 Released",
+          "url": "https://news.ycombinator.com/item?id=13022682",
+          "date": "2016-11-23"
+        },
+        {
+          "title": "Vue.js v3 released (pre alpha)",
+          "url": "https://news.ycombinator.com/item?id=21160004",
+          "date": "2019-10-04"
+        },
+        {
+          "title": "Vue 3 Beta",
+          "url": "https://news.ycombinator.com/item?id=22895152",
+          "date": "2020-04-17"
+        },
+        {
+          "title": "Vue v3.0.0-RC.1",
+          "url": "https://news.ycombinator.com/item?id=23878029",
+          "date": "2020-07-18"
+        },
+        {
+          "title": "Vue.js 3",
+          "url": "https://news.ycombinator.com/item?id=24518295",
+          "date": "2020-09-18"
+        },
+        {
+          "title": "NPM package deletes all files when detects Russian IP",
+          "url": "https://news.ycombinator.com/item?id=30702175",
+          "date": "2022-03-16"
+        }
+      ],
+      "discussion": {
+        "title": "Vue.js 3",
+        "url": "https://news.ycombinator.com/item?id=24518295",
+        "note": "Commenters asked how far TypeScript inference reaches for component props. A reply explained that keeping the existing prop declarations was a deliberate choice to limit breakage from Vue 2."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/vuejs/vue"
+        ]
+      ]
+    }
+  },
+  "tensorflow": {
+    "id": "tensorflow",
+    "name": "TensorFlow",
+    "cat": "AI & machine learning",
+    "summary": "Open-source framework for building and training machine learning models, with Python and C++ APIs.",
+    "architecture": "A C++ runtime that executes dataflow graphs built through Python APIs, running on CPUs, GPUs and accelerators.",
+    "upstream": "https://www.tensorflow.org",
+    "github_repo": "tensorflow/tensorflow",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Framework",
+      "mention": {
+        "title": "TensorFlow: open-source library for machine intelligence",
+        "url": "http://tensorflow.org/"
+      },
+      "submissions": [
+        {
+          "title": "TensorFlow: open-source library for machine intelligence",
+          "url": "https://news.ycombinator.com/item?id=10532957",
+          "date": "2015-11-09"
+        },
+        {
+          "title": "Tinker with a Neural Network in Your Browser",
+          "url": "https://news.ycombinator.com/item?id=11483934",
+          "date": "2016-04-12"
+        },
+        {
+          "title": "Welcome to Magenta – Google music AI project",
+          "url": "https://news.ycombinator.com/item?id=11827781",
+          "date": "2016-06-03"
+        },
+        {
+          "title": "Tensorflow 2.0",
+          "url": "https://news.ycombinator.com/item?id=21118018",
+          "date": "2019-09-30"
+        },
+        {
+          "title": "Swift for TensorFlow – A system for deep learning and differentiable computing",
+          "url": "https://news.ycombinator.com/item?id=24533590",
+          "date": "2020-09-20"
+        },
+        {
+          "title": "Accelerating TensorFlow Performance on Mac",
+          "url": "https://news.ycombinator.com/item?id=25141051",
+          "date": "2020-11-18"
+        }
+      ],
+      "discussion": {
+        "title": "TensorFlow: open-source library for machine intelligence",
+        "url": "https://news.ycombinator.com/item?id=10532957",
+        "note": "Commenters compared TensorFlow with Theano and Torch on multi-GPU support and library breadth. One reply said computation graphs had been central to deep learning research for years, citing Theano."
+      },
+      "tags": [
+        [
+          "C++",
+          "https://github.com/tensorflow/tensorflow"
+        ]
+      ]
+    }
+  },
+  "markitdown": {
+    "id": "markitdown",
+    "name": "MarkItDown",
+    "cat": "Libraries & formats",
+    "summary": "Python tool that converts Office documents, PDFs and other files into Markdown for text pipelines.",
+    "architecture": "A Python package that routes each file type to a converter wrapping existing parsing libraries, exposed as a command-line tool and a Python API.",
+    "upstream": "https://github.com/microsoft/markitdown",
+    "github_repo": "microsoft/markitdown",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Tool",
+      "mention": {
+        "title": "MarkItDown: Python tool for converting files and office documents to Markdown",
+        "url": "https://github.com/microsoft/markitdown"
+      },
+      "submissions": [
+        {
+          "title": "MarkItDown: Python tool for converting files and office documents to Markdown",
+          "url": "https://news.ycombinator.com/item?id=42410803",
+          "date": "2024-12-13"
+        },
+        {
+          "title": "Python tool for converting files and office documents to Markdown",
+          "url": "https://news.ycombinator.com/item?id=48489166",
+          "date": "2026-06-11"
+        }
+      ],
+      "discussion": {
+        "title": "MarkItDown: Python tool for converting files and office documents to Markdown",
+        "url": "https://news.ycombinator.com/item?id=42410803",
+        "note": "Commenters found the code mostly thin glue over existing parsers, and one said older tools did the same job. Others said the converter was reasonable for text extraction and that images are better passed to models directly."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/microsoft/markitdown"
+        ]
+      ]
+    }
+  },
+  "vscode": {
+    "id": "vscode",
+    "name": "Visual Studio Code",
+    "cat": "Developer tools",
+    "summary": "Open-source code editor built on Electron, with an extension system, debugging and Git integration.",
+    "architecture": "A TypeScript application on Electron with a workbench, an extension host and language services; the repository also includes a Rust command-line component.",
+    "upstream": "https://code.visualstudio.com",
+    "github_repo": "microsoft/vscode",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage",
+        "url": "https://github.com/microsoft/vscode/pull/310226"
+      },
+      "submissions": [
+        {
+          "title": "Visual Studio Code is now open source",
+          "url": "https://news.ycombinator.com/item?id=10588264",
+          "date": "2015-11-18"
+        },
+        {
+          "title": "Visual Studio Code 1.0",
+          "url": "https://news.ycombinator.com/item?id=11498000",
+          "date": "2016-04-14"
+        },
+        {
+          "title": "Visual Studio Code 1.9",
+          "url": "https://news.ycombinator.com/item?id=13553000",
+          "date": "2017-02-02"
+        },
+        {
+          "title": "VS Code uses 13% CPU when idle due to blinking cursor rendering",
+          "url": "https://news.ycombinator.com/item?id=13940014",
+          "date": "2017-03-23"
+        },
+        {
+          "title": "Making bracket pair colorization faster",
+          "url": "https://news.ycombinator.com/item?id=28692470",
+          "date": "2021-09-29"
+        },
+        {
+          "title": "VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage",
+          "url": "https://news.ycombinator.com/item?id=47989883",
+          "date": "2026-05-02"
+        }
+      ],
+      "discussion": {
+        "title": "VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage",
+        "url": "https://news.ycombinator.com/item?id=47989883",
+        "note": "A maintainer apologised that the commit-attribution feature was turned on by default without enough validation. Commenters argued the review process let a visible change ship, and that consent collection and enforcement should be linked structurally."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/microsoft/vscode"
+        ]
+      ]
+    }
+  },
+  "oh-my-zsh": {
+    "id": "oh-my-zsh",
+    "name": "Oh My Zsh",
+    "cat": "Shells & utilities",
+    "summary": "Community framework for managing zsh configuration, with bundled plugins, themes and an updater.",
+    "architecture": "A set of zsh scripts with plugin and theme directories that load at shell start-up and are updated from git.",
+    "upstream": "https://ohmyz.sh",
+    "github_repo": "ohmyzsh/ohmyzsh",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Framework",
+      "mention": {
+        "title": "Oh My Zsh",
+        "url": "https://ohmyz.sh/"
+      },
+      "submissions": [
+        {
+          "title": "Oh My Zsh",
+          "url": "https://news.ycombinator.com/item?id=9566868",
+          "date": "2015-05-18"
+        },
+        {
+          "title": "Oh My ZSH",
+          "url": "https://news.ycombinator.com/item?id=19264779",
+          "date": "2019-02-27"
+        },
+        {
+          "title": "Oh My Zsh: an open source community-driven framework for managing Zsh configs",
+          "url": "https://news.ycombinator.com/item?id=22189064",
+          "date": "2020-01-30"
+        },
+        {
+          "title": "Oh My Zsh",
+          "url": "https://news.ycombinator.com/item?id=39100308",
+          "date": "2024-01-23"
+        },
+        {
+          "title": "Oh My Zsh now supports a configurable update cooldown",
+          "url": "https://news.ycombinator.com/item?id=49661972",
+          "date": "2026-09-11"
+        }
+      ],
+      "discussion": {
+        "title": "Oh My Zsh",
+        "url": "https://news.ycombinator.com/item?id=39100308",
+        "note": "Commenters traded start-up fixes, such as lazy-loading language version managers, which one said cut shell start from about 1.5 s to 35 ms. Others said the updater nagged or slowed new shells."
+      },
+      "tags": [
+        [
+          "Shell",
+          "https://github.com/ohmyzsh/ohmyzsh"
+        ]
+      ]
+    }
+  },
+  "ollama": {
+    "id": "ollama",
+    "name": "Ollama",
+    "cat": "AI & machine learning",
+    "summary": "Local model runner that downloads open-weight language models and serves them through a command-line tool and HTTP API.",
+    "architecture": "A Go server with a model store and HTTP API, backed by llama.cpp-style inference and, in preview on Apple Silicon, MLX.",
+    "upstream": "https://ollama.com",
+    "github_repo": "ollama/ollama",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Server",
+      "mention": {
+        "title": "Ollama is now powered by MLX on Apple Silicon in preview",
+        "url": "https://ollama.com/blog/mlx"
+      },
+      "submissions": [
+        {
+          "title": "Ollama now supports AMD graphics cards",
+          "url": "https://news.ycombinator.com/item?id=39718558",
+          "date": "2024-03-15"
+        },
+        {
+          "title": "Llama.cpp supports Vulkan. why doesn't Ollama?",
+          "url": "https://news.ycombinator.com/item?id=42886680",
+          "date": "2025-01-31"
+        },
+        {
+          "title": "Ollama's new app",
+          "url": "https://news.ycombinator.com/item?id=44739632",
+          "date": "2025-07-30"
+        },
+        {
+          "title": "Ollama Turbo",
+          "url": "https://news.ycombinator.com/item?id=44802414",
+          "date": "2025-08-05"
+        },
+        {
+          "title": "Ollama Web Search",
+          "url": "https://news.ycombinator.com/item?id=45377641",
+          "date": "2025-09-25"
+        },
+        {
+          "title": "Ollama is now powered by MLX on Apple Silicon in preview",
+          "url": "https://news.ycombinator.com/item?id=47582482",
+          "date": "2026-03-31"
+        }
+      ],
+      "discussion": {
+        "title": "Ollama is now powered by MLX on Apple Silicon in preview",
+        "url": "https://news.ycombinator.com/item?id=47582482",
+        "note": "Commenters compared MLX-based local runtimes and said KV-cache handling mattered most for agent workloads. One reported prompt-processing rates well below generation rates for the same models on a Mac."
+      },
+      "tags": [
+        [
+          "Go",
+          "https://github.com/ollama/ollama"
+        ]
+      ]
+    }
+  },
+  "flutter": {
+    "id": "flutter",
+    "name": "Flutter",
+    "cat": "Web frameworks",
+    "summary": "Google's UI toolkit for building apps from one Dart codebase across mobile, web and desktop.",
+    "architecture": "A Dart widget framework over a C++ rendering engine, with platform embedders for each target.",
+    "upstream": "https://flutter.dev",
+    "github_repo": "flutter/flutter",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Framework",
+      "mention": {
+        "title": "Flutter 3",
+        "url": "https://docs.flutter.dev/whats-new#may-11-2022-google-io-edition-flutter-3-release"
+      },
+      "submissions": [
+        {
+          "title": "Flutter desktop shells",
+          "url": "https://news.ycombinator.com/item?id=19747750",
+          "date": "2019-04-25"
+        },
+        {
+          "title": "Flutter 3",
+          "url": "https://news.ycombinator.com/item?id=31344863",
+          "date": "2022-05-11"
+        },
+        {
+          "title": "Why doesn't flutter.dev use flutter as their front end?",
+          "url": "https://news.ycombinator.com/item?id=33599601",
+          "date": "2022-11-14"
+        },
+        {
+          "title": "Android 12+: Changing wallpaper or dark theme breaks Flutter and Jetpack Apps",
+          "url": "https://news.ycombinator.com/item?id=39784555",
+          "date": "2024-03-21"
+        },
+        {
+          "title": "Flutter WASM is now stable",
+          "url": "https://news.ycombinator.com/item?id=40354503",
+          "date": "2024-05-14"
+        },
+        {
+          "title": "Flutter 3.47",
+          "url": "https://news.ycombinator.com/item?id=49280061",
+          "date": "2026-08-12"
+        }
+      ],
+      "discussion": {
+        "title": "Flutter 3",
+        "url": "https://news.ycombinator.com/item?id=31344863",
+        "note": "Commenters argued about maturity. One listed mobile gaps such as iOS-specific behaviour, while others reported productive use and doubted Flutter Web's performance on heavier sites."
+      },
+      "tags": [
+        [
+          "Dart",
+          "https://github.com/flutter/flutter"
+        ]
+      ]
+    }
+  },
+  "bootstrap": {
+    "id": "bootstrap",
+    "name": "Bootstrap",
+    "cat": "Web frameworks",
+    "summary": "HTML, CSS and JavaScript framework for responsive web layouts and components, built from Sass.",
+    "architecture": "Sass stylesheets compiled to CSS, plus JavaScript modules for components; version 5 removed the jQuery dependency.",
+    "upstream": "https://getbootstrap.com",
+    "github_repo": "twbs/bootstrap",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Library",
+      "mention": {
+        "title": "Bootstrap 5 will remove jQuery as a dependency",
+        "url": "https://github.com/twbs/bootstrap/pull/23586"
+      },
+      "submissions": [
+        {
+          "title": "Bootstrap 3 preview ",
+          "url": "https://news.ycombinator.com/item?id=5351632",
+          "date": "2013-03-10"
+        },
+        {
+          "title": "Bootstrap 4 alpha",
+          "url": "https://news.ycombinator.com/item?id=10086651",
+          "date": "2015-08-19"
+        },
+        {
+          "title": "Bootstrap 4 drops IE9 support and goes full flexbox",
+          "url": "https://news.ycombinator.com/item?id=13231709",
+          "date": "2016-12-21"
+        },
+        {
+          "title": "Bootstrap 5 will remove jQuery as a dependency",
+          "url": "https://news.ycombinator.com/item?id=19147466",
+          "date": "2019-02-12"
+        },
+        {
+          "title": "Bootstrap v5: drop Internet Explorer support",
+          "url": "https://news.ycombinator.com/item?id=22802003",
+          "date": "2020-04-07"
+        },
+        {
+          "title": "Bootstrap 5 alpha",
+          "url": "https://news.ycombinator.com/item?id=23543277",
+          "date": "2020-06-16"
+        }
+      ],
+      "discussion": {
+        "title": "Bootstrap 5 will remove jQuery as a dependency",
+        "url": "https://news.ycombinator.com/item?id=19147466",
+        "note": "Commenters described the change as a long rewrite that replaced jQuery calls with internal helpers and dropped Internet Explorer support. Others argued that native CSS now covers much of what Bootstrap provides."
+      },
+      "tags": [
+        [
+          "JavaScript",
+          "https://github.com/twbs/bootstrap"
+        ]
+      ]
+    }
+  },
+  "stable-diffusion-webui": {
+    "id": "stable-diffusion-webui",
+    "name": "Stable Diffusion web UI",
+    "cat": "AI & machine learning",
+    "summary": "Browser interface for running Stable Diffusion image generation on a local machine, with extensions.",
+    "architecture": "A Python application on PyTorch with a Gradio web front end, where features are added through extensions.",
+    "upstream": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "github_repo": "AUTOMATIC1111/stable-diffusion-webui",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "A Web UI for Stable Diffusion",
+        "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+      },
+      "submissions": [
+        {
+          "title": "A Web UI for Stable Diffusion",
+          "url": "https://news.ycombinator.com/item?id=32784181",
+          "date": "2022-09-09"
+        },
+        {
+          "title": "Examples of Stable Diffusion tools you can self-run",
+          "url": "https://news.ycombinator.com/item?id=34170618",
+          "date": "2022-12-29"
+        },
+        {
+          "title": "Automatic1111 is back on GitHub after removing Embedding Links",
+          "url": "https://news.ycombinator.com/item?id=34261986",
+          "date": "2023-01-05"
+        },
+        {
+          "title": "“Why was this repository temporarily suspended by GitHub?”",
+          "url": "https://news.ycombinator.com/item?id=34260192",
+          "date": "2023-01-05"
+        },
+        {
+          "title": "AUTOMATIC1111's Stable Diffusion was banned for sharing NSFW embeddings",
+          "url": "https://news.ycombinator.com/item?id=34262639",
+          "date": "2023-01-05"
+        },
+        {
+          "title": "Stable-diffusion-webui now licensed under AGPL 3.0",
+          "url": "https://news.ycombinator.com/item?id=34395508",
+          "date": "2023-01-16"
+        }
+      ],
+      "discussion": {
+        "title": "A Web UI for Stable Diffusion",
+        "url": "https://news.ycombinator.com/item?id=32784181",
+        "note": "Early comments shared prompt and upscaling tips and asked about hardware needs for training. One commenter said the install instructions assumed Windows, with the Linux path hard to find."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+        ]
+      ]
+    }
+  },
+  "dify": {
+    "id": "dify",
+    "name": "Dify",
+    "cat": "AI & machine learning",
+    "summary": "Open-source platform for building agentic workflows and RAG pipelines with a visual editor, model integrations and tools.",
+    "architecture": "A Python backend and a Next.js web console, where apps are built as visual workflow graphs that run against configurable model and tool providers.",
+    "upstream": "https://dify.ai",
+    "github_repo": "langgenius/dify",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Dify, a visual workflow to build/test LLM applications",
+        "url": "https://github.com/langgenius/dify"
+      },
+      "submissions": [
+        {
+          "title": "Show HN: Dify.ai – Open-source platform for LLMOps, define your AI-native apps",
+          "url": "https://news.ycombinator.com/item?id=36053688",
+          "date": "2023-05-24"
+        },
+        {
+          "title": "Interesting LLMOps Tools Dify.ai",
+          "url": "https://news.ycombinator.com/item?id=36675506",
+          "date": "2023-07-11"
+        },
+        {
+          "title": "Dify, a visual workflow to build/test LLM applications",
+          "url": "https://news.ycombinator.com/item?id=40121318",
+          "date": "2024-04-22"
+        },
+        {
+          "title": "Dify 1.0",
+          "url": "https://news.ycombinator.com/item?id=43218661",
+          "date": "2025-03-01"
+        },
+        {
+          "title": "Dify's Open Source License",
+          "url": "https://news.ycombinator.com/item?id=43482644",
+          "date": "2025-03-26"
+        },
+        {
+          "title": "I built a Steam plugin for Dify (now listed on the official plugin marketplace)",
+          "url": "https://news.ycombinator.com/item?id=44529080",
+          "date": "2025-07-11"
+        }
+      ],
+      "discussion": {
+        "title": "Dify, a visual workflow to build/test LLM applications",
+        "url": "https://news.ycombinator.com/item?id=40121318",
+        "note": "Commenters who tried the editor asked for richer variable types and for Jinja2-style templating in prompts. Other comments were off-topic or spam."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/langgenius/dify"
+        ]
+      ]
+    }
+  },
+  "open-webui": {
+    "id": "open-webui",
+    "name": "Open WebUI",
+    "cat": "AI & machine learning",
+    "summary": "Self-hosted web interface for chatting with Ollama and OpenAI-compatible model servers, with retrieval over documents.",
+    "architecture": "A Svelte single-page frontend served with a Python backend that proxies model APIs and stores chats, users and document collections.",
+    "upstream": "https://openwebui.com",
+    "github_repo": "open-webui/open-webui",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Open WebUI changed license from BSD-3 to Open WebUI license with CLA",
+        "url": "https://docs.openwebui.com/license/"
+      },
+      "submissions": [
+        {
+          "title": "Open WebUI: ChatGPT-Style WebUI for Ollama",
+          "url": "https://news.ycombinator.com/item?id=39415771",
+          "date": "2024-02-18"
+        },
+        {
+          "title": "Announcing the New Era of 'open-webui'",
+          "url": "https://news.ycombinator.com/item?id=39415763",
+          "date": "2024-02-18"
+        },
+        {
+          "title": "How to run 1.58bit DeepSeek R1 with Open WebUI",
+          "url": "https://news.ycombinator.com/item?id=42893411",
+          "date": "2025-01-31"
+        },
+        {
+          "title": "Open WebUI Website Temporarily Inaccessible",
+          "url": "https://news.ycombinator.com/item?id=43180599",
+          "date": "2025-02-26"
+        },
+        {
+          "title": "Open WebUI changed license from BSD-3 to Open WebUI license with CLA",
+          "url": "https://news.ycombinator.com/item?id=43901575",
+          "date": "2025-05-06"
+        },
+        {
+          "title": "Open WebUI License Change",
+          "url": "https://news.ycombinator.com/item?id=43901567",
+          "date": "2025-05-06"
+        }
+      ],
+      "discussion": {
+        "title": "Open WebUI changed license from BSD-3 to Open WebUI license with CLA",
+        "url": "https://news.ycombinator.com/item?id=43901575",
+        "note": "Commenters debated whether branding requirements in the new license separate the project from forks, and whether the contributor agreement could relicense existing contributions. Others discussed what makes an open-source project sustainable."
+      },
+      "tags": [
+        [
+          "Svelte",
+          "https://github.com/open-webui/open-webui"
+        ]
+      ]
+    }
+  },
+  "graphify": {
+    "id": "graphify",
+    "name": "Graphify",
+    "cat": "Developer tools",
+    "summary": "Builds a queryable knowledge graph from a codebase and its docs, schemas and configs, for use by coding assistants.",
+    "architecture": "A Python tool that extracts symbols with tree-sitter AST parsing, optionally adds LLM-derived semantic edges, clusters the graph and writes graph.json and reports.",
+    "upstream": "https://graphify.com",
+    "github_repo": "Graphify-Labs/graphify",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Tool",
+      "mention": {
+        "title": "Graphify crossed 100k+ stars and 5M+ downloads. Then 7k+ people signed up to the platform in two weeks",
+        "url": "https://github.com/Graphify-Labs/graphify"
+      },
+      "submissions": [
+        {
+          "title": "Graphify: Turn any codebase into a queryable knowledge graph",
+          "url": "https://news.ycombinator.com/item?id=48794162",
+          "date": "2026-07-05"
+        },
+        {
+          "title": "Show HN: Turn any folder of code, SQL schemas into a queryable knowledge graph",
+          "url": "https://news.ycombinator.com/item?id=48903692",
+          "date": "2026-07-14"
+        },
+        {
+          "title": "Graphify: Codebase Knowledge Graph",
+          "url": "https://news.ycombinator.com/item?id=49094378",
+          "date": "2026-07-29"
+        },
+        {
+          "title": "Graphify – Turn any codebase into a queryable knowledge graph",
+          "url": "https://news.ycombinator.com/item?id=49195383",
+          "date": "2026-08-06"
+        },
+        {
+          "title": "Graphify – Less token use for Claude Code",
+          "url": "https://news.ycombinator.com/item?id=49217306",
+          "date": "2026-08-07"
+        },
+        {
+          "title": "Graphify crossed 100k+ stars and 5M+ downloads. Then 7k+ people signed up to the platform in two weeks",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1vun6gf/",
+          "date": "2026-08-21"
+        }
+      ],
+      "discussion": {
+        "title": "Graphify crossed 100k+ stars and 5M+ downloads. Then 7k+ people signed up to the platform in two weeks",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1vun6gf/",
+        "note": "Several commenters questioned the token-reduction claims, reporting that graph queries cost more tokens or returned wrong answers in their own runs. Others questioned the star counts and the size of the project's community."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/Graphify-Labs/graphify"
+        ]
+      ]
+    }
+  },
+  "claude-code": {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "cat": "Developer tools",
+    "summary": "Terminal coding agent that reads a codebase, runs commands and edits files, and handles git workflows from natural-language prompts.",
+    "architecture": "A TypeScript command-line program that runs an agent loop against Claude models, with file, shell and git tools and extension points for hooks, plugins and MCP servers.",
+    "upstream": "https://code.claude.com/docs/en/overview",
+    "github_repo": "anthropics/claude-code",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Tool",
+      "mention": {
+        "title": "Issue: Claude Code is unusable for complex engineering tasks with Feb updates",
+        "url": "https://github.com/anthropics/claude-code/issues/42796"
+      },
+      "submissions": [
+        {
+          "title": "Claude says “You're absolutely right!” about everything",
+          "url": "https://news.ycombinator.com/item?id=44885398",
+          "date": "2025-08-13"
+        },
+        {
+          "title": "Issue: Claude Code is unusable for complex engineering tasks with Feb updates",
+          "url": "https://news.ycombinator.com/item?id=47660925",
+          "date": "2026-04-06"
+        },
+        {
+          "title": "Pro Max 5x quota exhausted in 1.5 hours despite moderate usage",
+          "url": "https://news.ycombinator.com/item?id=47739260",
+          "date": "2026-04-12"
+        },
+        {
+          "title": "Anthropic downgraded cache TTL on March 6th",
+          "url": "https://news.ycombinator.com/item?id=47736476",
+          "date": "2026-04-12"
+        },
+        {
+          "title": "HERMES.md in commit messages causes requests to route to extra usage billing",
+          "url": "https://news.ycombinator.com/item?id=47952722",
+          "date": "2026-04-29"
+        },
+        {
+          "title": "Claude Code sends your email address to websites",
+          "url": "https://news.ycombinator.com/item?id=50385272",
+          "date": "2026-11-05"
+        }
+      ],
+      "discussion": {
+        "title": "Issue: Claude Code is unusable for complex engineering tasks with Feb updates",
+        "url": "https://news.ycombinator.com/item?id=47660925",
+        "note": "Commenters described adding more CLAUDE.md guardrails to keep the agent on track, and one reported a model repeatedly reaching for a shortcut phrase before a fix. Others said narrow, tightly specified tasks worked well for them."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/anthropics/claude-code"
+        ]
+      ]
+    }
+  },
+  "scrcpy": {
+    "id": "scrcpy",
+    "name": "scrcpy",
+    "cat": "Graphics & devices",
+    "summary": "Command-line tool that mirrors and controls an Android device's screen over USB or TCP/IP, with audio and camera mirroring.",
+    "architecture": "A C client that uses SDL and FFmpeg, starts a server component on the device through adb, and exchanges video and input events with it over sockets.",
+    "upstream": "https://github.com/Genymobile/scrcpy",
+    "github_repo": "Genymobile/scrcpy",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Scrcpy: Display and control your Android devices connected over USB or TCP/IP",
+        "url": "https://github.com/Genymobile/scrcpy"
+      },
+      "submissions": [
+        {
+          "title": "Scrcpy: Display and control of Android devices connected on USB",
+          "url": "https://news.ycombinator.com/item?id=16958073",
+          "date": "2018-04-30"
+        },
+        {
+          "title": "Scrcpy v1.20",
+          "url": "https://news.ycombinator.com/item?id=29241243",
+          "date": "2021-11-16"
+        },
+        {
+          "title": "Scrcpy 2.0 mirrors Android devices with audio forwarding",
+          "url": "https://news.ycombinator.com/item?id=35151298",
+          "date": "2023-03-14"
+        },
+        {
+          "title": "Scrcpy: Display and control your Android devices connected over USB or TCP/IP",
+          "url": "https://news.ycombinator.com/item?id=35749366",
+          "date": "2023-04-29"
+        },
+        {
+          "title": "Scrcpy 2.2 adds Android camera mirroring",
+          "url": "https://news.ycombinator.com/item?id=38143818",
+          "date": "2023-11-04"
+        },
+        {
+          "title": "Scrcpy v4.0",
+          "url": "https://news.ycombinator.com/item?id=48114356",
+          "date": "2026-05-12"
+        }
+      ],
+      "discussion": {
+        "title": "Scrcpy: Display and control your Android devices connected over USB or TCP/IP",
+        "url": "https://news.ycombinator.com/item?id=35749366",
+        "note": "Commenters described using it to mirror phones to laptops and to stream from a headset to a computer. One asked whether a reverse mode, showing a desktop on the phone, existed."
+      },
+      "tags": [
+        [
+          "C",
+          "https://github.com/Genymobile/scrcpy"
+        ]
+      ]
+    }
+  },
+  "spec-kit": {
+    "id": "spec-kit",
+    "name": "Spec Kit",
+    "cat": "Developer tools",
+    "summary": "Toolkit that guides spec-driven development with AI coding agents, using templates and a command-line setup from spec to plan to tasks.",
+    "architecture": "A Python command-line tool that installs methodology templates and agent command prompts into a project for coding assistants to follow.",
+    "upstream": "https://github.github.com/spec-kit/",
+    "github_repo": "github/spec-kit",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Tool",
+      "mention": {
+        "title": "Toolkit to help you get started with Spec-Driven Development",
+        "url": "https://github.com/github/spec-kit"
+      },
+      "submissions": [
+        {
+          "title": "Spec-Driven Development Toolkit from GitHub",
+          "url": "https://news.ycombinator.com/item?id=45125190",
+          "date": "2025-09-04"
+        },
+        {
+          "title": "GitHub/spec-kit: Get started with Spec-Driven Development",
+          "url": "https://news.ycombinator.com/item?id=45154355",
+          "date": "2025-09-07"
+        },
+        {
+          "title": "Spec-kit, game-changing tool by GitHub for AI coding",
+          "url": "https://news.ycombinator.com/item?id=45167803",
+          "date": "2025-09-08"
+        },
+        {
+          "title": "GitHub Spec Kit",
+          "url": "https://news.ycombinator.com/item?id=45287105",
+          "date": "2025-09-18"
+        },
+        {
+          "title": "GitHub/spec-kit – Toolkit to help you get started with Spec-Driven Development",
+          "url": "https://news.ycombinator.com/item?id=45306765",
+          "date": "2025-09-19"
+        },
+        {
+          "title": "Toolkit to help you get started with Spec-Driven Development",
+          "url": "https://news.ycombinator.com/item?id=45798473",
+          "date": "2025-11-03"
+        }
+      ],
+      "discussion": {
+        "title": "Toolkit to help you get started with Spec-Driven Development",
+        "url": "https://news.ycombinator.com/item?id=45798473",
+        "note": "Commenters debated whether specifications can replace code as the source of truth, with one arguing that code must stay authoritative. Others asked for an install path that does not depend on the uv tool."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/github/spec-kit"
+        ]
+      ]
+    }
+  },
+  "comfyui": {
+    "id": "comfyui",
+    "name": "ComfyUI",
+    "cat": "AI & machine learning",
+    "summary": "Node-graph interface and backend for running diffusion image, video and audio models locally or through an API.",
+    "architecture": "A Python backend that executes workflow graphs of nodes on PyTorch models, exposed through a web frontend and an HTTP and WebSocket API.",
+    "upstream": "https://www.comfy.org/",
+    "github_repo": "Comfy-Org/ComfyUI",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "MiniMax H3 Day-0 Support in ComfyUI: Open Weights, Native Audio, and 2K Video",
+        "url": "https://blog.comfy.org/p/minimax-h3-day-0-support-in-comfyui"
+      },
+      "submissions": [
+        {
+          "title": "ComfyUI V1: a seamless desktop experience for ComfyUI",
+          "url": "https://news.ycombinator.com/item?id=41907136",
+          "date": "2024-10-21"
+        },
+        {
+          "title": "Running Mochi (SOTA video generation) in ComfyUI on one 4090 GPU",
+          "url": "https://news.ycombinator.com/item?id=42053017",
+          "date": "2024-11-05"
+        },
+        {
+          "title": "ComfyUI supports masking and scheduling of LoRA and model weights",
+          "url": "https://news.ycombinator.com/item?id=42345651",
+          "date": "2024-12-06"
+        },
+        {
+          "title": "Wan 2.2 in ComfyUI",
+          "url": "https://news.ycombinator.com/item?id=44710027",
+          "date": "2025-07-28"
+        },
+        {
+          "title": "MiniMax H3 Day-0 Support in ComfyUI: Open Weights, Native Audio, and 2K Video",
+          "url": "https://news.ycombinator.com/item?id=49155629",
+          "date": "2026-08-03"
+        },
+        {
+          "title": "ComfyUI launches OpenRouter for generative media",
+          "url": "https://news.ycombinator.com/item?id=49818285",
+          "date": "2026-09-23"
+        }
+      ],
+      "discussion": {
+        "title": "MiniMax H3 Day-0 Support in ComfyUI: Open Weights, Native Audio, and 2K Video",
+        "url": "https://news.ycombinator.com/item?id=49155629",
+        "note": "Commenters compared sample output quality and asked about hardware needs, with one reporting a render of several minutes for a short clip on a 16 GB consumer GPU."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/Comfy-Org/ComfyUI"
+        ]
+      ]
+    }
+  },
+  "langchain": {
+    "id": "langchain",
+    "name": "LangChain",
+    "cat": "AI & machine learning",
+    "summary": "Python framework of components and chains for building LLM applications, including agents, retrieval and tool integrations.",
+    "architecture": "Python packages defining model, tool and retriever abstractions that compose into chains and agents, with a graph-based agent runtime built on LangGraph.",
+    "upstream": "https://docs.langchain.com/langchain/",
+    "github_repo": "langchain-ai/langchain",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Library",
+      "mention": {
+        "title": "New: LangChain templates – fastest way to build a production-ready LLM app",
+        "url": "https://github.com/langchain-ai/langchain/tree/master/templates"
+      },
+      "submissions": [
+        {
+          "title": "ReAct – Implemented in Ruby (wink) – English is the new programming language",
+          "url": "https://news.ycombinator.com/item?id=37556307",
+          "date": "2023-09-18"
+        },
+        {
+          "title": "New: LangChain templates – fastest way to build a production-ready LLM app",
+          "url": "https://news.ycombinator.com/item?id=38096958",
+          "date": "2023-11-01"
+        },
+        {
+          "title": "Computation resources that help you build AI applications with LLM",
+          "url": "https://news.ycombinator.com/item?id=38110238",
+          "date": "2023-11-02"
+        },
+        {
+          "title": "Use WASM as a cross-platform LLM backend for LangChain: Any LLMs on any device",
+          "url": "https://news.ycombinator.com/item?id=38863856",
+          "date": "2024-01-04"
+        },
+        {
+          "title": "LangChain DevContainer",
+          "url": "https://news.ycombinator.com/item?id=50677445",
+          "date": "2026-11-28"
+        }
+      ],
+      "discussion": {
+        "title": "New: LangChain templates – fastest way to build a production-ready LLM app",
+        "url": "https://news.ycombinator.com/item?id=38096958",
+        "note": "Commenters argued that mixing prompts, code and dependencies in templates slows iteration and adds technical debt. Others said the tutorials were a useful introduction to retrieval and summarization patterns."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/langchain-ai/langchain"
+        ]
+      ]
+    }
+  },
+  "nextjs": {
+    "id": "nextjs",
+    "name": "Next.js",
+    "cat": "Web frameworks",
+    "summary": "React framework for web applications with server rendering, static generation, routing, data fetching and bundling.",
+    "architecture": "A JavaScript and TypeScript framework on top of React, with Rust crates under crates/ for compilation and build work such as SWC-based transforms and native bindings.",
+    "upstream": "https://nextjs.org",
+    "github_repo": "vercel/next.js",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Framework",
+      "mention": {
+        "title": "RCE Vulnerability in React and Next.js",
+        "url": "https://github.com/vercel/next.js/security/advisories/GHSA-9qr9-h5gf-34mp"
+      },
+      "submissions": [
+        {
+          "title": "Next.js 9.4 – Fast Refresh, Incremental Static Regeneration",
+          "url": "https://news.ycombinator.com/item?id=23143437",
+          "date": "2020-05-11"
+        },
+        {
+          "title": "Next.js 10",
+          "url": "https://news.ycombinator.com/item?id=24908729",
+          "date": "2020-10-27"
+        },
+        {
+          "title": "Next.js 12",
+          "url": "https://news.ycombinator.com/item?id=29001721",
+          "date": "2021-10-26"
+        },
+        {
+          "title": "Next.js 14",
+          "url": "https://news.ycombinator.com/item?id=38028480",
+          "date": "2023-10-26"
+        },
+        {
+          "title": "Next.js version 15.2.3 has been released to address a security vulnerability",
+          "url": "https://news.ycombinator.com/item?id=43448723",
+          "date": "2025-03-22"
+        },
+        {
+          "title": "RCE Vulnerability in React and Next.js",
+          "url": "https://news.ycombinator.com/item?id=46136026",
+          "date": "2025-12-03"
+        }
+      ],
+      "discussion": {
+        "title": "RCE Vulnerability in React and Next.js",
+        "url": "https://news.ycombinator.com/item?id=46136026",
+        "note": "Commenters discussed how React Server Components tie frontend calls to server functions and widen the attack surface. Some questioned the severity score and linked the vendor advisory."
+      },
+      "tags": [
+        [
+          "JavaScript",
+          "https://github.com/vercel/next.js"
+        ]
+      ]
+    }
+  },
+  "gstack": {
+    "id": "gstack",
+    "name": "gstack",
+    "cat": "Developer tools",
+    "summary": "Set of agent skills and helper tools for Claude Code covering review, QA, a destructive-command guard and PR evidence.",
+    "architecture": "Markdown skill definitions that Claude Code loads, backed by TypeScript helper programs such as a headless browser daemon, a CLI and hook scripts.",
+    "upstream": "https://github.com/garrytan/gstack",
+    "github_repo": "garrytan/gstack",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Plugin",
+      "mention": {
+        "title": "Garry Tan's Claude Code Setup",
+        "url": "https://github.com/garrytan/gstack/tree/main"
+      },
+      "submissions": [
+        {
+          "title": "gstack – Garry Tan's Claude Code Setup",
+          "url": "https://news.ycombinator.com/item?id=47355173",
+          "date": "2026-03-12"
+        },
+        {
+          "title": "Garry Tan's Claude Code Setup",
+          "url": "https://news.ycombinator.com/item?id=47418576",
+          "date": "2026-03-17"
+        },
+        {
+          "title": "Garry Tan's exact Claude Code setup",
+          "url": "https://news.ycombinator.com/item?id=47424580",
+          "date": "2026-03-18"
+        },
+        {
+          "title": "Translate Garry Tan's LinkedIn-speak to plain English",
+          "url": "https://news.ycombinator.com/item?id=47436453",
+          "date": "2026-03-19"
+        },
+        {
+          "title": "Garrytan/gstack: Use Garry Tan's exact Claude Code setup: 15 opinionated tools",
+          "url": "https://news.ycombinator.com/item?id=47484489",
+          "date": "2026-03-23"
+        },
+        {
+          "title": "On the LOC Controversy",
+          "url": "https://news.ycombinator.com/item?id=47920436",
+          "date": "2026-04-27"
+        }
+      ],
+      "discussion": {
+        "title": "Garry Tan's Claude Code Setup",
+        "url": "https://news.ycombinator.com/item?id=47418576",
+        "note": "Commenters were skeptical of the productivity figures in the write-up and several treated the project as a collection of prompts rather than a tool. Others joked about the setup."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/garrytan/gstack"
+        ]
+      ]
+    }
+  },
+  "youtube-dl": {
+    "id": "youtube-dl",
+    "name": "youtube-dl",
+    "cat": "Applications",
+    "summary": "Command-line program that downloads videos and audio from YouTube and many other video sites.",
+    "architecture": "A Python program with per-site extractors that parse page data, choose stream formats and write files, driven by command-line options.",
+    "upstream": "http://ytdl-org.github.io/youtube-dl/",
+    "github_repo": "ytdl-org/youtube-dl",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "YouTube-dl can no longer download age-restricted videos",
+        "url": "https://github.com/ytdl-org/youtube-dl/issues/28578"
+      },
+      "submissions": [
+        {
+          "title": "Command-line program to download videos from YouTube.com and other video sites",
+          "url": "https://news.ycombinator.com/item?id=22507473",
+          "date": "2020-03-06"
+        },
+        {
+          "title": "YouTube-dl can no longer download age-restricted videos",
+          "url": "https://news.ycombinator.com/item?id=27353917",
+          "date": "2021-06-01"
+        },
+        {
+          "title": "YouTube throttling download through yt-dl",
+          "url": "https://news.ycombinator.com/item?id=29076511",
+          "date": "2021-11-02"
+        },
+        {
+          "title": "YouTube-dl's first release since June 2021",
+          "url": "https://news.ycombinator.com/item?id=29590501",
+          "date": "2021-12-17"
+        },
+        {
+          "title": "Move myself to inactive",
+          "url": "https://news.ycombinator.com/item?id=29610498",
+          "date": "2021-12-19"
+        },
+        {
+          "title": "YouTube-dl is under new management, will be happy to see new PRs",
+          "url": "https://news.ycombinator.com/item?id=30129636",
+          "date": "2022-01-29"
+        }
+      ],
+      "discussion": {
+        "title": "YouTube-dl can no longer download age-restricted videos",
+        "url": "https://news.ycombinator.com/item?id=27353917",
+        "note": "Commenters argued over whether the change blocks downloads or only anonymous ones, noting that a logged-in session cookie still worked. Others said the embed-URL workaround had been patched."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/ytdl-org/youtube-dl"
+        ]
+      ]
+    }
+  },
+  "llama-cpp": {
+    "id": "llama-cpp",
+    "name": "llama.cpp",
+    "cat": "AI & machine learning",
+    "summary": "C and C++ library and command-line tools for running large language models locally, including a server with an OpenAI-compatible API.",
+    "architecture": "A C and C++ core built on the ggml tensor library that loads GGUF model files and runs CPU and GPU backends, with CLI and HTTP server front ends.",
+    "upstream": "https://github.com/ggml-org/llama.cpp",
+    "github_repo": "ggml-org/llama.cpp",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Library",
+      "mention": {
+        "title": "Ggml.ai joins Hugging Face to ensure the long-term progress of Local AI",
+        "url": "https://github.com/ggml-org/llama.cpp/discussions/19759"
+      },
+      "submissions": [
+        {
+          "title": "Vision Now Available in Llama.cpp",
+          "url": "https://news.ycombinator.com/item?id=43943047",
+          "date": "2025-05-10"
+        },
+        {
+          "title": "Mistral Integration Improved in Llama.cpp",
+          "url": "https://news.ycombinator.com/item?id=44862583",
+          "date": "2025-08-11"
+        },
+        {
+          "title": "Yet another reminder why you should not use Ollama",
+          "url": "https://news.ycombinator.com/item?id=46895014",
+          "date": "2026-02-05"
+        },
+        {
+          "title": "Ggml.ai joins Hugging Face to ensure the long-term progress of Local AI",
+          "url": "https://news.ycombinator.com/item?id=47088037",
+          "date": "2026-02-20"
+        },
+        {
+          "title": "LLama.cpp Got Screwd",
+          "url": "https://news.ycombinator.com/item?id=48844268",
+          "date": "2026-07-09"
+        },
+        {
+          "title": "llama.cpp",
+          "url": "https://news.ycombinator.com/item?id=49267928",
+          "date": "2026-08-12"
+        }
+      ],
+      "discussion": {
+        "title": "Ggml.ai joins Hugging Face to ensure the long-term progress of Local AI",
+        "url": "https://news.ycombinator.com/item?id=47088037",
+        "note": "Commenters welcomed the move for the project's long-term stability and discussed whether openness and funding would hold. Some compared it with other popular open tools that were taken in by companies."
+      },
+      "tags": [
+        [
+          "C++",
+          "https://github.com/ggml-org/llama.cpp"
+        ]
+      ]
+    }
+  },
+  "shadcn-ui": {
+    "id": "shadcn-ui",
+    "name": "shadcn/ui",
+    "cat": "Web frameworks",
+    "summary": "Copy-paste React component library and CLI for accessible UI components styled with Tailwind CSS.",
+    "architecture": "TypeScript React components built on headless primitives (Radix or Base UI) and styled with Tailwind; a command-line tool copies component source into the user's project.",
+    "upstream": "https://ui.shadcn.com",
+    "github_repo": "shadcn-ui/ui",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Library",
+      "mention": {
+        "title": "Shadcn/UI now defaults to Base UI instead of Radix",
+        "url": "https://ui.shadcn.com/docs/changelog"
+      },
+      "submissions": [
+        {
+          "title": "Shadcn/UI DataTable Component",
+          "url": "https://news.ycombinator.com/item?id=35888809",
+          "date": "2023-05-10"
+        },
+        {
+          "title": "Shadcn UI is gonna blow your mind",
+          "url": "https://news.ycombinator.com/item?id=37040540",
+          "date": "2023-08-07"
+        },
+        {
+          "title": "Shadcn: Components that you can copy-paste into your apps",
+          "url": "https://news.ycombinator.com/item?id=38977532",
+          "date": "2024-01-13"
+        },
+        {
+          "title": "Anonymous account gets 100k stars on GitHub",
+          "url": "https://news.ycombinator.com/item?id=45955286",
+          "date": "2025-11-17"
+        },
+        {
+          "title": "Shadcn/UI: A set of beautifully designed components that you can customize",
+          "url": "https://news.ycombinator.com/item?id=47984512",
+          "date": "2026-05-02"
+        },
+        {
+          "title": "Shadcn/UI now defaults to Base UI instead of Radix",
+          "url": "https://news.ycombinator.com/item?id=48791328",
+          "date": "2026-07-05"
+        }
+      ],
+      "discussion": {
+        "title": "Shadcn/UI now defaults to Base UI instead of Radix",
+        "url": "https://news.ycombinator.com/item?id=48791328",
+        "note": "Commenters discussed the switch from Radix to Base UI, the use of LLM-driven migrations in place of codemods, and whether copied source or a conventional dependency is better for long-lived apps."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/shadcn-ui/ui"
+        ]
+      ]
+    }
+  },
+  "react-native": {
+    "id": "react-native",
+    "name": "React Native",
+    "cat": "Developer tools",
+    "summary": "Framework for building iOS and Android apps with React, rendering to native platform views.",
+    "architecture": "A JavaScript runtime driving a C++ core that maps React components to native views on each platform, using JSI and Fabric in the New Architecture.",
+    "upstream": "https://reactnative.dev",
+    "github_repo": "react/react-native",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Framework",
+      "mention": {
+        "title": "New Architecture is here",
+        "url": "https://reactnative.dev/blog/2024/10/23/the-new-architecture-is-here"
+      },
+      "submissions": [
+        {
+          "title": "Show HN: ReactNative Website Upgrade (dark mode, SPA...)",
+          "url": "https://news.ycombinator.com/item?id=24939979",
+          "date": "2020-10-30"
+        },
+        {
+          "title": "React Native in H2 2021",
+          "url": "https://news.ycombinator.com/item?id=28241096",
+          "date": "2021-08-20"
+        },
+        {
+          "title": "React Native 0.69",
+          "url": "https://news.ycombinator.com/item?id=31845423",
+          "date": "2022-06-23"
+        },
+        {
+          "title": "React Native 0.72 – Symlink Support, Better Errors, and more",
+          "url": "https://news.ycombinator.com/item?id=36446840",
+          "date": "2023-06-23"
+        },
+        {
+          "title": "React Native team says \"Use Expo\"",
+          "url": "https://news.ycombinator.com/item?id=40822517",
+          "date": "2024-06-28"
+        },
+        {
+          "title": "New Architecture is here",
+          "url": "https://news.ycombinator.com/item?id=41937591",
+          "date": "2024-10-24"
+        }
+      ],
+      "discussion": {
+        "title": "New Architecture is here",
+        "url": "https://news.ycombinator.com/item?id=41937591",
+        "note": "Commenters asked whether React Native can be used without the Expo ecosystem, and some reported slow Android performance and polyfill needs. One suggested native-first toolkits as simpler."
+      },
+      "tags": [
+        [
+          "C++",
+          "https://github.com/react/react-native"
+        ]
+      ]
+    }
+  },
+  "pi": {
+    "id": "pi",
+    "name": "pi",
+    "cat": "AI & machine learning",
+    "summary": "TypeScript toolkit with a unified LLM API, an agent loop, a terminal UI and a coding-agent command-line program.",
+    "architecture": "A TypeScript monorepo of packages: a provider-agnostic LLM client, an agent runtime that runs tool calls in a loop, a TUI library and a coding-agent CLI built on them.",
+    "upstream": "https://github.com/earendil-works/pi",
+    "github_repo": "earendil-works/pi",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Tool",
+      "mention": {
+        "title": "Pi coding agent: config folder is out of place on Linux",
+        "url": "https://github.com/earendil-works/pi/issues/534"
+      },
+      "submissions": [
+        {
+          "title": "Pi's AgentHarness: From an In-Process Loop to a Durable Runtime",
+          "url": "https://news.ycombinator.com/item?id=49255681",
+          "date": "2026-08-11"
+        },
+        {
+          "title": "Pi coding agent: config folder is out of place on Linux",
+          "url": "https://news.ycombinator.com/item?id=49328206",
+          "date": "2026-08-17"
+        },
+        {
+          "title": "Pi v1.0.0",
+          "url": "https://news.ycombinator.com/item?id=49927682",
+          "date": "2026-10-01"
+        },
+        {
+          "title": "Chord, distributed objects and hot reload for pi-durable",
+          "url": "https://news.ycombinator.com/item?id=50241468",
+          "date": "2026-10-26"
+        },
+        {
+          "title": "Pi: Virtual Models",
+          "url": "https://news.ycombinator.com/item?id=50447937",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "Google adding official Google AI plan support to Pi coding agent",
+          "url": "https://news.ycombinator.com/item?id=50675069",
+          "date": "2026-11-28"
+        }
+      ],
+      "discussion": {
+        "title": "Pi coding agent: config folder is out of place on Linux",
+        "url": "https://news.ycombinator.com/item?id=49328206",
+        "note": "Commenters split: one said the config location was a reason to prefer other agents, while others said it was minor and configurable."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/earendil-works/pi"
+        ]
+      ]
+    }
+  },
+  "tradingagents": {
+    "id": "tradingagents",
+    "name": "TradingAgents",
+    "cat": "AI & machine learning",
+    "summary": "Framework that runs LLM agent roles, such as analysts, researchers and a trader, to produce financial research and trading decisions.",
+    "architecture": "A multi-agent workflow in which specialized LLM agents produce reports, debate and pass decisions along, with a command-line front end and data-tool integrations.",
+    "upstream": "https://tauric.ai",
+    "github_repo": "TauricResearch/TradingAgents",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Framework",
+      "mention": {
+        "title": "Multi-Agents LLM Financial Trading Framework",
+        "url": "https://github.com/TauricResearch/TradingAgents"
+      },
+      "submissions": [
+        {
+          "title": "CLI-based multi-agent trading system using LLMs",
+          "url": "https://news.ycombinator.com/item?id=45189763",
+          "date": "2025-09-09"
+        },
+        {
+          "title": "Trading Agents – Multi-Agent LLM Financial Trading Network",
+          "url": "https://news.ycombinator.com/item?id=47954608",
+          "date": "2026-04-29"
+        },
+        {
+          "title": "Multi-Agents LLM Financial Trading Framework",
+          "url": "https://news.ycombinator.com/item?id=49605822",
+          "date": "2026-09-08"
+        }
+      ],
+      "discussion": {
+        "title": "Multi-Agents LLM Financial Trading Framework",
+        "url": "https://news.ycombinator.com/item?id=49605822",
+        "note": "Commenters questioned whether several agents add value over one well-harnessed agent and asked who the intended users are. One commenter with industry experience doubted that the approach matches how trading teams work."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/TauricResearch/TradingAgents"
+        ]
+      ]
+    }
+  },
+  "caveman": {
+    "id": "caveman",
+    "name": "Caveman",
+    "cat": "Developer tools",
+    "summary": "Skill and local proxy for coding agents that makes answers terser and shrinks tool output while keeping originals recoverable.",
+    "architecture": "Markdown skill files that instruct the agent, plus a Go proxy and hook scripts that shorten command output and store originals for recovery.",
+    "upstream": "https://docs.caveman.so/caveman",
+    "github_repo": "JuliusBrussee/caveman",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Plugin",
+      "mention": {
+        "title": "Caveman: Why use many token when few token do trick",
+        "url": "https://github.com/JuliusBrussee/caveman"
+      },
+      "submissions": [
+        {
+          "title": "Caveman: Why use many token when few token do trick",
+          "url": "https://news.ycombinator.com/item?id=47647455",
+          "date": "2026-04-05"
+        },
+        {
+          "title": "Caveman – why use many token when few do trick",
+          "url": "https://news.ycombinator.com/item?id=47794436",
+          "date": "2026-04-16"
+        },
+        {
+          "title": "Respond terse like smart caveman. All technical substance stay. Only fluff die",
+          "url": "https://news.ycombinator.com/item?id=49646387",
+          "date": "2026-09-10"
+        }
+      ],
+      "discussion": {
+        "title": "Caveman: Why use many token when few token do trick",
+        "url": "https://news.ycombinator.com/item?id=47647455",
+        "note": "Commenters debated whether terse output hurts model quality, since intermediate tokens carry reasoning. Others raised concerns about the effect of terse writing on human language habits."
+      },
+      "tags": [
+        [
+          "Go",
+          "https://github.com/JuliusBrussee/caveman"
+        ]
+      ]
+    }
+  },
+  "electron": {
+    "id": "electron",
+    "name": "Electron",
+    "cat": "Developer tools",
+    "summary": "Framework that packages web technologies with Chromium and Node.js to build cross-platform desktop applications.",
+    "architecture": "A C++ shell embedding Chromium and Node.js, exposing main-process and renderer APIs to JavaScript and packaging apps into per-platform bundles.",
+    "upstream": "https://electronjs.org",
+    "github_repo": "electron/electron",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Framework",
+      "mention": {
+        "title": "Electron 4.0.0",
+        "url": "https://electronjs.org/blog/electron-4-0"
+      },
+      "submissions": [
+        {
+          "title": "Electron 2.0.0 beta",
+          "url": "https://news.ycombinator.com/item?id=16435688",
+          "date": "2018-02-22"
+        },
+        {
+          "title": "Electron 4.0.0",
+          "url": "https://news.ycombinator.com/item?id=18733837",
+          "date": "2018-12-21"
+        },
+        {
+          "title": "Electron 6.0",
+          "url": "https://news.ycombinator.com/item?id=20572589",
+          "date": "2019-07-31"
+        },
+        {
+          "title": "Electron 7.0",
+          "url": "https://news.ycombinator.com/item?id=21346589",
+          "date": "2019-10-24"
+        },
+        {
+          "title": "Electron 11.0 released with support for Apple Silicon",
+          "url": "https://news.ycombinator.com/item?id=25157495",
+          "date": "2020-11-20"
+        },
+        {
+          "title": "Electron-based apps cause system-wide lag on macOS 26 Tahoe",
+          "url": "https://news.ycombinator.com/item?id=45376977",
+          "date": "2025-09-25"
+        }
+      ],
+      "discussion": {
+        "title": "Electron 4.0.0",
+        "url": "https://news.ycombinator.com/item?id=18733837",
+        "note": "Commenters asked whether resource use would improve over time, and one wished for a variant built on Firefox's engine. Another wanted a lighter launcher that opens apps in the user's default browser."
+      },
+      "tags": [
+        [
+          "C++",
+          "https://github.com/electron/electron"
+        ]
+      ]
+    }
+  },
+  "browser-use": {
+    "id": "browser-use",
+    "name": "Browser Use",
+    "cat": "AI & machine learning",
+    "summary": "Python library and hosted service that lets AI agents drive web browsers, including stealth browsers for sites that block bots.",
+    "architecture": "A Python agent layer that runs browser sessions on cloud VMs (Firecracker inside EC2, per its linked post) with persisted profiles.",
+    "upstream": "https://browser-use.com",
+    "github_repo": "browser-use/browser-use",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Library",
+      "mention": {
+        "title": "How we run Firecracker VMs inside EC2 and start browsers in less than 1s",
+        "url": "https://browser-use.com/posts/firecracker-browser-infra"
+      },
+      "submissions": [
+        {
+          "title": "Launch HN: Browser Use (YC W25) – open-source web agents",
+          "url": "https://news.ycombinator.com/item?id=43173378",
+          "date": "2025-02-25"
+        },
+        {
+          "title": "Closer to the Metal: Leaving Playwright for CDP",
+          "url": "https://news.ycombinator.com/item?id=44962869",
+          "date": "2025-08-20"
+        },
+        {
+          "title": "Browser Agent Benchmark: Comparing LLM models for web automation",
+          "url": "https://news.ycombinator.com/item?id=46837660",
+          "date": "2026-01-31"
+        },
+        {
+          "title": "Building secure, scalable agent sandbox infrastructure",
+          "url": "https://news.ycombinator.com/item?id=47181316",
+          "date": "2026-02-27"
+        },
+        {
+          "title": "Prove you are a robot: CAPTCHAs for agents",
+          "url": "https://news.ycombinator.com/item?id=47781950",
+          "date": "2026-04-15"
+        },
+        {
+          "title": "How we run Firecracker VMs inside EC2 and start browsers in less than 1s",
+          "url": "https://news.ycombinator.com/item?id=48556561",
+          "date": "2026-06-16"
+        }
+      ],
+      "discussion": {
+        "title": "How we run Firecracker VMs inside EC2 and start browsers in less than 1s",
+        "url": "https://news.ycombinator.com/item?id=48556561",
+        "note": "Commenters asked why large cloud providers have not offered an equivalent browser service; one reply pointed to residential IP pools that sites accept. Another asked how logged-in sessions persist, and the answer was saved profiles with cookies and storage."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/browser-use/browser-use"
+        ]
+      ]
+    }
+  },
+  "sherlock": {
+    "id": "sherlock",
+    "name": "Sherlock",
+    "cat": "Security & identity",
+    "summary": "Command-line tool that searches for a username across hundreds of social networks and reports where it appears.",
+    "architecture": "A Python command-line program with a catalog of site-specific checks that query each network and report matches.",
+    "upstream": "https://sherlockproject.xyz",
+    "github_repo": "sherlock-project/sherlock",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Tool",
+      "mention": {
+        "title": "Sherlock: Hunt down social media accounts by username across 400 social networks",
+        "url": "https://sherlockproject.xyz/"
+      },
+      "submissions": [
+        {
+          "title": "Sherlock-project/sherlock: Find usernames across social networks",
+          "url": "https://news.ycombinator.com/item?id=20458280",
+          "date": "2019-07-17"
+        },
+        {
+          "title": "Sherlock: Find usernames across social networks",
+          "url": "https://news.ycombinator.com/item?id=21671843",
+          "date": "2019-11-30"
+        },
+        {
+          "title": "Sherlock: Hunt down social media accounts by username across social networks",
+          "url": "https://news.ycombinator.com/item?id=33728056",
+          "date": "2022-11-24"
+        },
+        {
+          "title": "Sherlock: Hunt down social media accounts by username across 400 social networks",
+          "url": "https://news.ycombinator.com/item?id=42509809",
+          "date": "2024-12-25"
+        }
+      ],
+      "discussion": {
+        "title": "Sherlock: Hunt down social media accounts by username across 400 social networks",
+        "url": "https://news.ycombinator.com/item?id=42509809",
+        "note": "Commenters split between open-source intelligence uses and the risk that the tool helps impersonation, with one reply saying LLMs make such impersonation easier to automate."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/sherlock-project/sherlock"
+        ]
+      ]
+    }
+  },
+  "godot": {
+    "id": "godot",
+    "name": "Godot Engine",
+    "cat": "Games",
+    "summary": "Cross-platform 2D and 3D game engine with a scene editor, scripting language and export to many platforms.",
+    "architecture": "A C++ engine core with a bundled editor, a built-in scripting language and a scene tree that the editor and runtime share.",
+    "upstream": "https://godotengine.org",
+    "github_repo": "godotengine/godot",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Godot maintainer removes controversial satirical piece from documentation",
+        "url": "https://github.com/godotengine/godot-docs/commit/b872229427dddb9b749f46af597e85e25cf2955a"
+      },
+      "submissions": [
+        {
+          "title": "Godot Engine – A decade in retrospective and future",
+          "url": "https://news.ycombinator.com/item?id=21928831",
+          "date": "2020-01-01"
+        },
+        {
+          "title": "Why isn't Godot an ECS-based game engine?",
+          "url": "https://news.ycombinator.com/item?id=26284158",
+          "date": "2021-02-27"
+        },
+        {
+          "title": "Godot maintainer removes controversial satirical piece from documentation",
+          "url": "https://news.ycombinator.com/item?id=26336076",
+          "date": "2021-03-03"
+        },
+        {
+          "title": "Godot for AA/AAA game development – What's missing?",
+          "url": "https://news.ycombinator.com/item?id=34401530",
+          "date": "2023-01-16"
+        },
+        {
+          "title": "Godot 4.1",
+          "url": "https://news.ycombinator.com/item?id=36614114",
+          "date": "2023-07-06"
+        },
+        {
+          "title": "Native visionOS platform support",
+          "url": "https://news.ycombinator.com/item?id=43768421",
+          "date": "2025-04-23"
+        }
+      ],
+      "discussion": {
+        "title": "Godot maintainer removes controversial satirical piece from documentation",
+        "url": "https://news.ycombinator.com/item?id=26336076",
+        "note": "Some commenters agreed that documentation should stay plain, since jokes add confusion; others called the playful introduction a harmless tradition and objected to removing it."
+      },
+      "tags": [
+        [
+          "C++",
+          "https://github.com/godotengine/godot"
+        ]
+      ]
+    }
+  },
+  "three.js": {
+    "id": "three.js",
+    "name": "three.js",
+    "cat": "Graphics & media",
+    "summary": "JavaScript library for building 3D scenes in the browser, with WebGL and WebGPU renderers and an example gallery.",
+    "architecture": "A JavaScript scene graph and renderer layer that draws to WebGL or WebGPU, with add-on modules for loaders and effects.",
+    "upstream": "https://threejs.org/",
+    "github_repo": "mrdoob/three.js",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Library",
+      "mention": {
+        "title": "Three.js editor",
+        "url": "https://threejs.org/editor/"
+      },
+      "submissions": [
+        {
+          "title": "Three.js: JavaScript 3D engine for canvas, svg, and WebGL",
+          "url": "https://news.ycombinator.com/item?id=1709249",
+          "date": "2010-09-20"
+        },
+        {
+          "title": "Three.js – JavaScript 3D library",
+          "url": "https://news.ycombinator.com/item?id=9333697",
+          "date": "2015-04-07"
+        },
+        {
+          "title": "PR converts the Three.js codebase to ES2015 modules",
+          "url": "https://news.ycombinator.com/item?id=12149048",
+          "date": "2016-07-23"
+        },
+        {
+          "title": "Three.js editor",
+          "url": "https://news.ycombinator.com/item?id=13299479",
+          "date": "2017-01-02"
+        },
+        {
+          "title": "Three.js Shading Language",
+          "url": "https://news.ycombinator.com/item?id=40510468",
+          "date": "2024-05-29"
+        },
+        {
+          "title": "SpacetimeDB ThreeJS Support",
+          "url": "https://news.ycombinator.com/item?id=47157265",
+          "date": "2026-02-25"
+        }
+      ],
+      "discussion": {
+        "title": "Three.js editor",
+        "url": "https://news.ycombinator.com/item?id=13299479",
+        "note": "Commenters praised the browser editor and its keyboard conventions, and one said PlayCanvas remains the stronger choice for a full web-based editor."
+      },
+      "tags": [
+        [
+          "JavaScript",
+          "https://github.com/mrdoob/three.js"
+        ]
+      ]
+    }
+  },
+  "supabase": {
+    "id": "supabase",
+    "name": "Supabase",
+    "cat": "Databases & indexing",
+    "summary": "Postgres development platform that bundles a hosted database with authentication, storage and APIs.",
+    "architecture": "A set of open-source services around PostgreSQL, including its REST and auth layers, run as a self-hosted or hosted stack.",
+    "upstream": "https://supabase.com",
+    "github_repo": "supabase/supabase",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Server",
+      "mention": {
+        "title": "Should I open source my company? (2022)",
+        "url": "https://supabase.com/blog/should-i-open-source-my-company"
+      },
+      "submissions": [
+        {
+          "title": "Supabase – Realtime: Multiplayer Edition",
+          "url": "https://news.ycombinator.com/item?id=32510405",
+          "date": "2022-08-18"
+        },
+        {
+          "title": "Postgres WASM",
+          "url": "https://news.ycombinator.com/item?id=33067962",
+          "date": "2022-10-03"
+        },
+        {
+          "title": "Choosing a Postgres primary key",
+          "url": "https://news.ycombinator.com/item?id=34451344",
+          "date": "2023-01-20"
+        },
+        {
+          "title": "Should I open source my company? (2022)",
+          "url": "https://news.ycombinator.com/item?id=39087837",
+          "date": "2024-01-22"
+        },
+        {
+          "title": "Supabase Storage now supports the S3 protocol",
+          "url": "https://news.ycombinator.com/item?id=40083807",
+          "date": "2024-04-19"
+        },
+        {
+          "title": "OrioleDB Patent: now freely available to the Postgres community",
+          "url": "https://news.ycombinator.com/item?id=45196173",
+          "date": "2025-09-10"
+        }
+      ],
+      "discussion": {
+        "title": "Should I open source my company? (2022)",
+        "url": "https://news.ycombinator.com/item?id=39087837",
+        "note": "The exchange weighed whether permissive licenses let others resell a project without paying its maker, and suggested restrictive licenses, selling to governments, or staged open-sourcing."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/supabase/supabase"
+        ]
+      ]
+    }
+  },
+  "typescript": {
+    "id": "typescript",
+    "name": "TypeScript",
+    "cat": "Compilers & runtimes",
+    "summary": "Typed superset of JavaScript and its compiler, which checks types and emits plain JavaScript.",
+    "architecture": "A compiler written in TypeScript that parses source, checks types with a program model, and emits JavaScript for each target.",
+    "upstream": "https://www.typescriptlang.org",
+    "github_repo": "microsoft/TypeScript",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Language",
+      "mention": {
+        "title": "TypeScript: a language for application-scale JavaScript development",
+        "url": "http://www.typescriptlang.org/"
+      },
+      "submissions": [
+        {
+          "title": "TypeScript: a language for application-scale JavaScript development",
+          "url": "https://news.ycombinator.com/item?id=4597716",
+          "date": "2012-10-01"
+        },
+        {
+          "title": "Love for TypeScript",
+          "url": "https://news.ycombinator.com/item?id=12191458",
+          "date": "2016-07-30"
+        },
+        {
+          "title": "Google Feedback on TypeScript 3.5",
+          "url": "https://news.ycombinator.com/item?id=20916211",
+          "date": "2019-09-09"
+        },
+        {
+          "title": "TypeScript 3.7",
+          "url": "https://news.ycombinator.com/item?id=21456817",
+          "date": "2019-11-05"
+        },
+        {
+          "title": "Tips for Performant TypeScript",
+          "url": "https://news.ycombinator.com/item?id=25199070",
+          "date": "2020-11-24"
+        },
+        {
+          "title": "PR that converts the TypeScript repo from namespaces to modules",
+          "url": "https://news.ycombinator.com/item?id=33440030",
+          "date": "2022-11-02"
+        }
+      ],
+      "discussion": {
+        "title": "TypeScript: a language for application-scale JavaScript development",
+        "url": "https://news.ycombinator.com/item?id=4597716",
+        "note": "Early commenters asked how it compared with the type checks in Closure Compiler and whether it could target other languages. One wanted runtime type checks, arguing that browser vendors did not share a standard VM."
+      },
+      "tags": [
+        [
+          "Go",
+          "https://github.com/microsoft/TypeScript"
+        ]
+      ]
+    }
+  },
+  "open-design": {
+    "id": "open-design",
+    "name": "Open Design",
+    "cat": "Applications",
+    "summary": "Local-first, open-source workspace where teams use a coding agent to produce designs, prototypes and presentations.",
+    "architecture": "A TypeScript application that connects a design workspace to coding agents, with shared templates and design systems.",
+    "upstream": "https://open-design.ai",
+    "github_repo": "nexu-io/open-design",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Open Design: Use Your Coding Agent as a Design Engine",
+        "url": "https://github.com/nexu-io/open-design"
+      },
+      "submissions": [
+        {
+          "title": "Open Design: Use Your Coding Agent as a Design Engine",
+          "url": "https://news.ycombinator.com/item?id=47985750",
+          "date": "2026-05-02"
+        },
+        {
+          "title": "Open Design 0.22.0 – Introducing OpenDesign Arena",
+          "url": "https://news.ycombinator.com/item?id=49645698",
+          "date": "2026-09-10"
+        },
+        {
+          "title": "Open Design",
+          "url": "https://news.ycombinator.com/item?id=50075814",
+          "date": "2026-10-13"
+        }
+      ],
+      "discussion": {
+        "title": "Open Design: Use Your Coding Agent as a Design Engine",
+        "url": "https://news.ycombinator.com/item?id=47985750",
+        "note": "Commenters questioned the promotional tone of the README and the pace of star growth, and asked how a human designer's work compares with the generated demos."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/nexu-io/open-design"
+        ]
+      ]
+    }
+  },
+  "frp": {
+    "id": "frp",
+    "name": "frp",
+    "cat": "Networks & protocols",
+    "summary": "Reverse proxy that exposes a local service behind NAT or a firewall through a server with a public address.",
+    "architecture": "A Go client and server pair that multiplexes TCP, UDP and HTTP tunnels over a control connection.",
+    "upstream": "https://github.com/fatedier/frp",
+    "github_repo": "fatedier/frp",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Server",
+      "mention": {
+        "title": "Frp: A fast reverse proxy to help you expose a local server to the internet",
+        "url": "https://github.com/fatedier/frp"
+      },
+      "submissions": [
+        {
+          "title": "Frp: A fast reverse proxy to help you expose a local server to the internet",
+          "url": "https://news.ycombinator.com/item?id=12273722",
+          "date": "2016-08-12"
+        },
+        {
+          "title": "Frp: A fast reverse proxy to help you expose a local server",
+          "url": "https://news.ycombinator.com/item?id=21860876",
+          "date": "2019-12-23"
+        },
+        {
+          "title": "Fast proxy to expose a local server behind a NAT or firewall to the internet",
+          "url": "https://news.ycombinator.com/item?id=24070564",
+          "date": "2020-08-06"
+        },
+        {
+          "title": "A fast reverse proxy to help you expose a local server behind a NAT or firewall",
+          "url": "https://news.ycombinator.com/item?id=28898040",
+          "date": "2021-10-17"
+        },
+        {
+          "title": "Frp: Expose local server behind NAT/firewall to public (ngrok alternative)",
+          "url": "https://news.ycombinator.com/item?id=38917111",
+          "date": "2024-01-08"
+        }
+      ],
+      "discussion": {
+        "title": "Frp: A fast reverse proxy to help you expose a local server to the internet",
+        "url": "https://news.ycombinator.com/item?id=12273722",
+        "note": "Commenters compared frp with ngrok, SSH remote forwarding and overlay networks, and one asked how far nginx with iptables could replace it for NAT traversal."
+      },
+      "tags": [
+        [
+          "Go",
+          "https://github.com/fatedier/frp"
+        ]
+      ]
+    }
+  },
+  "gemini-cli": {
+    "id": "gemini-cli",
+    "name": "Gemini CLI",
+    "cat": "AI & machine learning",
+    "summary": "Open-source AI agent that runs in a terminal and uses Gemini models for coding and general tasks.",
+    "architecture": "A TypeScript terminal application that calls Gemini models, runs tools, and connects to MCP servers.",
+    "upstream": "https://geminicli.com",
+    "github_repo": "google-gemini/gemini-cli",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Addressing Antigravity Bans and Reinstating Access",
+        "url": "https://github.com/google-gemini/gemini-cli/discussions/20632"
+      },
+      "submissions": [
+        {
+          "title": "Google's Making a Move Gemini CLI Is Open-Source and Free",
+          "url": "https://news.ycombinator.com/item?id=44386308",
+          "date": "2025-06-26"
+        },
+        {
+          "title": "MacOS14.8、15.7 update breaks TMPDIR environment variable",
+          "url": "https://news.ycombinator.com/item?id=45307360",
+          "date": "2025-09-19"
+        },
+        {
+          "title": "Gemini CLI tried to RF -RF / on my system",
+          "url": "https://news.ycombinator.com/item?id=45455337",
+          "date": "2025-10-02"
+        },
+        {
+          "title": "It looks like the status/need-triage label was removed",
+          "url": "https://news.ycombinator.com/item?id=46721179",
+          "date": "2026-01-22"
+        },
+        {
+          "title": "Addressing Antigravity Bans and Reinstating Access",
+          "url": "https://news.ycombinator.com/item?id=47195371",
+          "date": "2026-02-28"
+        },
+        {
+          "title": "Gemini CLI not working for many users",
+          "url": "https://news.ycombinator.com/item?id=47536256",
+          "date": "2026-03-26"
+        }
+      ],
+      "discussion": {
+        "title": "Addressing Antigravity Bans and Reinstating Access",
+        "url": "https://news.ycombinator.com/item?id=47195371",
+        "note": "The thread argued over whether subscription quota should be usable from third-party tools and whether a vendor can restrict that use; several commenters thought the policy had been handled poorly."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/google-gemini/gemini-cli"
+        ]
+      ]
+    }
+  },
+  "axios": {
+    "id": "axios",
+    "name": "Axios",
+    "cat": "Networks & protocols",
+    "summary": "Promise-based HTTP client for browsers and Node.js, with request and response interceptors.",
+    "architecture": "A JavaScript library that wraps XMLHttpRequest in browsers and the Node.js HTTP module on servers behind one promise API.",
+    "upstream": "https://axios-http.com",
+    "github_repo": "axios/axios",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Library",
+      "mention": {
+        "title": "Post Mortem: axios NPM supply chain compromise",
+        "url": "https://github.com/axios/axios/issues/10636"
+      },
+      "submissions": [
+        {
+          "title": "Axios Released v1.0.0",
+          "url": "https://news.ycombinator.com/item?id=33085658",
+          "date": "2022-10-04"
+        },
+        {
+          "title": "Node.js HTTP client axios pushes broken update breaking production apps",
+          "url": "https://news.ycombinator.com/item?id=33119796",
+          "date": "2022-10-07"
+        },
+        {
+          "title": "TypeError: Axios.get is not a function (v1.1.0)",
+          "url": "https://news.ycombinator.com/item?id=33128235",
+          "date": "2022-10-07"
+        },
+        {
+          "title": "Axios Adds Fetch Adapter",
+          "url": "https://news.ycombinator.com/item?id=40296638",
+          "date": "2024-05-08"
+        },
+        {
+          "title": "Post Mortem: axios NPM supply chain compromise",
+          "url": "https://news.ycombinator.com/item?id=47621792",
+          "date": "2026-04-03"
+        },
+        {
+          "title": "Axios: Unrestricted Cloud Metadata Exfiltration via Header Injection Chain",
+          "url": "https://news.ycombinator.com/item?id=47724033",
+          "date": "2026-04-10"
+        }
+      ],
+      "discussion": {
+        "title": "Post Mortem: axios NPM supply chain compromise",
+        "url": "https://news.ycombinator.com/item?id=47621792",
+        "note": "Commenters examined the payload, which was described as a remote access trojan rather than only a credential stealer, and asked whether trusted publishing would have prevented it. The reply was that it would not help once a maintainer machine is compromised."
+      },
+      "tags": [
+        [
+          "JavaScript",
+          "https://github.com/axios/axios"
+        ]
+      ]
+    }
+  },
+  "pytorch": {
+    "id": "pytorch",
+    "name": "PyTorch",
+    "cat": "AI & machine learning",
+    "summary": "Python framework for tensor computation with GPU acceleration and neural networks built on automatic differentiation.",
+    "architecture": "A Python API over a C++ core (ATen and autograd) that dispatches tensor operations to CPU and GPU backends.",
+    "upstream": "https://pytorch.org",
+    "github_repo": "pytorch/pytorch",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Framework",
+      "mention": {
+        "title": "PyTorch: Where we are headed and why it looks a lot like Julia (but not exactly)",
+        "url": "https://dev-discuss.pytorch.org/t/where-we-are-headed-and-why-it-looks-a-lot-like-julia-but-not-exactly-like-julia/276"
+      },
+      "submissions": [
+        {
+          "title": "PyTorch – Tensors and Dynamic neural networks in Python",
+          "url": "https://news.ycombinator.com/item?id=13428098",
+          "date": "2017-01-18"
+        },
+        {
+          "title": "PyTorch 1.8, with AMD ROCm support",
+          "url": "https://news.ycombinator.com/item?id=26353184",
+          "date": "2021-03-05"
+        },
+        {
+          "title": "PyTorch: Where we are headed and why it looks a lot like Julia (but not exactly)",
+          "url": "https://news.ycombinator.com/item?id=29354474",
+          "date": "2021-11-26"
+        },
+        {
+          "title": "Accelerated PyTorch Training on M1 Mac",
+          "url": "https://news.ycombinator.com/item?id=31424048",
+          "date": "2022-05-18"
+        },
+        {
+          "title": "PyTorch 2.0",
+          "url": "https://news.ycombinator.com/item?id=33832511",
+          "date": "2022-12-02"
+        },
+        {
+          "title": "Compromised PyTorch-nightly dependency chain between December 25th – December 30",
+          "url": "https://news.ycombinator.com/item?id=34202662",
+          "date": "2023-01-01"
+        }
+      ],
+      "discussion": {
+        "title": "PyTorch: Where we are headed and why it looks a lot like Julia (but not exactly)",
+        "url": "https://news.ycombinator.com/item?id=29354474",
+        "note": "Commenters debated whether Python's ecosystem outweighs its language design, noting that much of its value comes from C libraries, and compared the trade-offs with Julia and other languages."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/pytorch/pytorch"
+        ]
+      ]
+    }
+  },
+  "terminal": {
+    "id": "terminal",
+    "name": "Windows Terminal",
+    "cat": "Shells & utilities",
+    "summary": "Windows terminal application and the console host, the terminal front end for command-line shells on Windows.",
+    "architecture": "A C++ application with a tabbed terminal UI over the Windows console host, which runs shells over ConPTY.",
+    "upstream": "https://github.com/microsoft/terminal",
+    "github_repo": "microsoft/terminal",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Windows Terminal Source Code",
+        "url": "https://github.com/microsoft/terminal"
+      },
+      "submissions": [
+        {
+          "title": "Typing inside of the default WSL terminal feels amazing (2018)",
+          "url": "https://news.ycombinator.com/item?id=21862087",
+          "date": "2019-12-23"
+        },
+        {
+          "title": "Pixel Shaders in Windows Terminal",
+          "url": "https://news.ycombinator.com/item?id=25963760",
+          "date": "2021-01-29"
+        },
+        {
+          "title": "Windows Terminal Quake Mode",
+          "url": "https://news.ycombinator.com/item?id=26991887",
+          "date": "2021-04-30"
+        },
+        {
+          "title": "Windows Terminal Source Code",
+          "url": "https://news.ycombinator.com/item?id=31343461",
+          "date": "2022-05-11"
+        },
+        {
+          "title": "Should Windows have a default CLI editor?",
+          "url": "https://news.ycombinator.com/item?id=38637148",
+          "date": "2023-12-14"
+        },
+        {
+          "title": "The Windows Console gets support for Sixel images",
+          "url": "https://news.ycombinator.com/item?id=40847204",
+          "date": "2024-07-01"
+        }
+      ],
+      "discussion": {
+        "title": "Windows Terminal Source Code",
+        "url": "https://news.ycombinator.com/item?id=31343461",
+        "note": "Commenters discussed the package-manager install options and why a Windows component is released as open source; one pointed to telemetry code in the repository and asked what it does."
+      },
+      "tags": [
+        [
+          "C++",
+          "https://github.com/microsoft/terminal"
+        ]
+      ]
+    }
+  },
+  "fastapi": {
+    "id": "fastapi",
+    "name": "FastAPI",
+    "cat": "Web frameworks",
+    "summary": "Python web framework for building APIs from type hints, with automatic validation and OpenAPI documentation.",
+    "architecture": "A Python layer over Starlette for routing and ASGI handling, with Pydantic models for request validation and schema generation.",
+    "upstream": "https://fastapi.tiangolo.com/",
+    "github_repo": "fastapi/fastapi",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Framework",
+      "mention": {
+        "title": "FastAPI framework, high perf, easy to learn, fast to code, ready for production",
+        "url": "https://fastapi.tiangolo.com/"
+      },
+      "submissions": [
+        {
+          "title": "Show HN: FastAPI: build Python APIs with Go-like speed and automatic UI docs",
+          "url": "https://news.ycombinator.com/item?id=19441195",
+          "date": "2019-03-20"
+        },
+        {
+          "title": "FastAPI framework, high perf, easy to learn, fast to code, ready for production",
+          "url": "https://news.ycombinator.com/item?id=25990702",
+          "date": "2021-02-01"
+        },
+        {
+          "title": "FastAPI 0.100.0 release notes",
+          "url": "https://news.ycombinator.com/item?id=36635523",
+          "date": "2023-07-07"
+        },
+        {
+          "title": "FastAPI 0.109.0 Release Notes",
+          "url": "https://news.ycombinator.com/item?id=38953786",
+          "date": "2024-01-11"
+        },
+        {
+          "title": "Concurrent Burgers",
+          "url": "https://news.ycombinator.com/item?id=40261139",
+          "date": "2024-05-04"
+        },
+        {
+          "title": "Show HN: FastAPI LSP/VSCode Extension POC",
+          "url": "https://news.ycombinator.com/item?id=45892714",
+          "date": "2025-11-11"
+        }
+      ],
+      "discussion": {
+        "title": "FastAPI framework, high perf, easy to learn, fast to code, ready for production",
+        "url": "https://news.ycombinator.com/item?id=25990702",
+        "note": "Users described using FastAPI with Pydantic for API projects. One asked whether it should ship an official users library, and the reply said a third-party package fits better than the core project."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/fastapi/fastapi"
+        ]
+      ]
+    }
+  },
+  "neovim": {
+    "id": "neovim",
+    "name": "Neovim",
+    "cat": "Developer tools",
+    "summary": "Text editor that is a refactored fork of Vim, focused on extensibility and embedding in other interfaces.",
+    "architecture": "A C editor core with a msgpack-RPC API that lets external UIs and plugins drive the editor.",
+    "upstream": "https://neovim.io",
+    "github_repo": "neovim/neovim",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Neovim",
+        "url": "https://github.com/neovim/neovim"
+      },
+      "submissions": [
+        {
+          "title": "Neovim",
+          "url": "https://news.ycombinator.com/item?id=7278214",
+          "date": "2014-02-21"
+        },
+        {
+          "title": "Neovim v0.5",
+          "url": "https://news.ycombinator.com/item?id=27713358",
+          "date": "2021-07-02"
+        },
+        {
+          "title": "Neovim 0.7 Released",
+          "url": "https://news.ycombinator.com/item?id=31039569",
+          "date": "2022-04-15"
+        },
+        {
+          "title": "Neovim 0.8 Released",
+          "url": "https://news.ycombinator.com/item?id=33037151",
+          "date": "2022-09-30"
+        },
+        {
+          "title": "Neovim Pack",
+          "url": "https://news.ycombinator.com/item?id=45121915",
+          "date": "2025-09-04"
+        },
+        {
+          "title": "Neovim 0.12.0",
+          "url": "https://news.ycombinator.com/item?id=47565316",
+          "date": "2026-03-29"
+        }
+      ],
+      "discussion": {
+        "title": "Neovim",
+        "url": "https://news.ycombinator.com/item?id=7278214",
+        "note": "Commenters discussed the problems in Vim's codebase and the case for a more extensible fork, and asked whether the work would be pushed back upstream to Vim."
+      },
+      "tags": [
+        [
+          "Vim Script",
+          "https://github.com/neovim/neovim"
+        ]
+      ]
+    }
+  },
+  "localsend": {
+    "id": "localsend",
+    "name": "LocalSend",
+    "cat": "Applications",
+    "summary": "Open-source app for sending files and text between nearby devices over the local network, as an alternative to AirDrop.",
+    "architecture": "A Flutter app for each platform, with a Rust workspace for the core protocol, isolate bridge, server and command-line tool.",
+    "upstream": "https://localsend.org",
+    "github_repo": "localsend/localsend",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Localsend: An open-source cross-platform alternative to AirDrop",
+        "url": "https://github.com/localsend/localsend"
+      },
+      "submissions": [
+        {
+          "title": "Localsend: An open source cross-platform alternative to AirDrop",
+          "url": "https://news.ycombinator.com/item?id=34936796",
+          "date": "2023-02-25"
+        },
+        {
+          "title": "Localsend: Open-Source Airdrop Alternative",
+          "url": "https://news.ycombinator.com/item?id=37938183",
+          "date": "2023-10-19"
+        },
+        {
+          "title": "LocalSend: Open-source, cross-platform file sharing to nearby devices",
+          "url": "https://news.ycombinator.com/item?id=39662721",
+          "date": "2024-03-10"
+        },
+        {
+          "title": "LocalSend: An open-source cross-platform alternative to AirDrop",
+          "url": "https://news.ycombinator.com/item?id=42682544",
+          "date": "2025-01-13"
+        },
+        {
+          "title": "Localsend: An open-source cross-platform alternative to AirDrop",
+          "url": "https://news.ycombinator.com/item?id=43343574",
+          "date": "2025-03-12"
+        },
+        {
+          "title": "Localsend: An open-source cross-platform alternative to AirDrop",
+          "url": "https://news.ycombinator.com/item?id=47933208",
+          "date": "2026-04-28"
+        }
+      ],
+      "discussion": {
+        "title": "Localsend: An open-source cross-platform alternative to AirDrop",
+        "url": "https://news.ycombinator.com/item?id=47933208",
+        "note": "Commenters compared AirDrop's choice of the fastest available link and its offline operation with alternatives, and one pointed to Quickshare as matching that behavior."
+      },
+      "tags": [
+        [
+          "Dart",
+          "https://github.com/localsend/localsend"
+        ]
+      ]
+    }
+  },
+  "ghidra": {
+    "id": "ghidra",
+    "name": "Ghidra",
+    "cat": "Developer tools",
+    "summary": "Software reverse engineering framework with disassembly, decompilation, scripting and collaboration tools.",
+    "architecture": "A Java application built on a SLEIGH processor specification layer and a C++ decompiler, driven by a desktop UI and scripts.",
+    "upstream": "https://github.com/NationalSecurityAgency/ghidra",
+    "github_repo": "NationalSecurityAgency/ghidra",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Application",
+      "mention": {
+        "title": "Ghidra by NSA",
+        "url": "https://github.com/NationalSecurityAgency/ghidra"
+      },
+      "submissions": [
+        {
+          "title": "Ghidra source code officially released",
+          "url": "https://news.ycombinator.com/item?id=19572994",
+          "date": "2019-04-04"
+        },
+        {
+          "title": "NSA Ghidra software reverse engineering framework",
+          "url": "https://news.ycombinator.com/item?id=35324380",
+          "date": "2023-03-27"
+        },
+        {
+          "title": "Ghidra 10.3 has been released",
+          "url": "https://news.ycombinator.com/item?id=35908418",
+          "date": "2023-05-11"
+        },
+        {
+          "title": "Debugger Ghidra Class",
+          "url": "https://news.ycombinator.com/item?id=36390357",
+          "date": "2023-06-19"
+        },
+        {
+          "title": "Ghidra 11.0 Released",
+          "url": "https://news.ycombinator.com/item?id=38740793",
+          "date": "2023-12-23"
+        },
+        {
+          "title": "Ghidra by NSA",
+          "url": "https://news.ycombinator.com/item?id=47011548",
+          "date": "2026-02-14"
+        }
+      ],
+      "discussion": {
+        "title": "Ghidra by NSA",
+        "url": "https://news.ycombinator.com/item?id=47011548",
+        "note": "Commenters pointed to Cutter and rizin as alternatives, and one said a recent Ghidra version handled Rust binaries better; others discussed its Python scripting support."
+      },
+      "tags": [
+        [
+          "Java",
+          "https://github.com/NationalSecurityAgency/ghidra"
+        ]
+      ]
+    }
+  },
+  "playwright": {
+    "id": "playwright",
+    "name": "Playwright",
+    "cat": "Developer tools",
+    "summary": "Framework for browser automation and testing that drives Chromium, Firefox and WebKit through one API.",
+    "architecture": "A TypeScript and Node.js library that controls browsers through a driver process and exposes the same API in several languages.",
+    "upstream": "https://playwright.dev",
+    "github_repo": "microsoft/playwright",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Library",
+      "mention": {
+        "title": "Playwright: Automate Chromium, WebKit and Firefox",
+        "url": "https://github.com/microsoft/playwright"
+      },
+      "submissions": [
+        {
+          "title": "Playwright CLI – Open/inspect/emulate pages, generate screenshots, record users",
+          "url": "https://news.ycombinator.com/item?id=24514271",
+          "date": "2020-09-18"
+        },
+        {
+          "title": "Playwright-test – cross-browser end-to-end test suite with Playwright",
+          "url": "https://news.ycombinator.com/item?id=26696363",
+          "date": "2021-04-05"
+        },
+        {
+          "title": "Playwright for .NET is now stable",
+          "url": "https://news.ycombinator.com/item?id=27458735",
+          "date": "2021-06-10"
+        },
+        {
+          "title": "Playwright: Automate Chromium, WebKit and Firefox",
+          "url": "https://news.ycombinator.com/item?id=30083042",
+          "date": "2022-01-26"
+        },
+        {
+          "title": "Playwright Test Generator",
+          "url": "https://news.ycombinator.com/item?id=39702386",
+          "date": "2024-03-14"
+        },
+        {
+          "title": "Playwright Tools for MCP",
+          "url": "https://news.ycombinator.com/item?id=43485740",
+          "date": "2025-03-26"
+        }
+      ],
+      "discussion": {
+        "title": "Playwright: Automate Chromium, WebKit and Firefox",
+        "url": "https://news.ycombinator.com/item?id=30083042",
+        "note": "Commenters compared Playwright with Selenium, citing flaky timeouts in Selenium suites, and with Cypress, citing its limits with iframes and multiple domains."
+      },
+      "tags": [
+        [
+          "TypeScript",
+          "https://github.com/microsoft/playwright"
+        ]
+      ]
+    }
+  },
+  "autoresearch": {
+    "id": "autoresearch",
+    "name": "autoresearch",
+    "cat": "AI & machine learning",
+    "summary": "Setup where an AI agent edits a small LLM training script, trains for a fixed time, and keeps or discards each change.",
+    "architecture": "A small Python training script and an agent instruction file that run experiments on a single GPU in a loop.",
+    "upstream": "https://github.com/karpathy/autoresearch",
+    "github_repo": "karpathy/autoresearch",
+    "parts": [],
+    "cases": [],
+    "discovery": {
+      "added": "2026-12-10",
+      "kind": "Tool",
+      "mention": {
+        "title": "Autoresearch: Agents researching on single-GPU nanochat training automatically",
+        "url": "https://github.com/karpathy/autoresearch"
+      },
+      "submissions": [
+        {
+          "title": "Autoresearch: Agents researching on single-GPU nanochat training automatically",
+          "url": "https://news.ycombinator.com/item?id=47291123",
+          "date": "2026-03-07"
+        },
+        {
+          "title": "Karpathy: Autoresearch",
+          "url": "https://news.ycombinator.com/item?id=47317932",
+          "date": "2026-03-10"
+        }
+      ],
+      "discussion": {
+        "title": "Autoresearch: Agents researching on single-GPU nanochat training automatically",
+        "url": "https://news.ycombinator.com/item?id=47291123",
+        "note": "Commenters proposed having agents publish and peer-review their research, and questioned a chart whose non-zero baseline made modest gains look large."
+      },
+      "tags": [
+        [
+          "Python",
+          "https://github.com/karpathy/autoresearch"
+        ]
+      ]
+    }
   }
 }
