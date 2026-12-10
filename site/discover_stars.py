@@ -5,6 +5,7 @@
   python3 site/discover_stars.py qualify                      candidates people actually discussed, most-starred first
   python3 site/discover_stars.py batches N [SIZE]             the next N batches of unassessed candidates for review agents
   python3 site/discover_stars.py merge                        validate the agents' records into research/discovered-*.json
+  python3 site/discover_stars.py stars                        add GitHub facts to stars.json for repositories it lacks
 
 Work files go to $RIIR_DISCOVERY (default ~/.cache/riir-discovery). Every stage resumes where it stopped.
 A repository qualifies when it was submitted at least twice across Hacker News and Reddit and
@@ -295,6 +296,47 @@ def merge():
           f'cases dropped {len(report["dropped_cases"])}  (report: {WORK/"merge-report.json"})')
 
 
+# ------------------------------------------------------------------ stars.json for new repositories
+REPO_FIELDS = """url nameWithOwner isPrivate description createdAt isArchived isFork owner { login __typename }
+stargazerCount forkCount primaryLanguage { name } licenseInfo { spdxId name }
+defaultBranchRef { name target { ... on Commit { committedDate history(first:1) { totalCount } } } }"""
+
+
+def fill_stars():
+    """Facts for every discovered original and effort that stars.json lacks (the full refresh lives elsewhere)."""
+    from datetime import datetime, timezone
+    sys.path.insert(0, str(ROOT))
+    from repo_stats import github_repo
+    target = ROOT/'stars.json'
+    data = json.loads(target.read_text())
+    projects = json.loads((ROOT/'research/discovered-projects.json').read_text())
+    reviews = json.loads((ROOT/'research/discovered-reviews.json').read_text())
+    want = {(p.get('github_repo') or '').lower() for p in projects.values()}
+    want |= {github_repo(c['url']) or '' for r in reviews.values() for c in r['cases']}
+    keys = sorted(k for k in want - {''} if k not in data)
+    now = datetime.now(timezone.utc).isoformat(timespec='seconds')
+    for i in range(0, len(keys), 12):
+        batch = keys[i:i + 12]
+        q = ' '.join(f'r{j}:repository(owner:{json.dumps(k.split("/")[0])},name:{json.dumps(k.split("/")[1])}){{{REPO_FIELDS}}}'
+                     for j, k in enumerate(batch))
+        r = subprocess.run(['gh', 'api', 'graphql', '-f', 'query=query {' + q + '}'], capture_output=True, text=True, timeout=65)
+        rows = (json.loads(r.stdout or '{}').get('data')) or {}
+        for j, k in enumerate(batch):
+            v = rows.get(f'r{j}')
+            if not v or v['isPrivate']: continue
+            tip = (v['defaultBranchRef'] or {}).get('target') or {}
+            lic = v['licenseInfo'] or {}
+            data[k] = dict(url=v['url'], stars=v['stargazerCount'], checked=now, fullName=v['nameWithOwner'],
+                           owner=v['owner']['login'], ownerType=v['owner']['__typename'], created=v['createdAt'],
+                           description=v['description'], archived=v['isArchived'], fork=v['isFork'], forks=v['forkCount'],
+                           language=(v['primaryLanguage'] or {}).get('name'),
+                           license=lic.get('name') if lic.get('spdxId') == 'NOASSERTION' else lic.get('spdxId'),
+                           branch=(v['defaultBranchRef'] or {}).get('name'), commits=(tip.get('history') or {}).get('totalCount'),
+                           lastCommit=tip.get('committedDate'))
+    target.write_text(json.dumps(data, sort_keys=True, indent=1) + '\n')
+    print(f'added {sum(k in data for k in keys)} of {len(keys)} missing repositories to stars.json')
+
+
 if __name__ == '__main__':
     cmd, args = (sys.argv[1:] or ['qualify'])[0], sys.argv[2:]
     if cmd == 'harvest': harvest(int(args[args.index('--min-stars') + 1]) if '--min-stars' in args else 5000)
@@ -302,4 +344,5 @@ if __name__ == '__main__':
     elif cmd == 'qualify': qualify()
     elif cmd == 'batches': batches(int(args[0]), int(args[1]) if len(args) > 1 else 25)
     elif cmd == 'merge': merge()
+    elif cmd == 'stars': fill_stars()
     else: sys.exit(__doc__)
