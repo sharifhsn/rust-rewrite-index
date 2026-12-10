@@ -1,0 +1,10 @@
+{
+  "project": "mediawiki",
+  "name": "MediaWiki",
+  "category": "Servers & proxies",
+  "summary": "Wiki engine behind Wikipedia, written in PHP.",
+  "repo": "https://github.com/wikimedia/mediawiki",
+  "upstream": "https://www.mediawiki.org/",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-10"
+}
