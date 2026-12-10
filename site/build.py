@@ -121,7 +121,7 @@ def repo_facts(key,note='',full=False,stars_shown=False):
     info=stars.get(key)
     if not info or not info.get('created'):return ''
     desc=(info.get('description') or '').strip()
-    out=f'<p class="repo-desc">{esc(desc)}</p>' if desc and desc.casefold() not in note.casefold() else ''
+    out=f'<p class="repo-desc">{esc(desc)}</p>' if desc and not note.strip() else ''
     bits=[] if stars_shown else [f'★ {info["stars"]:,}']
     if full and isinstance(info.get('forks'),int):bits.append(f'{info["forks"]:,} forks')
     if isinstance(info.get('commits'),int):bits.append(f'{info["commits"]:,} commits')
