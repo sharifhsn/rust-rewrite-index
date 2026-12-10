@@ -32,6 +32,9 @@ import ast, fcntl, json, os, re, shutil, subprocess, sys, tempfile, time, urllib
 from datetime import date
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import repo_facts  # noqa: E402  (bot/, owner-only)
+
 REPO = 'sharifhsn/rust-rewrite-index'
 HOME = Path('/home/lain')
 CLONE = Path(os.environ.get('RIIR_BOT_CLONE', HOME/'.cache/riir-bot/main'))   # the bot's own checkout of main
@@ -102,30 +105,16 @@ def build_and_check(tree, files=()):
     return code == 0, out
 
 
-# ------------------------------------------------------------------ GitHub facts (trusted, outside the sandbox)
-def repo_facts(repo):
-    try: meta = gh_api(f'repos/{repo}')
-    except RuntimeError: return {'exists': False}
-    if meta.get('private'): return {'exists': False}
-    full = meta['full_name']
-    try: langs = gh_api(f'repos/{full}/languages') or {}
-    except RuntimeError: langs = {}
-    try: root = gh_api(f'repos/{full}/contents') or []
-    except RuntimeError: root = []
-    share = langs.get('Rust', 0) / max(1, sum(langs.values()))
-    return {'exists': True, 'full_name': full, 'language': meta.get('language'), 'rust_share': round(share, 3),
-            'root_cargo': any(isinstance(f, dict) and f.get('name') == 'Cargo.toml' for f in root),
-            'archived': bool(meta.get('archived'))}
-
-
+# ------------------------------------------------------------------ repository facts (trusted, outside the sandbox)
 def facts_for_files(records):
-    repos = set()
+    """Facts for every repository the files link, on any public Git host (bot/repo_facts.py)."""
+    keys = set()
     for rec in records:
         if not isinstance(rec, dict): continue
         for field in ('url', 'repo'):
-            m = GH_URL.match(str(rec.get(field, '')))
-            if m: repos.add(f'{m[1]}/{m[2]}')
-    return {r: repo_facts(r) for r in sorted(repos)[:2 * MAX_FILES]}
+            k = repo_facts.repo_key(rec.get(field))
+            if k: keys.add(k)
+    return {k: repo_facts.facts(k, gh_api) for k in sorted(keys)[:2 * MAX_FILES]}
 
 
 # ------------------------------------------------------------------ pull requests

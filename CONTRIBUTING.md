@@ -33,7 +33,7 @@ File: `contributions/<project>--<owner>--<repo>.json`, all lowercase.
 |---|---|
 | `project` | Id of the original project, from its page URL: `riir.sharifhsn.dev/projects/<id>/`. |
 | `name` | Repository or crate name. |
-| `url` | Public GitHub repository with the Rust code. |
+| `url` | Public Git repository with the Rust code, on any host: GitHub, GitLab, Codeberg, SourceHut or your own server. |
 | `status` | One of the statuses below. |
 | `note` | At most 400 characters: what it covers and what is missing. |
 | `contributor` | GitHub username shown as the credit. Empty (`""`) for an anonymous report. |
@@ -67,7 +67,7 @@ File: `contributions/<project>.json`, where `<project>` is a new lowercase id. R
 }
 ```
 
-`category` is one of: Compilers & runtimes; Containers & virtualization; Databases & indexing; Filesystems & storage; Graphics & devices; Kernels & boot; Libraries & formats; Monitoring & resilience; Networks & protocols; Packages & source control; Security & identity; Servers & proxies; Shells & utilities; System services. An optional `upstream` gives the home page when it isn't the repository.
+`repo` is the original's public Git repository on any host. `category` is one of: Compilers & runtimes; Containers & virtualization; Databases & indexing; Filesystems & storage; Graphics & devices; Kernels & boot; Libraries & formats; Monitoring & resilience; Networks & protocols; Packages & source control; Security & identity; Servers & proxies; Shells & utilities; System services. An optional `upstream` gives the home page when it isn't the repository.
 
 The same file with an existing id corrects that project's `name`, `category`, `summary`, `repo` or `upstream`.
 
@@ -85,13 +85,13 @@ A small, honest `underway` entry is better than an inflated `implementation`.
 ## What the checks verify
 
 - The file parses, has only the fields above, and is named after its project and repository.
-- Rewrites: the GitHub repository exists, is public and has not moved. A new rewrite must not be archived. A whole-project effort must have Rust as its main language, a `Cargo.toml` at the root, or at least 30% Rust; a `component` or `ported` entry must contain Rust. A removal must name a listed rewrite.
+- Rewrites: the repository exists, is public and has not moved. A new rewrite must not be archived. A whole-project effort must have Rust as its main language, a `Cargo.toml` at the root, or at least 30% Rust; a `component` or `ported` entry must contain Rust. A removal must name a listed rewrite.
 - Projects: the repository exists and isn't already in the index under another id or name.
 - The site still builds and passes `site/verify.py`.
 
-Stars, commit dates and languages come from GitHub, not from your file.
+Languages come from the repository, not from your file; stars and commit dates are shown for GitHub repositories.
 
-To run the checks yourself you need the `gh` CLI, signed in:
+To run the checks yourself you need `git`, and the `gh` CLI signed in for GitHub repositories:
 
 ```bash
 python3 site/check_contribution.py contributions/coreutils--octocat--my-rewrite.json

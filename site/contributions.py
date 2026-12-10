@@ -34,6 +34,7 @@ PROJECT_ID = re.compile(r'^[a-z0-9][a-z0-9.+-]{0,63}$')
 REWRITE_FILE = re.compile(r'^([a-z0-9][a-z0-9.+-]*)--([a-z0-9._-]+)--([a-z0-9._-]+)\.json$')
 PROJECT_FILE = re.compile(r'^([a-z0-9][a-z0-9.+-]*)\.json$')
 GITHUB_REPO = re.compile(r'^https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)/?$')
+from repo_stats import repo_key
 
 REWRITE_FIELDS = {'project', 'name', 'url', 'status', 'note', 'contributor', 'submitted'}
 REWRITE_OPTIONAL = {'built_with', 'remove', 'reason'}
@@ -111,8 +112,8 @@ def project_problems(record, known_ids):
     if 'summary' in record: out += _text(record, 'summary', 300)
     if 'category' in record and record['category'] not in CATEGORIES:
         out.append('category must be one of: ' + '; '.join(CATEGORIES))
-    if 'repo' in record and not GITHUB_REPO.match(str(record['repo'])):
-        out.append('repo must be the original project\'s GitHub repository, https://github.com/OWNER/REPO')
+    if 'repo' in record and not repo_key(record['repo']):
+        out.append('repo must be the original project\'s public Git repository, such as https://github.com/OWNER/REPO or https://gitlab.com/GROUP/REPO')
     if 'upstream' in record and (not public_link(str(record['upstream'])) or not str(record['upstream']).startswith('https://')):
         out.append('upstream must be an https link to the project\'s home page')
     return out
@@ -134,10 +135,10 @@ def _norm(url): return url.rstrip('/').casefold()
 
 
 def new_project(record):
-    owner_repo = GITHUB_REPO.match(record['repo']).groups()
+    gh = GITHUB_REPO.match(record['repo'])
     return dict(id=record['project'], name=record['name'], cat=record['category'], summary=record['summary'],
-                architecture='', upstream=record.get('upstream') or record['repo'],
-                github_repo='/'.join(owner_repo), parts=[], cases=[], status='searched',
+                architecture='', upstream=record.get('upstream') or record['repo'], repo=record['repo'],
+                github_repo='/'.join(gh.groups()) if gh else '', parts=[], cases=[], status='searched',
                 contributor=record['contributor'].removeprefix('@'), contributed=True)
 
 
@@ -154,7 +155,9 @@ def apply_project(projects, by_id, record):
     if 'category' in record: p['cat'] = record['category']
     if 'summary' in record: p['summary'] = record['summary']
     if 'upstream' in record: p['upstream'] = record['upstream']
-    if 'repo' in record: p['github_repo'] = '/'.join(GITHUB_REPO.match(record['repo']).groups())
+    if 'repo' in record:
+        gh = GITHUB_REPO.match(record['repo'])
+        p['repo'], p['github_repo'] = record['repo'], '/'.join(gh.groups()) if gh else ''
     return dict(kind='correction', handle=handle, project=pid, name=p['name'], url=record.get('repo') or p['upstream'],
                 status='', submitted=record['submitted'], built_with='')
 
@@ -207,8 +210,12 @@ def apply_contributions(projects):
 
 
 def filename(project_id, repo_url='https://github.com/YOUR-NAME/YOUR-REPO'):
-    parts = [x for x in repo_url.split('/')[3:5] if x]
-    return '--'.join([project_id] + parts).lower() + '.json'
+    """PROJECT--OWNER--REPO.json from the first two path parts. A repository at a single path,
+    such as https://git.suckless.org/dwm, takes its host's name as the owner."""
+    host, *path = [x for x in repo_url.split('?')[0].split('#')[0].split('/')[2:] if x]
+    if len(path) == 1: path = [host.split('.')[-2] if '.' in host else host, path[0]]
+    clean = lambda s: re.sub(r'[^a-z0-9._-]', '', s.lower().removesuffix('.git'))
+    return '--'.join([project_id] + [clean(x) for x in path[:2]]) + '.json'
 
 
 def template(project_id, name='YOUR-REPO', url='https://github.com/YOUR-NAME/YOUR-REPO', status='underway'):

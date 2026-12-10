@@ -1,19 +1,20 @@
-"""Check contribution files against the catalog and GitHub.
+"""Check contribution files against the catalog and the repositories they link.
 
 Usage: python3 site/check_contribution.py [--facts FACTS.json] contributions/FILE.json [...]
-With no arguments every file in contributions/ is checked. Needs the `gh` CLI,
-signed in, unless --facts supplies the GitHub facts: the merger fetches them
-itself and runs this check offline in a sandbox. Exit status 1 on any failure.
+With no arguments every file in contributions/ is checked. Repositories may be on any
+public Git host. GitHub is read with the `gh` CLI, signed in; other hosts with git.
+--facts supplies the facts instead: the merger fetches them itself (bot/repo_facts.py)
+and runs this check offline in a sandbox. Exit status 1 on any failure.
 """
 import json, sys
 from pathlib import Path
 import contributions as contrib
-from contributions import DIR, kind, rewrite_problems, project_problems, filename, GITHUB_REPO
+from contributions import DIR, kind, rewrite_problems, project_problems, filename
 from discovery import load_projects
 from research_records import apply_reviews
 from attempt_records import ledger, include_candidates
-from merge_discovered_reviews import repo_facts, rust_enough, github_repo
-from repo_stats import upstream_repos
+from merge_discovered_reviews import rust_enough
+from repo_stats import upstream_repos, repo_key, github_repo
 
 
 def base_catalog(skip):
@@ -41,14 +42,15 @@ def check_project(path, record, by_id, cache):
     pid = record['project']
     if path.name != pid + '.json': out.append(f'Name the file contributions/{pid}.json')
     if 'repo' in record:
-        repo = '/'.join(GITHUB_REPO.match(record['repo']).groups())
+        repo = repo_key(record['repo'])
         facts = facts_for(repo, cache)
-        if not facts or not facts.get('exists'): return out + [f'GitHub repository {repo} was not found or is private']
+        if not facts or not facts.get('exists'): return out + [f'Repository {record["repo"]} was not found or is private']
         if facts['full_name'].lower() != repo.lower():
-            out.append(f'The repository moved: use https://github.com/{facts["full_name"]}')
+            out.append(f'The repository moved: use {web_url(facts["full_name"])}')
         mapped = upstream_repos()
         for p in by_id.values():
-            other = (github_repo(p.get('upstream') or '') or p.get('github_repo') or mapped.get(p['id']) or '').lower()
+            other = (repo_key(p.get('repo') or '') or github_repo(p.get('upstream') or '') or repo_key(p.get('upstream') or '')
+                     or p.get('github_repo') or mapped.get(p['id']) or '').lower()
             if p['id'] != pid and other == repo.lower():
                 out.append(f'{repo} is already in the index as {p["id"]}: https://riir.sharifhsn.dev/projects/{p["id"]}/')
     if pid not in by_id:
@@ -68,29 +70,39 @@ def check_rewrite(path, record, by_id, cache):
     if record.get('remove'):
         if not listed: out.append(f'{record["url"]} is not listed on {p["name"]}, so there is nothing to remove')
         return out
-    repo = github_repo(record['url'])
-    if not repo: return out + ['url must be a github.com repository so the checks can read it']
+    repo = repo_key(record['url'])
+    if not repo: return out + ['url must link to the Git repository itself, such as https://github.com/OWNER/REPO, '
+                               'https://gitlab.com/GROUP/REPO or https://codeberg.org/OWNER/REPO']
     facts = facts_for(repo, cache)
     if not facts or not facts.get('exists'):
-        return out + [f'GitHub repository {repo} was not found or is private']
+        return out + [f'Repository {record["url"]} was not found or is private']
     if facts['full_name'].lower() != repo.lower():
-        out.append(f'The repository moved: use https://github.com/{facts["full_name"]}')
+        out.append(f'The repository moved: use {web_url(facts["full_name"])}')
     if not rust_enough(facts, record['status']):
         need = 'contain Rust' if record['status'] in ('component', 'ported') else \
                'have Rust as its main language, a root Cargo.toml, or at least 30% Rust'
-        out.append(f'{repo} must {need} (GitHub reports {facts["language"]}, '
-                   f'{facts["rust_share"]:.0%} Rust, root Cargo.toml: {facts["root_cargo"]})')
+        measure = 'of source files' if facts.get('measure') == 'files' else 'of code'
+        out.append(f'{repo} must {need} (found mostly {facts["language"]}, {facts["rust_share"]:.0%} Rust {measure}, '
+                   f'root Cargo.toml: {facts["root_cargo"]})')
     if facts.get('archived') and not listed: out.append(f'{repo} is archived; submit a maintained repository')
     return out
 
 
-FACTS = None  # {owner/repo: facts} when the merger runs this offline
+FACTS = None  # {repo key: facts} when the merger runs this offline
+
+
+def web_url(key):
+    return 'https://' + (key if '.' in key.split('/')[0] else 'github.com/' + key)
 
 
 def facts_for(repo, cache):
     if FACTS is not None:
         return next((v for k, v in FACTS.items() if k.lower() == repo.lower()), None)
-    return repo_facts(repo, cache, False)
+    if repo not in cache:
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent/'bot'))
+        from repo_facts import facts
+        cache[repo] = facts(repo)
+    return cache[repo]
 
 
 def check(paths):

@@ -4,7 +4,7 @@ Target: PROJECT_NAME (index id: PROJECT_ID). Its page is https://riir.sharifhsn.
 
 1. Read the project page, then check for work in progress: open pull requests in https://github.com/sharifhsn/rust-rewrite-index that add a `contributions/PROJECT_ID--*.json` file. If someone already covers what you plan to build, contribute to their repository or choose a narrower, clearly different goal.
 2. Pick one milestone you can finish in this session. Name the specific interface you will match: a CLI subset, a file format, a protocol, or a library API. Don't attempt the whole program.
-3. Create a new Cargo project in its own public GitHub repository and push it. Keep `Cargo.toml` at the repository root.
+3. Create a new Cargo project in its own public Git repository (GitHub, GitLab, Codeberg or any other host) and push it. Keep `Cargo.toml` at the repository root.
 4. Claim the project: open a draft pull request to https://github.com/sharifhsn/rust-rewrite-index that adds one file, `contributions/PROJECT_ID--OWNER--REPO.json` (all lowercase), titled `PROJECT_ID: REPO`:
 
 ```json
