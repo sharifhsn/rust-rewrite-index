@@ -36,7 +36,7 @@ File: `contributions/<project>--<owner>--<repo>.json`, all lowercase.
 | `url` | Public GitHub repository with the Rust code. |
 | `status` | One of the statuses below. |
 | `note` | At most 400 characters: what it covers and what is missing. |
-| `contributor` | GitHub username shown as the credit. |
+| `contributor` | GitHub username shown as the credit. Empty (`""`) for an anonymous report. |
 | `submitted` | Date, `YYYY-MM-DD`. |
 | `built_with` | Optional, at most 60 characters: `Claude Code`, `Codex`, `by hand`, and so on. |
 

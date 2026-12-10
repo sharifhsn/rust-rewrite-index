@@ -58,8 +58,9 @@ def _common(record, required, optional):
     if missing: out.append('Missing fields: ' + ', '.join(sorted(missing)))
     if extra: out.append('Unknown fields: ' + ', '.join(sorted(extra)))
     if missing: return out, True
-    if not HANDLE.match(str(record['contributor']).removeprefix('@')):
-        out.append('contributor must be a GitHub username')
+    # An empty contributor is an anonymous report from the site's report form.
+    if record['contributor'] != '' and not HANDLE.match(str(record['contributor']).removeprefix('@')):
+        out.append('contributor must be a GitHub username, or empty')
     try: date.fromisoformat(record['submitted'])
     except (TypeError, ValueError): out.append('submitted must be a YYYY-MM-DD date')
     if 'reason' in record and (not isinstance(record['reason'], str) or not record['reason'].strip() or len(record['reason']) > 400):
@@ -137,7 +138,7 @@ def new_project(record):
     return dict(id=record['project'], name=record['name'], cat=record['category'], summary=record['summary'],
                 architecture='', upstream=record.get('upstream') or record['repo'],
                 github_repo='/'.join(owner_repo), parts=[], cases=[], status='searched',
-                contributor=record['contributor'].removeprefix('@'))
+                contributor=record['contributor'].removeprefix('@'), contributed=True)
 
 
 def apply_project(projects, by_id, record):

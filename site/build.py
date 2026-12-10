@@ -72,11 +72,31 @@ def ui_asset(name):
 css_url=ui_asset('style.css')
 js_url=ui_asset('directory.js')
 preview_url=ui_asset('repo-preview.js')
+report_url=ui_asset('report.js')
 verified_owners=confirmations()
 primer_url=ui_asset('vendor/primer/popover.css')
 preview_data=json.dumps(stars,separators=(',',':'),ensure_ascii=False)
 put('repo-previews.json',preview_data)
 preview_version=hashlib.sha256(preview_data.encode()).hexdigest()[:16]
+def report_index():
+    out=[]
+    for p in ps:
+        original=github_repo(p['upstream']) or (p.get('github_repo') or '').lower() or original_repos.get(p['id']) or ''
+        keys=sorted({github_repo(c['url']) or effort_repos.get(c['url']) or c['url'].rstrip('/').lower() for c in p['cases']})
+        keys=[[k,stars[k]['stars']] if k in stars else [k] for k in keys]
+        row=dict(i=p['id'],n=p['name'])
+        if original:row['g']=original
+        if p['upstream']:row['u']=p['upstream']
+        if keys:row['c']=keys
+        if p['id'] in marks:row['m']=1
+        out.append(row)
+    return json.dumps(out,ensure_ascii=False,separators=(',',':'))
+REPORT_API='https://feedback.sharifhsn.dev'
+report_data=report_index()
+put('report-index.json',report_data)
+report_version=hashlib.sha256(report_data.encode()).hexdigest()[:16]
+def report_script():
+    return f'<script src="{report_url}" data-index="/report-index.json?v={report_version}" data-api="{REPORT_API}" data-pr="{esc(contrib.new_file_url("PROJECT-ID"))}" defer></script>'
 def preview_script():
     return f'<script src="{preview_url}" data-preview-url="/repo-previews.json?v={preview_version}" defer></script>'
 def attempt_anchor(case):
@@ -123,6 +143,7 @@ def page(route,title,desc,content,active=''):
     has_preview=route=='index.html' or route.startswith('projects/')
     popover_styles=f'<link rel="stylesheet" href="{primer_url}">' if has_preview else ''
     script=preview_script() if has_preview else ''
+    if has_preview or route=='contribute/index.html':script+=report_script()
     canonical=BASE+('/'+route.removesuffix('index.html'))
     write=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{esc(canonical)}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{esc(canonical)}"><meta property="og:image" content="{BASE}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Rust Rewrite Index: how many well-known projects still have no Rust rewrite"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{BASE}/og.png"><meta name="theme-color" content="#f7f8f4"><link rel="icon" href="/mark.png">{popover_styles}<link rel="stylesheet" href="{css_url}"></head><body><a class="screen skip" href="#main">Skip to content</a><header><div class="wrap head">{brand(True)}<nav aria-label="Main">{nav}</nav></div></header><main class="wrap" id="main">{content}</main><footer><div class="wrap foot">{brand()}<nav>{link('/all/','Full list')}</nav></div></footer>{script}{PET}</body></html>'''
@@ -225,7 +246,7 @@ def lane_button(lane):
     current=' aria-current="true"' if lane=='next' else ''
     return f'<a class="lane lane-{lane}" data-lane="{lane}"{current} href="{filt(lane=lane)}">{esc(lane_labels[lane])} <span>{counts[lane]}</span></a>'
 quick='<nav class="work-filters" aria-label="Filter by rewrite progress">'+''.join(lane_button(lane) for lane in lane_labels)+'</nav>'
-hero=f'<div class="boardhead"><div><h1>Rewrite leaderboard</h1>{statbox}</div><a class="cta" href="/contribute/">Add your rewrite</a></div>'
+hero=f'<div class="boardhead"><div><h1>Rewrite leaderboard</h1>{statbox}</div><a class="cta" href="/contribute/#report" data-report>Report a Rust effort</a></div>'
 extra_columns={'rustUpdated':('Rust last updated','latest first','oldest first'),'originalUpdated':('Original last updated','latest first','oldest first'),'attempts':('Attempt count','most first','fewest first'),'rustCommits':('Rust commits','most first','fewest first')}
 def choices(attr,items):
     return ''.join(f'<label><input type="checkbox" {attr} value="{esc(key)}"> {esc(title)}</label>' for key,title in items)
@@ -246,10 +267,10 @@ def contribute_bar(p):
         lead=f'<strong>No Rust rewrite of {esc(p["name"])} is on record.</strong>'
     else:
         lead=f'<strong>Have a Rust rewrite of {esc(p["name"])} that isn’t listed?</strong>'
-    buttons=(f'<a class="cta" href="{esc(contrib.new_file_url(k))}">Add your rewrite</a>'
-             f'<a class="cta-quiet" href="{esc(contrib.issue_url("add-rewrite",project=k,title="Rust effort: "+p["name"]))}">Report one without a PR</a>'
-             f'<a class="cta-quiet" href="{esc(contrib.issue_url("fix-entry",project=k,title="Fix entry: "+p["name"]))}">Report a problem</a>')
-    return f'<aside class="contribute" id="contribute" aria-label="Contribute to this entry"><p>{lead} <a href="/contribute/">How submissions work</a></p><div class="contribute-actions">{buttons}</div></aside>'
+    buttons=(f'<a class="cta" href="/contribute/#report" data-report data-project="{esc(k)}" data-pr="{esc(contrib.new_file_url(k))}">Add your rewrite</a>'
+             f'<a class="cta-quiet" href="{esc(contrib.issue_url("fix-entry",project=k,title="Fix entry: "+p["name"]))}">Report a problem</a>'
+             f'<a class="pr-link" href="{esc(contrib.new_file_url(k))}">Open a pull request instead</a>')
+    return f'<aside class="contribute" id="contribute" aria-label="Contribute to this entry"><p>{lead}</p><div class="contribute-actions">{buttons}</div></aside>'
 def tasklink(p,c,issue):
     return f'<article class="record"><div class="meta">{esc(c["name"])} · {esc(issue["label"])}</div><a class="tasktitle" href="{esc(issue["url"])}">{esc(issue["title"])}</a><div class="linkrow">{link(path(p),p["name"]+" project page")}</div></article>'
 for p in ps:
@@ -357,13 +378,13 @@ def contribute_page():
             ('url','The public GitHub repository holding the Rust code.'),
             ('status','<code>underway</code> partial rewrite · <code>implementation</code> drop-in for a named interface · <code>alternative</code> own interface, same job · <code>component</code> Rust inside the original · <code>ported</code> upstream moved to Rust · <code>native</code> built in Rust.'),
             ('note','One sentence, at most 400 characters: what it covers and what is missing.'),
-            ('contributor','Your GitHub username, shown as the credit.'),
+            ('contributor','Your GitHub username, shown as the credit. Empty for an anonymous report.'),
             ('submitted','Today, as YYYY-MM-DD.'),
             ('built_with','Optional. “Claude Code”, “Codex”, “by hand”: shown next to your credit.')]
     if credits:
         verbs=dict(rewrite='added',correction='corrected',removal='removed',project='added the project')
         def credit_line(c):
-            who=link("https://github.com/"+c["handle"],"@"+c["handle"])
+            who=link("https://github.com/"+c["handle"],"@"+c["handle"]) if c["handle"] else 'A site report'
             proj=link(path(byid[c["project"]]),byid[c["project"]]["name"])
             if c['kind']=='project':return f'{who} added {proj}'
             if c['kind']=='correction' and not c['status']:return f'{who} corrected {proj}'
@@ -371,10 +392,8 @@ def contribute_page():
         wall='<ol class="credits">'+''.join(f'<li>{credit_line(c)}<span class="meta">{esc(c["submitted"])}'+(' · '+esc(c['built_with']) if c['built_with'] else '')+'</span></li>' for c in reversed(credits))+'</ol>'
     else:
         wall='<p>No community submissions yet.</p>'
-    body=titleblock('','Add a Rust rewrite',f'Submit a Rust rewrite by adding one JSON file to the index’s GitHub repository from your browser. Your GitHub name is shown next to it. {sum(p["status"]=="searched" for p in ps)} indexed projects have no Rust rewrite on record.')
-    body+=f'''<div class="paths">
-<section><h2>You wrote a Rust rewrite</h2><p>Open the project’s page and press <b>Add your rewrite</b>. GitHub opens a prefilled file in your browser. Fill in your repository, press <b>Propose changes</b>, and GitHub makes the fork and the pull request for you.</p><p>{link("/all/","Find the project")} · {link(contrib.new_file_url("PROJECT-ID"),"Blank file")}</p></section>
-<section><h2>Someone else’s rewrite is missing</h2><p>Fill in a short issue form. A maintainer checks the repository and adds it.</p><p>{link(contrib.issue_url("add-rewrite"),"Report a Rust effort")}</p></section>
+    body=titleblock('','Add a Rust rewrite','')
+    body+=f'''<div class="report-start" id="report"><a class="cta" href="#report" data-report>Report a Rust effort</a><a class="pr-link" href="{esc(contrib.new_file_url("PROJECT-ID"))}">Open a pull request instead</a></div><div class="paths">
 <section><h2>An entry is wrong</h2><p>Press <b>Correct this entry</b> under the rewrite. GitHub opens its file with the current values; change the status or note, or add <code>"remove": true</code> and a <code>"reason"</code>.</p><p>{link(contrib.issue_url("fix-entry"),"Report a problem instead")}</p></section>
 <section><h2>The project is missing</h2><p>Add one file describing the original project. Rewrites of it can go in the same pull request.</p><p>{link(contrib.new_project_url(),"Add a project")}</p></section></div>
 <section class="prose"><h2>Popular projects with no Rust rewrite</h2><ul class="targets">{"".join(target(p) for p in unclaimed)}</ul><p>{link(filt(lane="red"),"All projects with no attempt found")}</p></section>

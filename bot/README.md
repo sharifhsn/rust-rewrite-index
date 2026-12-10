@@ -13,3 +13,5 @@ systemctl --user daemon-reload && systemctl --user enable --now riir-bot.timer
 Run once by hand with `python3 bot/merge.py --dry-run`, or `--pr N` for one pull request. Each run appends to `~/.local/state/riir-bot/runs.jsonl`.
 
 It needs `gh` signed in with merge rights, `bwrap` for the sandbox, `claude` for reviews and `deploy-site` for the deploy.
+
+Effort reports from the site's report form arrive as issues labelled `effort`, filed by the feedback Worker as `sharifhsn`. Test that lane offline with a fixture and a scratch checkout: `RIIR_BOT_CLONE=DIR RIIR_BOT_STATE=DIR RIIR_BOT_INDEX=site/dist/report-index.json python3 bot/merge.py --dry-run --issues issues.json`.
