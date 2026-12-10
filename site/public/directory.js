@@ -137,7 +137,7 @@
     const width = frame.clientWidth;
     const compact = width < 610, medium = width < 850;
     table.dataset.layout = compact ? 'compact' : medium ? 'medium' : 'wide';
-    const base = compact ? ['1.45fr','1fr','.76fr'] : medium
+    const base = compact ? ['1.4fr','.85fr','.9fr'] : medium
       ? ['30px','1.35fr','1.15fr','1fr','.76fr']
       : ['32px','1.4fr','1.2fr','1fr','1fr','.78fr'];
     let available = width - (compact ? 610 : medium ? 570 : 835);
