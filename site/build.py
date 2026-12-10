@@ -160,7 +160,7 @@ for p in ps:
 wins=[p for p in ps if p['status'] in ('ported','implementation')]
 summary='Documented Rust ports, partial rewrites and alternatives across applications, infrastructure and libraries.'
 remaining=queue_size-reviewed_count
-stats=[(len(ps),'projects',filt(lane='all')),(len(wins),'ports and reimplementations',filt(status='wins')),(sum(p['status']=='searched' for p in ps),'with no Rust rewrite yet',filt(lane='red'))]
+stats=[(len(ps),'projects',filt(lane='all')),(len(wins),'ports & reimplementations',filt(status='wins')),(sum(p['status']=='searched' for p in ps),'no attempt found',filt(lane='red'))]
 statbox='<div class="tally">'+''.join(f'<a href="{u}"><strong>{n}</strong> {esc(t)}</a>' for n,t,u in stats)+'</div>'
 def option(k,v,selected=False):
     attr=' selected' if selected else ''
@@ -246,7 +246,7 @@ def lane_button(lane):
     current=' aria-current="true"' if lane=='next' else ''
     return f'<a class="lane lane-{lane}" data-lane="{lane}"{current} href="{filt(lane=lane)}">{esc(lane_labels[lane])} <span>{counts[lane]}</span></a>'
 quick='<nav class="work-filters" aria-label="Filter by rewrite progress">'+''.join(lane_button(lane) for lane in lane_labels)+'</nav>'
-hero=f'<div class="boardhead"><div><h1>Rewrite leaderboard</h1>{statbox}</div><a class="cta" href="/contribute/#report" data-report>Report a Rust effort</a></div>'
+hero=f'<div class="boardhead"><div><h1>Leaderboard</h1>{statbox}</div><a class="cta" href="/contribute/#report" data-report>Report a Rust effort</a></div>'
 extra_columns={'rustUpdated':('Rust last updated','latest first','oldest first'),'originalUpdated':('Original last updated','latest first','oldest first'),'attempts':('Attempt count','most first','fewest first'),'rustCommits':('Rust commits','most first','fewest first')}
 def choices(attr,items):
     return ''.join(f'<label><input type="checkbox" {attr} value="{esc(key)}"> {esc(title)}</label>' for key,title in items)
@@ -255,30 +255,27 @@ language_menu='<details class="table-menu" id="lang-menu"><summary>Languages</su
 column_menu='<details class="table-menu" id="column-menu"><summary>Columns</summary><fieldset><legend>Show additional columns</legend>'+choices('data-column',[(key,v[0]) for key,v in extra_columns.items()])+'</fieldset></details>'
 extra_sorts=''.join(option(key+'-'+direction,spec[0]+' · '+caption) for key,spec in extra_columns.items() for direction,caption in [('desc',spec[1]),('asc',spec[2])])
 extra_headers=''.join(f'<th hidden scope="col" data-extra="{key}"><button class="sort-head" data-sort-by="{key}">{esc(v[0])} <span aria-hidden="true">↕</span></button></th>' for key,v in extra_columns.items())
-directory=f'''<section class="dir" id="directory">{quick}<form class="filterbar" role="search" onsubmit="return false"><label class="search"><span class="screen">Search projects or Rust efforts</span><input type="search" id="query" placeholder="Find a project or Rust effort" autocomplete="off"><kbd aria-hidden="true">/</kbd></label><label class="select"><span class="screen">Category</span><select id="category">{option('','All categories')}{''.join(option(c,c) for c in cats)}</select></label><label class="select"><span class="screen">Rewrite status</span><select id="status">{option('','All statuses')}{option('wins','Ports and reimplementations')}{''.join(option(k,v) for k,v in labels.items())}</select></label><label class="select sort-picker"><span class="screen">Sort projects</span><select id="sort">{option('index','Index order')}{option('original-desc','Original stars · most first',True)}{option('original-asc','Original stars · fewest first')}{option('rust-desc','Rust stars · most first')}{option('rust-asc','Rust stars · fewest first')}{extra_sorts}</select></label></form>
+directory=f'''<section class="dir" id="directory">{quick}<form class="filterbar" role="search" onsubmit="return false"><label class="search"><span class="screen">Search projects or Rust efforts</span><input type="search" id="query" placeholder="Search" autocomplete="off"><kbd aria-hidden="true">/</kbd></label><label class="select"><span class="screen">Category</span><select id="category">{option('','All categories')}{''.join(option(c,c) for c in cats)}</select></label><label class="select"><span class="screen">Rewrite status</span><select id="status">{option('','All statuses')}{option('wins','Ports and reimplementations')}{''.join(option(k,v) for k,v in labels.items())}</select></label><label class="select sort-picker"><span class="screen">Sort projects</span><select id="sort">{option('index','Index order')}{option('original-desc','Original stars · most first',True)}{option('original-asc','Original stars · fewest first')}{option('rust-desc','Rust stars · most first')}{option('rust-asc','Rust stars · fewest first')}{extra_sorts}</select></label></form>
 <div class="table-tools">{language_menu}{column_menu}<span id="language-chips" aria-live="polite"></span></div><div class="listinfo"><span id="result" aria-live="polite">1–{min(30,len(default_rows))} of {len(default_rows)}</span><button id="clear" hidden>Clear filters</button></div>
-<div class="table-scroll"><table class="directory"><thead><tr><th scope="col" class="rownum">#</th><th scope="col"><button type="button" class="sort-head" data-sort-by="original" aria-label="Sort by original project stars">Original project <span aria-hidden="true">↕</span></button></th><th scope="col"><button type="button" class="sort-head" data-sort-by="rust" aria-label="Sort by Rust effort stars">Rust effort <span aria-hidden="true">↕</span></button></th><th scope="col">Status</th><th scope="col">Category</th><th scope="col">Tags</th>{extra_headers}</tr></thead><tbody id="rows">{''.join(tablerow(r,n) for n,r in enumerate(default_rows[:30],1))}</tbody></table></div><p id="empty" class="empty" hidden>No projects match these filters.</p><div class="pager"><a href="/all/">Full list</a><button id="previous" disabled>Previous</button><span id="page"></span><button id="next">Next</button></div><noscript>{link('/all/','Browse all projects without JavaScript')}</noscript></section>'''
+<div class="table-scroll"><table class="directory"><thead><tr><th scope="col" class="rownum">#</th><th scope="col"><button type="button" class="sort-head" data-sort-by="original" aria-label="Sort by original project stars">Original project <span aria-hidden="true">↕</span></button></th><th scope="col"><button type="button" class="sort-head" data-sort-by="rust" aria-label="Sort by Rust effort stars">Rust effort <span aria-hidden="true">↕</span></button></th><th scope="col">Status</th><th scope="col">Category</th><th scope="col">Tags</th>{extra_headers}</tr></thead><tbody id="rows">{''.join(tablerow(r,n) for n,r in enumerate(default_rows[:30],1))}</tbody></table></div><p id="empty" class="empty" hidden>No matches</p><div class="pager"><a href="/all/">Full list</a><button id="previous" disabled>Previous</button><span id="page"></span><button id="next">Next</button></div><noscript>{link('/all/','Full list')}</noscript></section>'''
 star_counts={key:{'url':v['url'],'stars':v['stars'],'checked':v['checked'],'short':compact_count(v['stars']),'updated':(v.get('lastCommit') or '')[:10],'commits':v.get('commits')} for key,v in stars.items()}
 payload=json.dumps({'labels':plain_data(labels),'rows':plain_data(rows),'stars':star_counts,'marks':language_marks,'statusLanes':lanes},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
 page('index.html','Rust Rewrite Index · Software rewrites and alternatives',summary,hero+directory+'<script type="application/json" id="directory-data">'+payload+f'</script><script src="{js_url}" defer></script>','Leaderboard')
 def contribute_bar(p):
     k=p['id']
-    if p['status']=='searched':
-        lead=f'<strong>No Rust rewrite of {esc(p["name"])} is on record.</strong>'
-    else:
-        lead=f'<strong>Have a Rust rewrite of {esc(p["name"])} that isn’t listed?</strong>'
-    buttons=(f'<a class="cta" href="/contribute/#report" data-report data-project="{esc(k)}" data-pr="{esc(contrib.new_file_url(k))}">Add your rewrite</a>'
+    lead=f'<p>{tag("searched")}</p>' if p['status']=='searched' else ''
+    buttons=(f'<a class="cta" href="/contribute/#report" data-report data-project="{esc(k)}" data-pr="{esc(contrib.new_file_url(k))}">Add rewrite</a>'
              f'<a class="cta-quiet" href="{esc(contrib.issue_url("fix-entry",project=k,title="Fix entry: "+p["name"]))}">Report a problem</a>'
-             f'<a class="pr-link" href="{esc(contrib.new_file_url(k))}">Open a pull request instead</a>')
-    return f'<aside class="contribute" id="contribute" aria-label="Contribute to this entry"><p>{lead}</p><div class="contribute-actions">{buttons}</div></aside>'
+             f'<a class="pr-link" href="{esc(contrib.new_file_url(k))}">Pull request</a>')
+    return f'<aside class="contribute" id="contribute" aria-label="Contribute to this entry">{lead}<div class="contribute-actions">{buttons}</div></aside>'
 def tasklink(p,c,issue):
-    return f'<article class="record"><div class="meta">{esc(c["name"])} · {esc(issue["label"])}</div><a class="tasktitle" href="{esc(issue["url"])}">{esc(issue["title"])}</a><div class="linkrow">{link(path(p),p["name"]+" project page")}</div></article>'
+    return f'<article class="record"><div class="meta">{esc(c["name"])} · {esc(issue["label"])}</div><a class="tasktitle" href="{esc(issue["url"])}">{esc(issue["title"])}</a><div class="linkrow">{link(path(p),p["name"])}</div></article>'
 for p in ps:
     k=p['id'];st=p['status']; cat=p['cat']
     crumb=f'<nav class="breadcrumb" aria-label="Breadcrumb">{link("/#directory","Directory")} / {link(filt(category=cat),cat)}</nav>'
     head=titleblock(labels[st],p['name'],p['summary'])
     head+=contribute_bar(p)
-    section='<section><h2>Project structure</h2>'
+    section='<section><h2>Structure</h2>'
     if p['architecture']:section+=f'<p>{esc(p["architecture"])}</p>'
     elif p.get('overview'):section+=f'<p>{esc(p["overview"])}</p>'
     tree=p.get('layout',{})
@@ -288,7 +285,7 @@ for p in ps:
         files=[(n,'source file') for n in tree['files']]
         sample=(dirs[:5]+files[:max(2,6-len(dirs))])[:7]
         if sample:
-            section+='<h3>Inside the source tree</h3><ul class="parts">'+''.join('<li><code>'+link(base+quote(n),n)+'</code> · '+esc(description)+'</li>' for n,description in sample)+'</ul>'
+            section+='<h3>Source tree</h3><ul class="parts">'+''.join('<li><code>'+link(base+quote(n),n)+'</code> · '+esc(description)+'</li>' for n,description in sample)+'</ul>'
         langs=', '.join(f'{language} ({count:,})' for language,count in tree['languages'][:5])
     if p['parts']:
         section+='<h3>Packages</h3><ul class="parts">'+''.join(f'<li><code>{esc(n)}</code> · {esc(d)}</li>' for n,d in p['parts'][:6])+'</ul>'
@@ -299,7 +296,7 @@ for p in ps:
     evidence=''
     if not p['cases'] and not p.get('review'):
         terms=quote(p['name']+' language:Rust')
-        evidence+=f'<p>{link("https://github.com/search?type=repositories&q="+terms,"Search public Rust repositories")}</p>'
+        evidence+=f'<p>{link("https://github.com/search?type=repositories&q="+terms,"Search Rust repositories")}</p>'
     if tree and tree['languages']:
         rust_count=dict(tree['languages']).get('Rust',0)
         if rust_count:
@@ -328,24 +325,24 @@ for p in ps:
             credit=f'<p class="credit">Added by {link("https://github.com/"+c["contributor"],"@"+c["contributor"])}{built}</p>'
         elif c.get('corrected_by'):
             credit=f'<p class="credit">Corrected by {link("https://github.com/"+c["corrected_by"],"@"+c["corrected_by"])}</p>'
-        attempts+=f'<article class="record" id="{attempt_anchor(c)}"><span class="attempt-rank">#{rank}</span> {tag(c["status"])}<h3 class="repo-heading">{link(repo,c["name"])}{badge}</h3><p>{esc(c["note"])}</p>{facts}{credit}<div class="linkrow">{source_link(repo,key)}{extra}{link(contrib.edit_file_url(k,c),'Correct this entry')}</div>{'<span class="meta">Archived</span>' if c['archived'] and not facts else ''}{history}{attribution}</article>'
+        attempts+=f'<article class="record" id="{attempt_anchor(c)}"><span class="attempt-rank">#{rank}</span> {tag(c["status"])}<h3 class="repo-heading">{link(repo,c["name"])}{badge}</h3><p>{esc(c["note"])}</p>{facts}{credit}<div class="linkrow">{source_link(repo,key)}{extra}{link(contrib.edit_file_url(k,c),'Correct entry')}</div>{'<span class="meta">Archived</span>' if c['archived'] and not facts else ''}{history}{attribution}</article>'
     attempts+='</section>'
     discovery=p.get('discovery')
     if discovery:
         discussion=discovery['discussion']; mention=discovery['mention']
-        evidence+=f'<p>Mentioned in {link(mention["url"],mention["title"])}.</p><p>{esc(discussion["note"])} {link(discussion["url"],discussion["title"])}</p><ul>'+''.join('<li>'+link(r['url'],r['title'])+' · '+esc(r['date'])+'</li>' for r in discovery['submissions'])+'</ul>'
+        evidence+=f'<p>Mentioned in {link(mention["url"],mention["title"])}.</p><p>{link(discussion["url"],discussion["title"])}</p><details class="note"><summary>Note</summary><p>{esc(discussion["note"])}</p></details><ul>'+''.join('<li>'+link(r['url'],r['title'])+' · '+esc(r['date'])+'</li>' for r in discovery['submissions'])+'</ul>'
     if evidence:attempts+='<section><h2>Discussion</h2>'+evidence+'</section>'
     tasks=[(c,it) for c in p['cases'] for it in c['issues']]
-    taskshtml='<section><h2>Open upstream work</h2>'+''.join(tasklink(p,c,it) for c,it in tasks)+'</section>' if tasks else ''
+    taskshtml='<section><h2>Upstream work</h2>'+''.join(tasklink(p,c,it) for c,it in tasks)+'</section>' if tasks else ''
     aside='<div class="aside">'
     original_key=github_repo(p['upstream']) or (p.get('github_repo') or '').lower() or original_repos.get(k)
     if original_key in stars:
-        aside+='<h3>Original repository</h3><p class="repo-name">'+link(stars[original_key]['url'],stars[original_key]['fullName'])+'</p>'+repo_facts(original_key,full=True)
+        aside+='<h3>Original</h3><p class="repo-name">'+link(stars[original_key]['url'],stars[original_key]['fullName'])+'</p>'+repo_facts(original_key,full=True)
     aside+='<h3>Links</h3><ul>'
-    if p['upstream']:aside+='<li>'+link(p['upstream'],'Upstream project')+'</li>'
-    if p.get('source'):aside+='<li>'+link(p['source'],'Debian source package')+'</li><li>'+link(p['tree'],'Browse source files')+'</li>'
+    if p['upstream']:aside+='<li>'+link(p['upstream'],'Upstream')+'</li>'
+    if p.get('source'):aside+='<li>'+link(p['source'],'Debian source package')+'</li><li>'+link(p['tree'],'Source files')+'</li>'
     aside+='</ul>'
-    aside+=f'<h3>More in this category</h3>{link(filt(category=cat),cat)}</div>'
+    aside+=f'<h3>Category</h3>{link(filt(category=cat),cat)}</div>'
     page(f'projects/{k}/index.html',p['name']+' · Rust Rewrite Index',p['summary'],crumb+head+'<div class="detail"><div>'+attempts+section+'</div>'+aside+'</div>')
 category_rows=[]
 for cat in cats:
@@ -354,16 +351,16 @@ for cat in cats:
     pending=sum(p['status']=='searched' or any(c['status']=='underway' for c in p['cases']) for p in members)
     category_rows.append((completed,len(members),pending,cat))
 rank=''.join(f'<tr><td>{link(filt(category=cat),cat)}</td><td>{completed}</td><td>{link(filt(category=cat,lane="next"),str(pending))}</td><td>{total}</td></tr>' for completed,total,pending,cat in sorted(category_rows,key=lambda r:(-r[0],r[3])))
-score=titleblock('','Progress by category','')
+score=titleblock('','By category','')
 score+='<table class="rank"><thead><tr><th>Category</th><th>Ports &amp; reimplementations</th><th>Next projects</th><th>Total</th></tr></thead><tbody>'+rank+'</tbody></table>'
 score+='<div class="sectionhead"><h2>Upstream ports</h2></div><ul class="alllinks">'+''.join('<li>'+project_link(p)+'</li>' for p in wins if p['status']=='ported')+'</ul>'
 page('scoreboard/index.html','Progress by category · Rust Rewrite Index','Project counts and rewrite targets by systems category.',score,'By category')
-from crate_pages import render as render_statistics
+from crate_pages import render as render_statistics, tip, TIP_JS
 stat_routes=render_statistics(ps,effort_repos,page,path,put)
-allpage=titleblock('Complete directory','All projects',f'Browse {len(ps)} named projects across {len(cats)} systems categories.')
+allpage=titleblock('Complete directory','All projects',f'{len(ps)} projects · {len(cats)} categories')
 for cat in cats:
     items=[p for p in ps if p['cat']==cat]
-    allpage+=f'<section><div class="sectionhead"><h2>{esc(cat)}</h2><span class="meta">{len(items)} projects</span></div><ul class="alllinks">'+''.join('<li>'+project_link(p)+'</li>' for p in items)+'</ul></section>'
+    allpage+=f'<section><div class="sectionhead"><h2>{esc(cat)}</h2><span class="meta">{len(items)} project{"s"*(len(items)!=1)}</span></div><ul class="alllinks">'+''.join('<li>'+project_link(p)+'</li>' for p in items)+'</ul></section>'
 page('all/index.html','All projects · Rust Rewrite Index','Complete categorized directory of indexed systems projects.',allpage)
 def contribute_page():
     prompt=(ROOT/'AGENT-PROMPT.md').read_text()
@@ -374,13 +371,13 @@ def contribute_page():
         return f'<li>{project_link(p,path(p)+"#contribute")}{starlink(key)}</li>'
     example=contrib.template(unclaimed[0]['id'],name='my-rewrite',url='https://github.com/octocat/my-rewrite')
     fields=[('project','The id in the project page URL: riir.sharifhsn.dev/projects/<b>ID</b>/. It must already be in the index.'),
-            ('name','Your repository or crate name.'),
+            ('name','Repository or crate name.'),
             ('url','The public GitHub repository holding the Rust code.'),
             ('status','<code>underway</code> partial rewrite · <code>implementation</code> drop-in for a named interface · <code>alternative</code> own interface, same job · <code>component</code> Rust inside the original · <code>ported</code> upstream moved to Rust · <code>native</code> built in Rust.'),
             ('note','One sentence, at most 400 characters: what it covers and what is missing.'),
-            ('contributor','Your GitHub username, shown as the credit. Empty for an anonymous report.'),
+            ('contributor','GitHub username, shown as the credit. Empty for an anonymous report.'),
             ('submitted','Today, as YYYY-MM-DD.'),
-            ('built_with','Optional. “Claude Code”, “Codex”, “by hand”: shown next to your credit.')]
+            ('built_with','Optional. “Claude Code”, “Codex”, “by hand”: shown next to the credit.')]
     if credits:
         verbs=dict(rewrite='added',correction='corrected',removal='removed',project='added the project')
         def credit_line(c):
@@ -391,20 +388,23 @@ def contribute_page():
             return f'{who} {verbs[c["kind"]]} {link(c["url"],c["name"])} for {proj}'+(' '+tag(c['status']) if c['kind']=='rewrite' else '')
         wall='<ol class="credits">'+''.join(f'<li>{credit_line(c)}<span class="meta">{esc(c["submitted"])}'+(' · '+esc(c['built_with']) if c['built_with'] else '')+'</span></li>' for c in reversed(credits))+'</ol>'
     else:
-        wall='<p>No community submissions yet.</p>'
-    body=titleblock('','Add a Rust rewrite','')
-    body+=f'''<div class="report-start" id="report"><a class="cta" href="#report" data-report>Report a Rust effort</a><a class="pr-link" href="{esc(contrib.new_file_url("PROJECT-ID"))}">Open a pull request instead</a></div><div class="paths">
-<section><h2>An entry is wrong</h2><p>Press <b>Correct this entry</b> under the rewrite. GitHub opens its file with the current values; change the status or note, or add <code>"remove": true</code> and a <code>"reason"</code>.</p><p>{link(contrib.issue_url("fix-entry"),"Report a problem instead")}</p></section>
-<section><h2>The project is missing</h2><p>Add one file describing the original project. Rewrites of it can go in the same pull request.</p><p>{link(contrib.new_project_url(),"Add a project")}</p></section></div>
-<section class="prose"><h2>Popular projects with no Rust rewrite</h2><ul class="targets">{"".join(target(p) for p in unclaimed)}</ul><p>{link(filt(lane="red"),"All projects with no attempt found")}</p></section>
-<section class="prose" id="agent"><h2>Prompt for a coding agent</h2><p>Paste this into Claude Code, Codex or any coding agent. Replace <code>PROJECT_NAME</code>, <code>PROJECT_ID</code>, <code>OWNER</code>, <code>REPO</code> and <code>AGENT_NAME</code>. It asks for one tested milestone, an honest README and a submission file.</p><div class="prompt-box"><button type="button" class="copy" data-copy="agent-prompt">Copy prompt</button><pre id="agent-prompt">{esc(prompt)}</pre></div></section>
-<section class="prose" id="format"><h2>The submission file</h2><p>Add one file, <code>contributions/&lt;project&gt;--&lt;owner&gt;--&lt;repo&gt;.json</code>, all lowercase:</p><pre>{esc(example)}</pre><table class="fields"><tbody>{"".join(f"<tr><th scope=row><code>{k}</code></th><td>{v}</td></tr>" for k,v in fields)}</tbody></table>
-<h3>What is checked before merging</h3><ul><li>The file parses, uses only these fields, and names a project in the index or added in the same pull request.</li><li>The GitHub repository exists, is public, isn’t archived, and isn’t already listed for that project.</li><li>It is Rust: mainly Rust, a <code>Cargo.toml</code> at the root, or at least 30% Rust. A <code>component</code> or <code>ported</code> entry needs Rust inside the original repository.</li><li>The site still builds and passes its link and record checks.</li></ul><p>A pull request that only changes files in <code>contributions/</code> and passes these checks is merged and live within a few minutes. If a check fails, the pull request gets a comment saying what to fix. The status describes scope; a small, honest <code>underway</code> entry is welcome. {link("https://github.com/"+contrib.REPO+"/blob/"+contrib.BRANCH+"/CONTRIBUTING.md","Full contributing guide")}</p></section>
+        wall='<p>None yet.</p>'
+    body=titleblock('','Contribute','')
+    fix_tip='Press Correct entry under the rewrite. GitHub opens its file with the current values; change the status or note, or add "remove": true and a "reason".'
+    missing_tip='Add one file describing the original project. Rewrites of it can go in the same pull request.'
+    red=sum(p['status']=='searched' for p in ps)
+    body+=f'''<div class="report-start" id="report"><a class="cta" href="#report" data-report>Report a Rust effort</a><a class="pr-link" href="{esc(contrib.new_file_url("PROJECT-ID"))}">Pull request</a></div><div class="paths">
+<section><h2>{tip('Fix an entry',fix_tip,'tip-fix')}</h2><p>{link(contrib.issue_url("fix-entry"),"Report a problem")}</p></section>
+<section><h2>{tip('Missing project',missing_tip,'tip-missing')}</h2><p>{link(contrib.new_project_url(),"Add a project")}</p></section></div>
+<section class="prose"><h2>No rewrite yet</h2><ul class="targets">{"".join(target(p) for p in unclaimed)}</ul><p>{link(filt(lane="red"),f"All {red}")}</p></section>
+<section class="prose" id="agent"><h2>Agent prompt</h2><p>Replace <code>PROJECT_NAME</code>, <code>PROJECT_ID</code>, <code>OWNER</code>, <code>REPO</code> and <code>AGENT_NAME</code>.</p><div class="prompt-box"><button type="button" class="copy" data-copy="agent-prompt">Copy prompt</button><details class="prompt-more"><summary>Show</summary><pre id="agent-prompt">{esc(prompt)}</pre></details></div></section>
+<section class="prose" id="format"><details class="section-more"><summary><h2>Submission file</h2></summary><p>Add one file, <code>contributions/&lt;project&gt;--&lt;owner&gt;--&lt;repo&gt;.json</code>, all lowercase:</p><pre>{esc(example)}</pre><table class="fields"><tbody>{"".join(f"<tr><th scope=row><code>{k}</code></th><td>{v}</td></tr>" for k,v in fields)}</tbody></table>
+<h3>Checks</h3><ul><li>The file parses, uses only these fields, and names a project in the index or added in the same pull request.</li><li>The GitHub repository exists, is public, isn’t archived, and isn’t already listed for that project.</li><li>It is Rust: mainly Rust, a <code>Cargo.toml</code> at the root, or at least 30% Rust. A <code>component</code> or <code>ported</code> entry needs Rust inside the original repository.</li><li>The site still builds and passes its link and record checks.</li></ul><p>A pull request that only changes files in <code>contributions/</code> and passes these checks is merged and live within a few minutes. If a check fails, the pull request gets a comment saying what to fix. {link("https://github.com/"+contrib.REPO+"/blob/"+contrib.BRANCH+"/CONTRIBUTING.md","Contributing guide")}</p></details></section>
 <section class="prose" id="contributors"><h2>Contributors</h2>{wall}</section>'''
     script='''<script>for(const b of document.querySelectorAll('button.copy'))b.addEventListener('click',async()=>{const t=document.getElementById(b.dataset.copy).textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.copy));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Selected · press Ctrl+C'}setTimeout(()=>b.textContent='Copy prompt',2500)})</script>'''
-    page('contribute/index.html','Contribute · Rust Rewrite Index','Add your Rust rewrite to the index with one prefilled file, or report a missing effort or a wrong entry.',body+script,'Contribute')
+    page('contribute/index.html','Contribute · Rust Rewrite Index','Add your Rust rewrite to the index with one prefilled file, or report a missing effort or a wrong entry.',body+script+TIP_JS,'Contribute')
 contribute_page()
-page('404.html','Page not found · Rust Rewrite Index','Return to the directory.',titleblock('404','Page not found','This address is outside the current index.')+link('/','Browse the project directory'))
+page('404.html','Page not found · Rust Rewrite Index','Return to the directory.',titleblock('404','Not found','')+link('/','Leaderboard'))
 for file in ('mark.png','processor.png','og.png'):
     shutil.copyfile(ROOT/'public'/file,OUT/file)
 shutil.copytree(ROOT/'public/vendor',OUT/'vendor',dirs_exist_ok=True)

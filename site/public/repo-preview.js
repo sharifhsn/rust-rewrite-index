@@ -104,7 +104,7 @@
   }
   function fillOwner(link) {
     box.replaceChildren(el('strong','Verified upstream effort · '+link.dataset.owned,'preview-name'),
-                        el('p',link.dataset.note,'preview-description'),el('small','Open the checkmark for the source.','preview-date'));
+                        el('p',link.dataset.note,'preview-description'));
   }
   function place() {
     if (card.hidden || !trigger) return;

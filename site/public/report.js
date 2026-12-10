@@ -171,7 +171,7 @@
   const head = h('div', { class: 'r-head' }, h('h2', { id: 'report-title' }, 'Report a Rust effort'),
     h('button', { type: 'button', class: 'r-close', 'aria-label': 'Close', onclick: () => dlg.close() }, '×'));
   const body = h('div', { class: 'r-body' });
-  const prLink = h('a', { class: 'pr-link', href: PR }, 'Open a pull request instead');
+  const prLink = h('a', { class: 'pr-link', href: PR }, 'Pull request');
   dlg.append(head, body, h('div', { class: 'r-foot' }, prLink));
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
   dlg.addEventListener('keydown', e => {   // keep Tab inside the dialog
@@ -184,7 +184,7 @@
   });
 
   const rustCombo = combo({
-    label: 'Rust repository', placeholder: 'Search GitHub for the Rust repository',
+    label: 'Rust repository', placeholder: 'Search GitHub',
     search: async (q, partial) => {
       // Efforts the index already lists come first: GitHub's search skips owner names such as "uutils".
       let local = [];
@@ -202,7 +202,7 @@
     render: repoRow, pick: r => pickRust(r),
   });
   const origCombo = combo({
-    label: 'Original project', placeholder: 'Search for the original project',
+    label: 'Original project', placeholder: 'Search projects',
     search: async (q, partial) => {
       const idx = await loadIndex(), n = norm(q), lq = q.toLowerCase();
       const local = idx.rows.filter(p => norm(p.n).includes(n) || p.i.includes(lq) || (p.g || '').includes(lq))
