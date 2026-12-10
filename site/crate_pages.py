@@ -48,6 +48,20 @@ def efforts(ps, effort_repos):
     return out
 
 
+TOML_TIP = 'Share of rewrites naming the crate in the root or a member Cargo.toml. A workspace counts once.'
+LOCK_TIP = 'Share of rewrites with the crate anywhere in Cargo.lock.'
+# Escape hides an open tooltip (WCAG 1.4.13); moving the pointer or focus away resets it.
+TIP_JS = ('<script>addEventListener("keydown",e=>{if(e.key=="Escape")document.querySelectorAll(".tip:hover,.tip:focus")'
+          '.forEach(t=>t.classList.add("tipoff"))});addEventListener("pointerover",e=>{if(!e.target.closest(".tipoff"))'
+          'document.querySelectorAll(".tipoff").forEach(t=>t.classList.remove("tipoff"))});'
+          'addEventListener("focusin",()=>document.querySelectorAll(".tipoff").forEach(t=>t.classList.remove("tipoff")))</script>')
+
+
+def tip(label, text, id):
+    return (f'<span class="tip" tabindex="0" aria-describedby="{id}">{label}'
+            f'<span class="tipbox" role="tooltip" id="{id}">{esc(text)}</span></span>')
+
+
 def render(ps, effort_repos, page, project_path, write_json):
     """Write statistics/index.html and one page per crate entry; return their routes."""
     cache_file = ROOT / 'crate-deps.json'
@@ -80,7 +94,7 @@ def render(ps, effort_repos, page, project_path, write_json):
             path = file_of(key)
             only = known[key]['projects']
             row = f'<a class="rowlink" href="{esc(project_path(only[0]))}" aria-label="{esc(only[0]["name"])} page"></a>' if len(only) == 1 else ''
-            body += ('<tr class="rowlinked">' if row else '<tr>') + f'<td>{effort}{row}</td><td>{projects}</td><td><a href="{esc(blob(rec, path))}"><code>{esc(path)}</code></a> <span class="meta">{rec["sha"][:7]}</span></td></tr>'
+            body += ('<tr class="rowlinked">' if row else '<tr>') + f'<td>{effort}{row}</td><td>{projects}</td><td><a href="{esc(blob(rec, path))}" title="{rec["sha"][:7]}"><code>{esc(path)}</code></a></td></tr>'
         return '<table class="deplist"><thead><tr><th>Rust effort</th><th>Project</th><th>Manifest</th></tr></thead><tbody>' + body + '</tbody></table>'
 
     nav = '<nav class="linkrow statnav" aria-label="Categories">' + ''.join(
@@ -99,12 +113,12 @@ def render(ps, effort_repos, page, project_path, write_json):
             head = (f'<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/statistics/">Statistics</a> / '
                     f'<a href="/statistics/#{slug(cat)}">{esc(cat)}</a></nav>'
                     f'<div class="pagehead"><h1>{esc(label)}</h1><p>{names} · read {when}</p></div>')
-            body = (f'<section class="prose" id="toml"><h2>Cargo.toml · {len(direct)} of {len(toml)} · {pct(len(direct), len(toml))}</h2>'
+            body = (f'<section class="prose" id="toml"><h2>{tip('Cargo.toml', TOML_TIP, 'tip-toml')} · {len(direct)} of {len(toml)} · {pct(len(direct), len(toml))}</h2>'
                     + listing(direct, lambda k: next(cache[k]['deps'][c] for c in crates if c in cache[k]['deps'])) + '</section>'
-                    f'<section class="prose" id="lock"><h2>Cargo.lock · {len(anywhere)} of {len(lock)} · {pct(len(anywhere), len(lock))}</h2>'
+                    f'<section class="prose" id="lock"><h2>{tip('Cargo.lock', LOCK_TIP, 'tip-lock')} · {len(anywhere)} of {len(lock)} · {pct(len(anywhere), len(lock))}</h2>'
                     + listing(anywhere, lambda k: 'Cargo.lock') + '</section>')
             page(f'statistics/{slug(crates[0])}/index.html', f'{label} · Statistics · Rust Rewrite Index',
-                 f'Rust rewrites that depend on {label}.', head + body, 'Statistics')
+                 f'Rust rewrites that depend on {label}.', head + body + TIP_JS, 'Statistics')
         rows = sorted((r for r in rows if r[0] or r[1]), key=lambda r: (-r[0], -r[1], r[2]))
         top = max([r[0] / len(toml) for r in rows if toml] + [r[1] / len(lock) for r in rows if lock] + [1e-9])
         trs = ''
@@ -115,12 +129,10 @@ def render(ps, effort_repos, page, project_path, write_json):
                     f'<td><a class="statval" href="{route}#toml">{pct(d, len(toml))}<small>{d}</small></a><span class="statbar" style="width:{dp:.1f}%"></span></td>'
                     f'<td><a class="statval" href="{route}#lock">{pct(a, len(lock))}<small>{a}</small></a><span class="statbar statbar-lock" style="width:{ap:.1f}%"></span></td></tr>')
         sections += (f'<section id="{slug(cat)}"><div class="sectionhead"><h2>{esc(cat)}</h2></div>'
-                     f'<table class="stats"><thead><tr><th scope="col">Crate</th><th scope="col">Cargo.toml</th><th scope="col">Cargo.lock</th></tr></thead><tbody>{trs}</tbody></table></section>')
+                     f'<table class="stats"><thead><tr><th scope="col">Crate</th><th scope="col">{tip('Cargo.toml', TOML_TIP, f'tip-toml-{slug(cat)}')}</th><th scope="col">{tip('Cargo.lock', LOCK_TIP, f'tip-lock-{slug(cat)}')}</th></tr></thead><tbody>{trs}</tbody></table></section>')
     head = ('<div class="pagehead"><h1>Statistics</h1>'
-            f'<div class="tally"><span><strong>{len(toml)}</strong> rewrites with a Cargo.toml</span>'
-            f'<span><strong>{len(lock)}</strong> with a Cargo.lock</span><span><strong>{workspaces}</strong> workspaces</span><span>Read {when}</span></div>'
-            '<p>Share of rewrites that depend on each crate. Cargo.toml: named in any dependency table of the root manifest or a workspace member. '
-            'Cargo.lock: anywhere in the resolved tree. A workspace counts once.</p></div>')
+            f'<div class="tally"><span><strong>{len(toml)}</strong> with Cargo.toml</span>'
+            f'<span><strong>{len(lock)}</strong> with Cargo.lock</span><span><strong>{workspaces}</strong> workspaces</span><span>Read {when}</span></div></div>')
     # Read by the Rust GUI site: keep rewrites.toml, read.first/last, pages[*].{crates,url,toml}, crates[name][0].
     write_json('statistics/crates.json', json.dumps(dict(
         read=dict(first=reads[0][:10] if reads else None, last=reads[-1][:10] if reads else None),
@@ -133,5 +145,5 @@ def render(ps, effort_repos, page, project_path, write_json):
     ), separators=(',', ':')))
     page('statistics/index.html', 'Statistics · Rust Rewrite Index',
          'Crates used by indexed Rust rewrites, as a share of rewrites, from their Cargo.toml and Cargo.lock.',
-         head + nav + sections, 'Statistics')
+         head + nav + sections + TIP_JS, 'Statistics')
     return routes

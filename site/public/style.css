@@ -163,3 +163,7 @@ header .brand-dot,header .brand .brand-host{color:#b4bcbe}header button.brand-do
 tr.rowlinked{position:relative}.rowlink:after{content:"";position:absolute;inset:0;z-index:1}
 tr.rowlinked :is(a:not(.rowlink),button,summary,input,label){position:relative;z-index:2}
 tr.rowlinked:hover{background:#f3f5f4}tr.rowlinked:has(.rowlink:focus-visible){outline:2px solid #357abb;outline-offset:-2px;background:#f3f5f4}.rowlink:focus-visible{outline:0}
+.tip{position:relative;cursor:help;text-decoration:underline dotted var(--muted);text-underline-offset:3px}.tip:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.tipbox{display:none;position:absolute;z-index:5;top:calc(100% + 6px);left:0;width:max-content;max-width:min(280px,80vw);padding:6px 9px;border-radius:4px;background:#2a2f31;color:#f7f8f4;font-size:13px;font-weight:400;line-height:1.4;text-align:left;white-space:normal;letter-spacing:0}
+.tip:is(:hover,:focus-visible):not(.tipoff) .tipbox{display:block}
+.stats{position:relative}.stats .tip{position:static}.stats .tipbox{top:36px;left:34%;max-width:min(280px,60%)}.stats th:last-child .tipbox{left:auto;right:0}
