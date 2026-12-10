@@ -1,0 +1,10 @@
+{
+  "project": "rawtherapee",
+  "name": "LightCraft",
+  "url": "https://github.com/storytold/lightcraft",
+  "status": "alternative",
+  "note": "Non-destructive photo editor and library written from scratch in Rust, in the style of Lightroom; its own interface and edit pipeline.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}

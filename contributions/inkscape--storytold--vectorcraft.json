@@ -1,0 +1,10 @@
+{
+  "project": "inkscape",
+  "name": "VectorCraft",
+  "url": "https://github.com/storytold/vectorcraft",
+  "status": "alternative",
+  "note": "Vector illustration app written from scratch in Rust, in the style of Illustrator; its own interface, not an Inkscape-compatible editor.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}

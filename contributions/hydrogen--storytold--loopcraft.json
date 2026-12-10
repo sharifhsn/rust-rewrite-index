@@ -1,0 +1,10 @@
+{
+  "project": "hydrogen",
+  "name": "LoopCraft",
+  "url": "https://github.com/storytold/loopcraft",
+  "status": "alternative",
+  "note": "Pattern-based music workstation and beat maker written from scratch in Rust; early, with its own interface.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}

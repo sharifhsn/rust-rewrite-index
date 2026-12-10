@@ -1,0 +1,10 @@
+{
+  "project": "gimp",
+  "name": "PhotoCraft",
+  "url": "https://github.com/storytold/photocraft",
+  "status": "alternative",
+  "note": "Layer-based raster image editor written from scratch in Rust; it follows Photoshop's workflow rather than this project's interface or file handling.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}

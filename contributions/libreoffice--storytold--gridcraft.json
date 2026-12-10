@@ -1,0 +1,10 @@
+{
+  "project": "libreoffice",
+  "name": "GridCraft",
+  "url": "https://github.com/storytold/gridcraft",
+  "status": "alternative",
+  "note": "Spreadsheet application written from scratch in Rust; its own interface and calculation engine.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}

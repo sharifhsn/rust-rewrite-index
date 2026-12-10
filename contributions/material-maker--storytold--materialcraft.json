@@ -1,0 +1,10 @@
+{
+  "project": "material-maker",
+  "name": "MaterialCraft",
+  "url": "https://github.com/storytold/materialcraft",
+  "status": "alternative",
+  "note": "Node-based procedural material designer written from scratch in Rust; its own node set and interface.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}

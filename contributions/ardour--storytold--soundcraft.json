@@ -1,0 +1,10 @@
+{
+  "project": "ardour",
+  "name": "SoundCraft",
+  "url": "https://github.com/storytold/soundcraft",
+  "status": "alternative",
+  "note": "Digital audio workstation for recording, editing and mixing, written from scratch in Rust; its own interface and session format.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}

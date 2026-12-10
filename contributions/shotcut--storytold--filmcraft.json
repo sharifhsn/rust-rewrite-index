@@ -1,0 +1,10 @@
+{
+  "project": "shotcut",
+  "name": "FilmCraft",
+  "url": "https://github.com/storytold/filmcraft",
+  "status": "alternative",
+  "note": "Non-linear video editor with colour and audio tools, written from scratch in Rust in the style of Premiere; its own interface and project format.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}

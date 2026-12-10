@@ -1,0 +1,10 @@
+{
+  "project": "libreoffice",
+  "name": "WordCraft",
+  "url": "https://github.com/storytold/wordcraft",
+  "status": "alternative",
+  "note": "Word processor written from scratch in Rust; covers Writer's job with its own interface, not LibreOffice's code or UI.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}

@@ -1,0 +1,10 @@
+{
+  "project": "libreoffice",
+  "name": "DeckCraft",
+  "url": "https://github.com/storytold/deckcraft",
+  "status": "alternative",
+  "note": "Presentation and slide designer written from scratch in Rust; covers Impress's job with its own interface.",
+  "contributor": "sharifhsn",
+  "submitted": "2026-12-09",
+  "built_with": "Claude Code"
+}
