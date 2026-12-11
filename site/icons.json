@@ -4374,5 +4374,17 @@
   "opentracks": {
     "source": "https://opentracksapp.com/static/img/opentracks-logo.svg",
     "sha256": "5d488da4601401fc3739ab568a5f1e7c9b794d8287224c0757615b0af50f8053"
+  },
+  "siril": {
+    "source": "https://siril.org/free_astro.siril.svg",
+    "sha256": "0c985a2030f2694b14fd62322db9a3a469c9ac2e5b8210bb65cde6a1567b745c"
+  },
+  "skrooge": {
+    "source": "https://apps.kde.org/app-icons/org.kde.skrooge.svg",
+    "sha256": "434fb39009a8f0702e53d5c6dc139563ec9ced5ad651c237fca8d67d8c52c94b"
+  },
+  "spamassassin": {
+    "source": "https://spamassassin.apache.org/images/favicon.ico",
+    "sha256": "ed48b12722597c856f9a7887fcd5abbc989306d40f0c03a376146c0a393ff557"
   }
 }
