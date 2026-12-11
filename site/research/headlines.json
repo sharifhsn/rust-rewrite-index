@@ -10087,5 +10087,32 @@
         "url": "https://re2c.org/releases/changelog/changelog.html"
       }
     ]
+  },
+  "pandas": {
+    "order": [
+      "Polars",
+      "VeloxFrame (formerly rspandas)",
+      "PandRS"
+    ],
+    "reason": "Polars leads because it provides a Rust DataFrame engine, Python bindings and a migration guide with worked pandas examples. Its expression API and lack of a pandas-style row index require code changes. VeloxFrame targets part of the pandas API. PandRS offers a pandas-inspired Rust API.",
+    "checked": "2026-12-11",
+    "sources": [
+      {
+        "title": "Polars migration guide for pandas users",
+        "url": "https://docs.pola.rs/user-guide/migration/pandas/"
+      },
+      {
+        "title": "Polars engine and Python bindings",
+        "url": "https://github.com/pola-rs/polars"
+      },
+      {
+        "title": "VeloxFrame API",
+        "url": "https://github.com/YJ-Niu/VeloxFrame"
+      },
+      {
+        "title": "PandRS DataFrame library",
+        "url": "https://github.com/cool-japan/pandrs"
+      }
+    ]
   }
 }
