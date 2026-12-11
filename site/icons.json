@@ -4306,5 +4306,13 @@
   "cubicsdr": {
     "source": "https://raw.githubusercontent.com/cjcliffe/CubicSDR/7fc2fbe586e0508405cfd8325aa69b70b3cbe033/icon/CubicSDR.ico",
     "sha256": "5f9ddf74aa6d5b8059e194bc58937dbf94d1e338b401b17be656f9ea1e0d066c"
+  },
+  "birday": {
+    "source": "https://raw.githubusercontent.com/m-i-n-a-r/birday/7b7f8df0c4bf0618d54bca20527445b79be839af/app/src/main/ic_launcher-playstore.png",
+    "sha256": "1e4b2f52570621ea66e8ce24891817c702bf9e5c8f9e55f6c6dc22be511d14e4"
+  },
+  "brl-cad": {
+    "source": "https://raw.githubusercontent.com/BRL-CAD/brlcad/e3b08f7475d84d0f92869e2f25f7593336e8220a/misc/debian/icons/128x128/brlcad.png",
+    "sha256": "17b57b58d858dc633bec2421a78f95b026ab807c6129b9f65de63cda1dbbd04b"
   }
 }
