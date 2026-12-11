@@ -4234,5 +4234,13 @@
   "llama-cpp": {
     "source": "https://raw.githubusercontent.com/ggml-org/llama-brand/refs/heads/master/logo/svg/icon/icon-light.svg",
     "sha256": "ce48c0f8e98aa4099b6f04a65b76bc32bc00c8fa39d58f15da9b73905f1918f1"
+  },
+  "open-design": {
+    "source": "https://open-design.ai/favicon.png",
+    "sha256": "2e25dc47cac96b37c10695ca215cb9db8e90e8b4be2069d5b0a533b3c20a9953"
+  },
+  "flatbuffers": {
+    "source": "https://google.github.io/flatbuffers/assets/flatbuffers_logo.svg",
+    "sha256": "e7a8df8e93d92e91c32e00749067c0a779c4f3a000d71f9b253446a65ed16f38"
   }
 }
