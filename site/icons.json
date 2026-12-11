@@ -4338,5 +4338,17 @@
   "inkscape": {
     "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/inkscape/inkscape-original.svg",
     "sha256": "f5a8856a8bcbaf563948872ee6fd41236112e37e8c5abfc5784290c84495532e"
+  },
+  "circuit-canvas": {
+    "source": "https://circuitcanvas.com/images/favicon.ico",
+    "sha256": "77a226868b32345c3c336fed689097db0ee8df6cd6aa7f040dcf56e81c4e3dc2"
+  },
+  "deja-dup": {
+    "source": "https://static.gnome.org/catalog/app-icon/scalable/org.gnome.DejaDup.svg",
+    "sha256": "af716faf82e68966ea8fe25bb23d8ab64c09f8a1b010559b06ad5127e0bd5ae5"
+  },
+  "dragonframe": {
+    "source": "https://www.dragonframe.com/wp-content/uploads/2025/06/cropped-fav-icon-toedge-192x192.png",
+    "sha256": "0488e1e38b27fc0ae34e875eef4efb349f89f8047d1dab2e235295d6c79c8815"
   }
 }
