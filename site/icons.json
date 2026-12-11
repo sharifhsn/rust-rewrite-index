@@ -4242,5 +4242,21 @@
   "flatbuffers": {
     "source": "https://google.github.io/flatbuffers/assets/flatbuffers_logo.svg",
     "sha256": "e7a8df8e93d92e91c32e00749067c0a779c4f3a000d71f9b253446a65ed16f38"
+  },
+  "visx": {
+    "source": "https://raw.githubusercontent.com/airbnb/visx/master/packages/visx-demo/public/static/favicon.png",
+    "sha256": "a181a48f41aa91d2789aef464e79010a63f098a1188f64cf5fd592bb57d2a533"
+  },
+  "httpx": {
+    "source": "https://raw.githubusercontent.com/encode/httpx/master/docs/img/butterfly.png",
+    "sha256": "bdc2d136bc3f2133edac4c3147bca37ae580abe5a2d3cf1349fd894bb3608da3"
+  },
+  "brotli": {
+    "source": "https://brotli.org/brotli.svg",
+    "sha256": "cb88c31b3bf07bde01b00b1951e11b2811a72da118e1dc8b5563e4d78b697732"
+  },
+  "mimalloc": {
+    "source": "https://raw.githubusercontent.com/microsoft/mimalloc/master/doc/mimalloc-logo-100.png",
+    "sha256": "2b4c281b28f1f7dc8257c264d44bc6b4c90f975ecf49e1a21d761c522da758a0"
   }
 }
