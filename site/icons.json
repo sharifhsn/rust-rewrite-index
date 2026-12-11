@@ -4226,5 +4226,13 @@
   "frp": {
     "source": "https://raw.githubusercontent.com/fatedier/frp/HEAD/web/frpc/public/favicon.ico",
     "sha256": "1d9c02fd321d43ca52b8eb64f3a1388fa66b22d2085a60e25c1eb9b52183abfb"
+  },
+  "claude-code": {
+    "source": "https://code.claude.com/docs/mintlify-assets/_mintlify/favicons/claude-code/pLsy-mRpNksna2sx/_generated/favicon/android-chrome-192x192.png",
+    "sha256": "d4e5e8e9990ac52f147a74ae80b9e69cdc612264b84a76cdb5c43b53b73a1707"
+  },
+  "llama-cpp": {
+    "source": "https://raw.githubusercontent.com/ggml-org/llama-brand/refs/heads/master/logo/svg/icon/icon-light.svg",
+    "sha256": "ce48c0f8e98aa4099b6f04a65b76bc32bc00c8fa39d58f15da9b73905f1918f1"
   }
 }
