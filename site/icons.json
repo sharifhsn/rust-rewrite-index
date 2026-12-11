@@ -4270,5 +4270,29 @@
   "kakoune": {
     "source": "https://raw.githubusercontent.com/mawww/kakoune/45992271e91a4ba7b1b1826953259327c782ff6c/doc/kakoune_logo.svg",
     "sha256": "2718481268e21ab8ac69aac0d6c5f501fccd8c73489bdc63c8fb3f9c6d6e2ff5"
+  },
+  "sphinx-doc": {
+    "source": "https://raw.githubusercontent.com/sphinx-doc/sphinx/456bf308c6fdf530a7f3e03098462470381bca93/doc/_static/favicon.svg",
+    "sha256": "89694efc24baaf313b6df817eef70d9b0588f562c4a44997c0542b4f5d1a04d2"
+  },
+  "espeak-ng": {
+    "source": "https://raw.githubusercontent.com/espeak-ng/espeak-ng/5790a03d44774e3dcc7f6c4bff81ed2e663cece4/android/icons/launcher.svg",
+    "sha256": "191a712a8b0348e875daf7a860555960446f0281363beef5f98d75ebc6483d9a"
+  },
+  "piper-tts": {
+    "source": "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/f75591b90419460f8ae6414389ebe313b6cfbe73/etc/logo.png",
+    "sha256": "4e19189de654bd9652527ac198e4c050feba94731d1f45b9eb77c826302baf53"
+  },
+  "material-maker": {
+    "source": "https://raw.githubusercontent.com/RodZill4/material-maker/8ab66fa760e241a125cfcacf54a204778d349f51/icon.png",
+    "sha256": "72ee1a0fc59b798b8849eb9bd0cb7b67fd9ee3ff41645f90c2ca98168f3619ef"
+  },
+  "unison-sync": {
+    "source": "https://raw.githubusercontent.com/bcpierce00/unison/db03512085ca3b36b744fea741be80988631e402/icons/U.svg",
+    "sha256": "8bd95ac503da245b5db78c265d9d8da24e004da96f357fa40fb7008066260d26"
+  },
+  "structlog": {
+    "source": "https://raw.githubusercontent.com/hynek/structlog/41cbe4d57059553215429c03c0b879a4a1c0cdef/docs/_static/structlog_logo.svg",
+    "sha256": "d2a2760e9b2bc66a5c96acc8b63952e85334d1f04e0bfa81923513d1fceb017c"
   }
 }
