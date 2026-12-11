@@ -4046,5 +4046,77 @@
   "md-block": {
     "source": "https://raw.githubusercontent.com/leaverou/md-block/HEAD/logo.svg",
     "sha256": "48905f6678ed2c484130345e96d525dc0e561d9053de71918e43c1389172091a"
+  },
+  "freecodecamp": {
+    "source": "https://www.freecodecamp.org/favicon-32x32.png",
+    "sha256": "f9ce36cef9c61695f56961ed751246ac103f1b667fcdf0df8bbcd8ae9d9337ce"
+  },
+  "react": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+    "sha256": "5825b649c8c04dec13ecf01d0182401bd0ec71789d2fa06224866d882cd1515f"
+  },
+  "vue": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg",
+    "sha256": "4cc1153600c0845c645ac6c718c11d516d6899079a0dc406e3d62f68b1d02c49"
+  },
+  "vscode": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg",
+    "sha256": "503d580c442a7071aae180d9b4766e312e4600bf0e9d842b30f56d0e614eceb8"
+  },
+  "flutter": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg",
+    "sha256": "c188249043aecad16b31eaa230474643270a8d8200b897af54a97949cb88e4ae"
+  },
+  "bootstrap": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg",
+    "sha256": "016c324b3743e9be8dc2ca3a89bb5bd169d417f4f29fe5e731b16644abeb12cf"
+  },
+  "typescript": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+    "sha256": "c9191199f4049920c2fc19035b8a6664f37f4689fcd9e8434e786097e78863f0"
+  },
+  "godot": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/godot/godot-original.svg",
+    "sha256": "98a19dc824149586a91d44247cab863da19a2974477b9d747339694de38ccf19"
+  },
+  "pytorch": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg",
+    "sha256": "7fb9c244f59aa3261ed17d6166ef50d0f07e6e5bc4e5211ca53b6e4837e09e75"
+  },
+  "tensorflow": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg",
+    "sha256": "44f2bb3db305bc30f50ec0578f7a4a840c82c3544d36e436ab7d8afee3937b71"
+  },
+  "nextjs": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg",
+    "sha256": "d9435c4ede7133b376c0173a80226bb3856729366707cd96e9a66e39448d0288"
+  },
+  "neovim": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/neovim/neovim-original.svg",
+    "sha256": "64ce80cdfde0a0e0b65d4ad61655ca106bd00419e45f14f49cf8bfbc4f18fd70"
+  },
+  "opencode": {
+    "source": "https://opencode.ai/favicon-96x96-v3.png",
+    "sha256": "aa34092540de60c889610edfa3c25316e215f12d88af29cfba530d09aee7265c"
+  },
+  "firecrawl": {
+    "source": "https://www.firecrawl.dev/favicon.png",
+    "sha256": "bc43ca6a2eae73684ec65bb7ba1f74ae13d8bad5763aa6b8676d4fe0b232107f"
+  },
+  "oh-my-zsh": {
+    "source": "https://ohmyz.sh/favicon.ico",
+    "sha256": "14e2f6403a3d1e697cf3b7de909084a65d52f5d44338af04482eae4580597faa"
+  },
+  "spec-kit": {
+    "source": "https://github.github.com/spec-kit/images/spec-kit-logo.webp",
+    "sha256": "c63b75fae82d198ade835a202cb4447ecc3ee63a3bd03ea595a8b82177e90d97"
+  },
+  "fastapi": {
+    "source": "https://fastapi.tiangolo.com/img/favicon.png",
+    "sha256": "d16f72cf5a2773eba499cc7f3db1923c6f5f73de990f739e3a05806aafec15b7"
+  },
+  "localsend": {
+    "source": "https://localsend.org/apple-touch-icon.png",
+    "sha256": "bfe072d9dc6b19dc7f735861802f6d4dfbad099d7e575492e98f5d901241f41c"
   }
 }
