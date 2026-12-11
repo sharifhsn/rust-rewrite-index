@@ -2,6 +2,7 @@
   const data = JSON.parse(document.querySelector('#directory-data').textContent);
   const search = document.querySelector('#query');
   const category = document.querySelector('#category');
+  const includeAI = document.querySelector('#include-ai');
   const status = document.querySelector('#status');
   const body = document.querySelector('#rows');
   const reset = document.querySelector('#clear');
@@ -13,6 +14,7 @@
   const params = new URLSearchParams(location.search);
   const lanes = [...document.querySelectorAll('[data-lane]')];
   const requestedLane = params.get('lane');
+  includeAI.checked = params.get('include_ai') === '1';
   const hasExplicitFilter = params.has('status') || params.has('category') || params.has('q');
   let lane = lanes.some(a => a.dataset.lane === requestedLane) ? requestedLane : hasExplicitFilter ? 'all' : 'next';
   const sort = document.querySelector('#sort');
@@ -34,6 +36,7 @@
     if ([...control.options].some(o => o.value === value)) control.value = value;
   }
   select(category, 'category');
+  if (data.rows.some(p => p.ai && p.cat === category.value)) includeAI.checked = true;
   select(status, 'status');
   let page = Math.max(1, Number.parseInt(params.get('page'), 10) || 1);
   const limit = 30;
@@ -168,11 +171,18 @@
   function render(updateUrl) {
     const q = search.value.trim().toLowerCase();
     const filtered = data.rows.filter(p =>
+      (includeAI.checked || !p.ai) &&
       (lane === 'all' || lane === p.lane || (lane === 'next' && ['red','yellow'].includes(p.lane))) &&
       (!languages.size || p.tags.some(([name])=>languages.has(name))) &&
       (!q || p.terms.includes(q)) &&
       (!category.value || category.value === p.cat) &&
       (!status.value || p.scope === status.value || (status.value === 'wins' && ['ported','implementation'].includes(p.scope)) || (status.value === 'audited' && p.reviewed) || (status.value === 'ranked' && p.audited) || (status.value === 'measured' && p.measured)));
+    const eligible = data.rows.filter(p => includeAI.checked || !p.ai);
+    for (const a of lanes) {
+      const key=a.dataset.lane;
+      const count=eligible.filter(p=>key==='all' || key===p.lane || (key==='next' && ['red','yellow'].includes(p.lane))).length;
+      a.querySelector('span').textContent=count;
+    }
     sortRows(filtered);
     for (const box of languageBoxes) box.checked=languages.has(box.value);
     for (const box of columnBoxes) box.checked=columns.has(box.value);
@@ -281,11 +291,11 @@
     document.querySelector('#page').textContent = 'Page ' + page + ' of ' + pages;
     previous.disabled = page <= 1;
     next.disabled = page >= pages;
-    reset.hidden = !(q || category.value || status.value || languages.size || lane !== 'next' || sort.value !== defaultSort());
+    reset.hidden = !(q || category.value || status.value || languages.size || includeAI.checked || lane !== 'next' || sort.value !== defaultSort());
     if (updateUrl) {
       const url = new URL(location.href);
       url.search = '';
-      for (const [key, value] of Object.entries({lane,sort:sort.value === defaultSort() ? '' : sort.value,q:search.value.trim(),category:category.value,status:status.value,page:page > 1 ? page : ''})) {
+      for (const [key, value] of Object.entries({lane,sort:sort.value === defaultSort() ? '' : sort.value,q:search.value.trim(),category:category.value,status:status.value,include_ai:includeAI.checked ? '1' : '',page:page > 1 ? page : ''})) {
         if (value) url.searchParams.set(key, value);
       }
       for (const lang of [...languages].sort()) url.searchParams.append('lang',lang);
@@ -342,9 +352,10 @@
       render(true);
     });
   }
-  for (const control of [search, category, status, sort]) {
+  for (const control of [search, category, status, sort, includeAI]) {
     control.addEventListener(control === search ? 'input' : 'change', () => {
       if (control === sort) { enableSortedColumn(); saveColumns(); }
+      if (control === category && data.rows.some(p => p.ai && p.cat === category.value)) includeAI.checked = true;
       if (control === status && status.value) {
         const group = data.statusLanes[status.value];
         if (lane !== group && !(lane === 'next' && ['red','yellow'].includes(group))) lane = 'all';
@@ -354,7 +365,7 @@
     });
   }
   reset.addEventListener('click', () => {
-    search.value = category.value = status.value = ''; languages.clear(); lane = 'next'; sort.value = defaultSort(); page = 1; render(true); search.focus();
+    search.value = category.value = status.value = ''; includeAI.checked = false; languages.clear(); lane = 'next'; sort.value = defaultSort(); page = 1; render(true); search.focus();
   });
   for (const [button, step] of [[previous,-1],[next,1]]) {
     button.addEventListener('click', () => {
