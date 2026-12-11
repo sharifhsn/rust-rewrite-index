@@ -184,7 +184,7 @@ def apply_rewrite(by_id, record):
         credit['kind'] = 'rewrite'
     p['cases'].sort(key=lambda c: STATUS_ORDER.index(c['status']))
     if p['cases']: p['status'] = p['cases'][0]['status']
-    elif p['status'] in STATUS_ORDER: p['status'] = 'searched' if p.get('review') else 'unassessed'
+    elif p['status'] in STATUS_ORDER: p['status'] = 'unassessed'
     return credit
 
 
