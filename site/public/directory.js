@@ -36,6 +36,7 @@
     if ([...control.options].some(o => o.value === value)) control.value = value;
   }
   select(category, 'category');
+  if (data.rows.some(p => p.ai && p.cat === category.value)) includeAI.checked = true;
   select(status, 'status');
   let page = Math.max(1, Number.parseInt(params.get('page'), 10) || 1);
   const limit = 30;
@@ -354,6 +355,7 @@
   for (const control of [search, category, status, sort, includeAI]) {
     control.addEventListener(control === search ? 'input' : 'change', () => {
       if (control === sort) { enableSortedColumn(); saveColumns(); }
+      if (control === category && data.rows.some(p => p.ai && p.cat === category.value)) includeAI.checked = true;
       if (control === status && status.value) {
         const group = data.statusLanes[status.value];
         if (lane !== group && !(lane === 'next' && ['red','yellow'].includes(group))) lane = 'all';
