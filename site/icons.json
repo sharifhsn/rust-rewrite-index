@@ -4118,5 +4118,113 @@
   "localsend": {
     "source": "https://localsend.org/apple-touch-icon.png",
     "sha256": "bfe072d9dc6b19dc7f735861802f6d4dfbad099d7e575492e98f5d901241f41c"
+  },
+  "electron": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg",
+    "sha256": "b5cae00151e368734a36f261dc9a497a93bacad07cf609d75321ccd7e186a50a"
+  },
+  "supabase": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg",
+    "sha256": "bb8d502577de5e864437542bc2655b5d4d4782589386fc4583d912f46ac73181"
+  },
+  "n8n": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/n8n/n8n-original.svg",
+    "sha256": "21e959a63ece5523acd21e3c462426607392934f25f843085c3be0c0ca122fed"
+  },
+  "playwright": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg",
+    "sha256": "c829ee41780a2c9748b9aeeeec530dc9ceeade68687e252ff7f044c16a8c384b"
+  },
+  "react-native": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/reactnative/reactnative-original.svg",
+    "sha256": "87fd73004961e29de89b5d44de27ad7e3de32fa2e64af811364972704c6d9deb"
+  },
+  "three.js": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/threejs/threejs-original.svg",
+    "sha256": "e4ee5630ae19950b31603bd894d1a6e99fe8f5c2cf7aa4ce6e8ca6214f63c077"
+  },
+  "ghidra": {
+    "source": "https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/Ghidra/Framework/Gui/src/main/resources/images/GhidraIcon128.png",
+    "sha256": "587c8529d81137e413f9a3c90b42523fe958665e54eecdb55aacc496e2be1580"
+  },
+  "scrcpy": {
+    "source": "https://raw.githubusercontent.com/Genymobile/scrcpy/HEAD/app/data/icon.ico",
+    "sha256": "877268df171ed07782f0c8f7e65261bb34f30bfd35e3aa89f10aab83af22568b"
+  },
+  "openclaw": {
+    "source": "https://raw.githubusercontent.com/openclaw/openclaw/HEAD/apps/android/fastlane/metadata/android/en-US/images/icon.png",
+    "sha256": "dcd0616ade39ed3e2ee772d0c06968fc9100ff7e616310106316c60b1a265a1b"
+  },
+  "open-webui": {
+    "source": "https://raw.githubusercontent.com/open-webui/open-webui/HEAD/backend/open_webui/static/favicon-96x96.png",
+    "sha256": "c92e3b0db04b8851fb7d17eef5d50114f381ceffe0f85e05647aab77881fc880"
+  },
+  "axios": {
+    "source": "https://raw.githubusercontent.com/axios/axios/HEAD/docs/public/favicon-32x32.png",
+    "sha256": "5bc7d2a3b03b57d1e2f5e42bd5367291e51821adfed16dd0a59a1592302bf4d2"
+  },
+  "shadcn-ui": {
+    "source": "https://raw.githubusercontent.com/shadcn-ui/ui/HEAD/apps/v4/public/favicon-32x32.png",
+    "sha256": "8bbd9b33ea4a1a9fbd573942b2842fbd9518f1917561170cb6158ad01e85b3da"
+  },
+  "powertoys": {
+    "source": "https://raw.githubusercontent.com/microsoft/PowerToys/HEAD/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-144.png",
+    "sha256": "5c59f98a5710a1dc44124af21e06ce4d83ecb07f18b48f300d7622895aaa8a03"
+  },
+  "ollama": {
+    "source": "https://raw.githubusercontent.com/ollama/ollama/HEAD/docs/ollama-logo.svg",
+    "sha256": "397a6ee071cce1496edd8a86dd1c91ce005712ec161690e411b3dc7f151181f5"
+  },
+  "terminal": {
+    "source": "https://raw.githubusercontent.com/microsoft/terminal/HEAD/res/terminal/images-Can/LockScreenLogo.scale-200.png",
+    "sha256": "576dbad4e75784b509dfcb79dbd3fb417f30c0784ed9c70b64bbe7fba217f56b"
+  },
+  "dify": {
+    "source": "https://dify.ai/favicon.svg",
+    "sha256": "72348ce12b2fe799a1787df6cf837d4c202389640bab83eadd5cbcc0ac253799"
+  },
+  "comfyui": {
+    "source": "https://www.comfy.org/favicon-96x96.png",
+    "sha256": "d51a639741690d81ef8ab3eac3204f7871ea0d31a28b102b6206188732173661"
+  },
+  "langchain": {
+    "source": "https://docs.langchain.com/mintlify-assets/_mintlify/favicons/langchain-5e9cc07a/YSQua9Gt91yRswvJ/_generated/favicon/android-chrome-192x192.png",
+    "sha256": "138e45a693573f297f9ac3b2b3224b3ce26d20ee910a3da12e867118172ecb85"
+  },
+  "browser-use": {
+    "source": "https://browser-use.com/favicon-32x32.png",
+    "sha256": "3cee151a6b9c7a5d565326704e2361dc5c63a0c656133bdd4ee6bb9fd500f4d5"
+  },
+  "sherlock": {
+    "source": "https://sherlockproject.xyz/mintlify-assets/_mintlify/favicons/sherlockproject/79Ob0Vbhz7_6Mruv/_generated/favicon/android-chrome-192x192.png",
+    "sha256": "157ce2b14371a5ecbd6f3faf61d50074caa0ef31e8e9c9dfd082c6d0052de22c"
+  },
+  "graphify": {
+    "source": "https://graphify.com/assets/logo-icon.svg",
+    "sha256": "0b5d752bfa352f03c6c9a089025afa704494f9c994692838b86352dad9162b84"
+  },
+  "hermes-agent": {
+    "source": "https://web-assets.nousresearch.com/marketing/d1ca9bac0e9ff4129e1908ded9ef7c4a8a29b945/assets/hermes-agent/icon.png",
+    "sha256": "5fbced606189c9bfc2925a16f8903333041cabbf1f8699fe9fe9b3e24504048f"
+  },
+  "caveman": {
+    "source": "https://docs.caveman.so/favicon.svg",
+    "sha256": "de819b992e5f00481b950010e6d9f5add3411d85f823a10993001f718e744f26"
+  },
+  "gemini-cli": {
+    "source": "https://geminicli.com/icon.png",
+    "sha256": "351e9f5b1bf863d738cd7be4ed040a625a1419450ae7fc490143e4042b7c2438"
+  },
+  "rea": {
+    "source": "https://raw.githubusercontent.com/morluto/rea/HEAD/website/public/assets/favicon.svg",
+    "sha256": "a7c75cf53a0918cfe7935d90de78b00695ed509e45cde19340c3118214325691"
+  },
+  "pi": {
+    "source": "https://raw.githubusercontent.com/earendil-works/pi/HEAD/apps/p2/public/icons/favicon.svg",
+    "sha256": "4c10f2caea2adf767b4a75a5951cc8fe0bb4aeb3ce6084b1a2fd68e5e279d125"
+  },
+  "frp": {
+    "source": "https://raw.githubusercontent.com/fatedier/frp/HEAD/web/frpc/public/favicon.ico",
+    "sha256": "1d9c02fd321d43ca52b8eb64f3a1388fa66b22d2085a60e25c1eb9b52183abfb"
   }
 }
