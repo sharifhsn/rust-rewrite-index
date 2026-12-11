@@ -4370,5 +4370,9 @@
   "isc-kea": {
     "source": "https://kea.isc.org/img/common/kea_1.4.png",
     "sha256": "e47503124ec02ef3c8856bb49e59114c857fb825e7984fde913240abc477931a"
+  },
+  "opentracks": {
+    "source": "https://opentracksapp.com/static/img/opentracks-logo.svg",
+    "sha256": "5d488da4601401fc3739ab568a5f1e7c9b794d8287224c0757615b0af50f8053"
   }
 }
