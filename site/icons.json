@@ -4178,5 +4178,41 @@
   "terminal": {
     "source": "https://raw.githubusercontent.com/microsoft/terminal/HEAD/res/terminal/images-Can/LockScreenLogo.scale-200.png",
     "sha256": "576dbad4e75784b509dfcb79dbd3fb417f30c0784ed9c70b64bbe7fba217f56b"
+  },
+  "dify": {
+    "source": "https://dify.ai/favicon.svg",
+    "sha256": "72348ce12b2fe799a1787df6cf837d4c202389640bab83eadd5cbcc0ac253799"
+  },
+  "comfyui": {
+    "source": "https://www.comfy.org/favicon-96x96.png",
+    "sha256": "d51a639741690d81ef8ab3eac3204f7871ea0d31a28b102b6206188732173661"
+  },
+  "langchain": {
+    "source": "https://docs.langchain.com/mintlify-assets/_mintlify/favicons/langchain-5e9cc07a/YSQua9Gt91yRswvJ/_generated/favicon/android-chrome-192x192.png",
+    "sha256": "138e45a693573f297f9ac3b2b3224b3ce26d20ee910a3da12e867118172ecb85"
+  },
+  "browser-use": {
+    "source": "https://browser-use.com/favicon-32x32.png",
+    "sha256": "3cee151a6b9c7a5d565326704e2361dc5c63a0c656133bdd4ee6bb9fd500f4d5"
+  },
+  "sherlock": {
+    "source": "https://sherlockproject.xyz/mintlify-assets/_mintlify/favicons/sherlockproject/79Ob0Vbhz7_6Mruv/_generated/favicon/android-chrome-192x192.png",
+    "sha256": "157ce2b14371a5ecbd6f3faf61d50074caa0ef31e8e9c9dfd082c6d0052de22c"
+  },
+  "graphify": {
+    "source": "https://graphify.com/assets/logo-icon.svg",
+    "sha256": "0b5d752bfa352f03c6c9a089025afa704494f9c994692838b86352dad9162b84"
+  },
+  "hermes-agent": {
+    "source": "https://web-assets.nousresearch.com/marketing/d1ca9bac0e9ff4129e1908ded9ef7c4a8a29b945/assets/hermes-agent/icon.png",
+    "sha256": "5fbced606189c9bfc2925a16f8903333041cabbf1f8699fe9fe9b3e24504048f"
+  },
+  "caveman": {
+    "source": "https://docs.caveman.so/favicon.svg",
+    "sha256": "de819b992e5f00481b950010e6d9f5add3411d85f823a10993001f718e744f26"
+  },
+  "gemini-cli": {
+    "source": "https://geminicli.com/icon.png",
+    "sha256": "351e9f5b1bf863d738cd7be4ed040a625a1419450ae7fc490143e4042b7c2438"
   }
 }
