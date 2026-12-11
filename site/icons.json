@@ -4176,8 +4176,8 @@
     "sha256": "397a6ee071cce1496edd8a86dd1c91ce005712ec161690e411b3dc7f151181f5"
   },
   "terminal": {
-    "source": "https://raw.githubusercontent.com/microsoft/terminal/HEAD/res/terminal/images-Can/LockScreenLogo.scale-200.png",
-    "sha256": "576dbad4e75784b509dfcb79dbd3fb417f30c0784ed9c70b64bbe7fba217f56b"
+    "source": "https://raw.githubusercontent.com/microsoft/terminal/HEAD/res/terminal/images/Square44x44Logo.targetsize-48_altform-unplated.png",
+    "sha256": "f9a2cac1098a1686222f127d28d023ca12817da9bdca16235afc1b8930b01439"
   },
   "dify": {
     "source": "https://dify.ai/favicon.svg",
