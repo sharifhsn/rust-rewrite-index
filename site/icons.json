@@ -4358,5 +4358,17 @@
   "graphviz": {
     "source": "https://graphviz.org/Resources/app.png",
     "sha256": "29185b6e1b2af107ebda42ada8eb02131d85c01afbe4f13dc50d07270d112483"
+  },
+  "krita": {
+    "source": "https://apps.kde.org/app-icons/org.kde.krita.svg",
+    "sha256": "6383c816b0306277ff3de64575d3033e49431c0d282cdd168d60c199c5ff62e4"
+  },
+  "komikku-gnome": {
+    "source": "https://static.gnome.org/catalog/app-icon/scalable/info.febvre.Komikku.svg",
+    "sha256": "4fadec5dba6038ab513f222cdd8942cd096256e4dc9ae677094d65c54cdf7fb1"
+  },
+  "isc-kea": {
+    "source": "https://kea.isc.org/img/common/kea_1.4.png",
+    "sha256": "e47503124ec02ef3c8856bb49e59114c857fb825e7984fde913240abc477931a"
   }
 }
