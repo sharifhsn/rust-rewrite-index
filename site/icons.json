@@ -4386,5 +4386,13 @@
   "spamassassin": {
     "source": "https://spamassassin.apache.org/images/favicon.ico",
     "sha256": "ed48b12722597c856f9a7887fcd5abbc989306d40f0c03a376146c0a393ff557"
+  },
+  "gnote": {
+    "source": "https://gitlab.gnome.org/GNOME/gnote/-/raw/d12d718ac8ee99d69d61bb9bc56363de79d24272/data/icons/hicolor_apps_scalable_org.gnome.Gnote.svg",
+    "sha256": "092b3160698e5abe5ce148de9aeb4fecf9517f4af2039ec194c55b04ef635a58"
+  },
+  "evolution-mail": {
+    "source": "https://gitlab.gnome.org/GNOME/evolution/-/raw/9ee33d1e59dd383cf74bff5e92b7463e94dbe80e/data/icons/hicolor_apps_scalable_evolution.svg",
+    "sha256": "dcda7580deebec635ff3d560795a45dd41e62ce3e7d311a170b46b4cf2a0cbb2"
   }
 }
