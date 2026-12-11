@@ -4350,5 +4350,13 @@
   "dragonframe": {
     "source": "https://www.dragonframe.com/wp-content/uploads/2025/06/cropped-fav-icon-toedge-192x192.png",
     "sha256": "0488e1e38b27fc0ae34e875eef4efb349f89f8047d1dab2e235295d6c79c8815"
+  },
+  "gcompris": {
+    "source": "https://apps.kde.org/app-icons/org.kde.gcompris.svg",
+    "sha256": "dc319665ea01ef4b7afe941c289ff08f1c58b2ec55ca376c29214bfd5e400e1e"
+  },
+  "graphviz": {
+    "source": "https://graphviz.org/Resources/app.png",
+    "sha256": "29185b6e1b2af107ebda42ada8eb02131d85c01afbe4f13dc50d07270d112483"
   }
 }
