@@ -4322,5 +4322,9 @@
   "cubicvr-js": {
     "source": "https://raw.githubusercontent.com/cjcliffe/CubicVR.js/044e9dc37e30d1a25f2a12f931c2d0aa69b1e4cc/samples/images/cubic_logo.png",
     "sha256": "ecb29369889ef17ddea578ca78a29eab9f90669addc7f7d7d9dc0306950f8f77"
+  },
+  "eclipse-chemclipse": {
+    "source": "https://raw.githubusercontent.com/eclipse-chemclipse/chemclipse/0e20159b7cb21862af95f7844f13e6204aefa49e/chemclipse/plugins/org.eclipse.chemclipse.rcp.compilation.community.ui/icons/logo_128x128.png",
+    "sha256": "bc5c9f2d197c2f2f8252aacd7d6fc5925cece443e48fd160c762258a985a75ea"
   }
 }
