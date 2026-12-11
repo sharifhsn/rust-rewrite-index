@@ -4394,5 +4394,13 @@
   "evolution-mail": {
     "source": "https://gitlab.gnome.org/GNOME/evolution/-/raw/9ee33d1e59dd383cf74bff5e92b7463e94dbe80e/data/icons/hicolor_apps_scalable_evolution.svg",
     "sha256": "dcda7580deebec635ff3d560795a45dd41e62ce3e7d311a170b46b4cf2a0cbb2"
+  },
+  "geary": {
+    "source": "https://gitlab.gnome.org/GNOME/geary/-/raw/db8a523cc168f8baf6859ed6f2278557fbe0fc4a/icons/hicolor/scalable/apps/org.gnome.Geary.svg",
+    "sha256": "9280d52ae6e271f1f2a085fcee40f3de212aa0fe58004312cabc043add9e88d3"
+  },
+  "gnumeric": {
+    "source": "https://gitlab.gnome.org/GNOME/gnumeric/-/raw/70d37039e0b8331073aa838698693c60b56c394c/icons/256x256/apps/org.gnumeric.gnumeric.png",
+    "sha256": "16fb49875bc203556019f8c743adab055e8b88bcedc360091a1265b8176091ad"
   }
 }
