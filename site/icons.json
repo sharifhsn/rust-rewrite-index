@@ -4294,5 +4294,17 @@
   "structlog": {
     "source": "https://raw.githubusercontent.com/hynek/structlog/41cbe4d57059553215429c03c0b879a4a1c0cdef/docs/_static/structlog_logo.svg",
     "sha256": "d2a2760e9b2bc66a5c96acc8b63952e85334d1f04e0bfa81923513d1fceb017c"
+  },
+  "jailer-db": {
+    "source": "https://raw.githubusercontent.com/Wisser/Jailer/c05e49c3b44eca8dfdb77ee8a82644f8a09af1c8/docs/favicon.ico",
+    "sha256": "dbafdb12e388121c6b5d625dd00d5871b9aeef8990fd74007cdfbcf06d42add6"
+  },
+  "abricotine": {
+    "source": "https://raw.githubusercontent.com/brrd/abricotine/c0afd7a01c2d49582a4fd4a33fd21f7162c4af17/icons/abricotine.svg",
+    "sha256": "e52b989c0cd62d6d9563d031600d1c8e9d60597de11f61d140f0bf288f8df739"
+  },
+  "cubicsdr": {
+    "source": "https://raw.githubusercontent.com/cjcliffe/CubicSDR/7fc2fbe586e0508405cfd8325aa69b70b3cbe033/icon/CubicSDR.ico",
+    "sha256": "5f9ddf74aa6d5b8059e194bc58937dbf94d1e338b401b17be656f9ea1e0d066c"
   }
 }
