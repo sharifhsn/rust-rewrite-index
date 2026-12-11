@@ -4326,5 +4326,17 @@
   "eclipse-chemclipse": {
     "source": "https://raw.githubusercontent.com/eclipse-chemclipse/chemclipse/0e20159b7cb21862af95f7844f13e6204aefa49e/chemclipse/plugins/org.eclipse.chemclipse.rcp.compilation.community.ui/icons/logo_128x128.png",
     "sha256": "bc5c9f2d197c2f2f8252aacd7d6fc5925cece443e48fd160c762258a985a75ea"
+  },
+  "blender": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/blender/blender-original.svg",
+    "sha256": "5bc649b99a194452082c84c5c71ebfb4f3fb15adda65ad703872ca8de0d3ee7a"
+  },
+  "gimp": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/gimp/gimp-original.svg",
+    "sha256": "a87b37988cfcbc067ef13c54496a40ba737b557fa6a841629c183ffe2140ea77"
+  },
+  "inkscape": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/inkscape/inkscape-original.svg",
+    "sha256": "f5a8856a8bcbaf563948872ee6fd41236112e37e8c5abfc5784290c84495532e"
   }
 }
