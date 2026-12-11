@@ -23,9 +23,6 @@ queue_size,reviewed_count=apply_reviews(ps)
 if not any(p['status']=='research' for p in ps):
     labels.pop('research')
     definitions.pop('research')
-if any(p['status']=='unassessed' for p in ps):
-    labels['unassessed']='Awaiting Rust assessment'
-    definitions['unassessed']='This project meets the discovery criterion; its Rust relationship has yet to be assessed.'
 labels['searched']='No attempt found'
 definitions['searched']='A dated search found no verified Rust rewrite in the listed sources. A newly found effort can change this result.'
 icons_file=ROOT/'icons.json'
@@ -37,6 +34,9 @@ effort_repos=json.loads((ROOT/'effort-repos.json').read_text())
 audits=ledger('headlines.json')
 include_candidates(ps,audits)
 credits=contrib.apply_contributions(ps)
+if any(p['status']=='unassessed' for p in ps):
+    labels['unassessed']='Awaiting Rust assessment'
+    definitions['unassessed']='This project meets the discovery criterion; its Rust relationship has yet to be assessed.'
 apply_rankings(ps,audits,stars,effort_repos,{})
 byid={p['id']:p for p in ps}
 lanes={'ported':'green','implementation':'green','native':'green','underway':'yellow','component':'blue','alternative':'blue','searched':'red','research':'gray','unassessed':'unassessed'}
