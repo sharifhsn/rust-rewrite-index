@@ -4422,5 +4422,17 @@
   "kmymoney": {
     "source": "https://apps.kde.org/app-icons/org.kde.kmymoney.svg",
     "sha256": "ec67005adb8f8827b07dc2e5f957321379a41d692a9bb22fc65ca7c615eb123f"
+  },
+  "ktouch": {
+    "source": "https://apps.kde.org/app-icons/org.kde.ktouch.svg",
+    "sha256": "7ef040ac75e9273fbf23e0454d28ebbfcf12d9a8047df4a783fb137776f52256"
+  },
+  "glaxnimate": {
+    "source": "https://apps.kde.org/app-icons/org.kde.glaxnimate.svg",
+    "sha256": "aa02d06f336cf60e70e95cb7c3168c6ffae08b57b18fb08dfcd69f84bbc60b00"
+  },
+  "mediawiki": {
+    "source": "https://raw.githubusercontent.com/wikimedia/mediawiki/0caceaa1ed99ab9f85ac60bdf27bc155e5a880b7/mw-config/images/installer-logo.png",
+    "sha256": "ce1365b28fd37d81b7b748a3c1e146b7da1d0398f6ec6dd6d74b46ea614e9376"
   }
 }
