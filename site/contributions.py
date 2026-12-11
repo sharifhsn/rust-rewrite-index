@@ -138,7 +138,7 @@ def new_project(record):
     gh = GITHUB_REPO.match(record['repo'])
     return dict(id=record['project'], name=record['name'], cat=record['category'], summary=record['summary'],
                 architecture='', upstream=record.get('upstream') or record['repo'], repo=record['repo'],
-                github_repo='/'.join(gh.groups()) if gh else '', parts=[], cases=[], status='searched',
+                github_repo='/'.join(gh.groups()) if gh else '', parts=[], cases=[], status='unassessed',
                 contributor=record['contributor'].removeprefix('@'), contributed=True)
 
 
@@ -184,7 +184,7 @@ def apply_rewrite(by_id, record):
         credit['kind'] = 'rewrite'
     p['cases'].sort(key=lambda c: STATUS_ORDER.index(c['status']))
     if p['cases']: p['status'] = p['cases'][0]['status']
-    elif p['status'] in STATUS_ORDER: p['status'] = 'searched'
+    elif p['status'] in STATUS_ORDER: p['status'] = 'searched' if p.get('review') else 'unassessed'
     return credit
 
 
