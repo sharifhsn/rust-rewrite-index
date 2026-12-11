@@ -197,7 +197,7 @@ for p in ordered:
         terms=[p['id'],p['name'],p['cat'],p['summary']]+[item['name'] for _,item in group if item]+[name for name,_ in tags]
         rows.append(dict(audited=bool(p.get('headline_review')),measured=bool(effort and effort['coverage']),
                          attempts=len(p['cases']),scope=status,rank=rank,anchor=anchor,tags=tags,id=p['id'],
-                         name=p['name'],cat=p['cat'],lane=lanes[status],icon=p['id'] in marks,
+                         name=p['name'],cat=p['cat'],ai=p['cat'].casefold() in {'ai & machine learning','machine learning'},lane=lanes[status],icon=p['id'] in marks,
                          reviewed=bool(p.get('review')),original=original if original in stars else None,
                          upstream=original_url,effort=effort,terms=' '.join(terms).lower()))
 def compact_count(n):
@@ -238,10 +238,11 @@ def tablerow(p,number):
     state=f'<a class="record-link" href="{path(p)}#{p["anchor"]}" aria-label="{esc(p["name"])} research record">{tag(st)}</a>'
     if st=='searched':details+=f'<a class="claim-link" href="{path(p)}#contribute" aria-label="Add a Rust rewrite of {esc(p["name"])}">Add rewrite</a>'
     return f'<tr class="rowlinked"><td class="rownum">{number}</td><td><div class="project-cell">{project_link(p,p["upstream"])}{starlink(p["original"])}</div>{compact}{rowlink(p)}</td><td>{effort_html}</td><td>{state}{details}</td><td>{esc(p["cat"])}</td>{tag_cell(p["tags"])}</tr>'
-counts={lane:sum(row['lane']==lane for row in rows) for lane in ('green','yellow','blue','red')}
-default_rows=sorted((r for r in rows if r['lane'] in ('yellow','red')),
+visible_rows=[r for r in rows if not r['ai']]
+counts={lane:sum(row['lane']==lane for row in visible_rows) for lane in ('green','yellow','blue','red')}
+default_rows=sorted((r for r in visible_rows if r['lane'] in ('yellow','red')),
                     key=lambda r:-stars.get(r['original'],{}).get('stars',-1))
-counts.update(next=len(default_rows),all=len(rows))
+counts.update(next=len(default_rows),all=len(visible_rows))
 def lane_button(lane):
     current=' aria-current="true"' if lane=='next' else ''
     return f'<a class="lane lane-{lane}" data-lane="{lane}"{current} href="{filt(lane=lane)}">{esc(lane_labels[lane])} <span>{counts[lane]}</span></a>'
@@ -256,7 +257,7 @@ column_menu='<details class="table-menu" id="column-menu"><summary>Columns</summ
 extra_sorts=''.join(option(key+'-'+direction,spec[0]+' · '+caption) for key,spec in extra_columns.items() for direction,caption in [('desc',spec[1]),('asc',spec[2])])
 extra_headers=''.join(f'<th hidden scope="col" data-extra="{key}"><button class="sort-head" data-sort-by="{key}">{esc(v[0])} <span aria-hidden="true">↕</span></button></th>' for key,v in extra_columns.items())
 directory=f'''<section class="dir" id="directory">{quick}<form class="filterbar" role="search" onsubmit="return false"><label class="search"><span class="screen">Search projects or Rust efforts</span><input type="search" id="query" placeholder="Search" autocomplete="off"><kbd aria-hidden="true">/</kbd></label><label class="select"><span class="screen">Category</span><select id="category">{option('','All categories')}{''.join(option(c,c) for c in cats)}</select></label><label class="select"><span class="screen">Rewrite status</span><select id="status">{option('','All statuses')}{option('wins','Ports and reimplementations')}{''.join(option(k,v) for k,v in labels.items())}</select></label><label class="select sort-picker"><span class="screen">Sort projects</span><select id="sort">{option('index','Index order')}{option('original-desc','Original stars · most first',True)}{option('original-asc','Original stars · fewest first')}{option('rust-desc','Rust stars · most first')}{option('rust-asc','Rust stars · fewest first')}{extra_sorts}</select></label></form>
-<div class="table-tools">{language_menu}{column_menu}<span id="language-chips" aria-live="polite"></span></div><div class="listinfo"><span id="result" aria-live="polite">1–{min(30,len(default_rows))} of {len(default_rows)}</span><button id="clear" hidden>Clear filters</button></div>
+<div class="table-tools">{language_menu}{column_menu}<label class="include-ai"><input type="checkbox" id="include-ai"> Include AI related</label><span id="language-chips" aria-live="polite"></span></div><div class="listinfo"><span id="result" aria-live="polite">1–{min(30,len(default_rows))} of {len(default_rows)}</span><button id="clear" hidden>Clear filters</button></div>
 <div class="table-scroll"><table class="directory"><thead><tr><th scope="col" class="rownum">#</th><th scope="col"><button type="button" class="sort-head" data-sort-by="original" aria-label="Sort by original project stars">Original project <span aria-hidden="true">↕</span></button></th><th scope="col"><button type="button" class="sort-head" data-sort-by="rust" aria-label="Sort by Rust effort stars">Rust effort <span aria-hidden="true">↕</span></button></th><th scope="col">Status</th><th scope="col">Category</th><th scope="col">Tags</th>{extra_headers}</tr></thead><tbody id="rows">{''.join(tablerow(r,n) for n,r in enumerate(default_rows[:30],1))}</tbody></table></div><p id="empty" class="empty" hidden>No matches</p><div class="pager"><a href="/all/">Full list</a><button id="previous" disabled>Previous</button><span id="page"></span><button id="next">Next</button></div><noscript>{link('/all/','Full list')}</noscript></section>'''
 star_counts={key:{'url':v['url'],'stars':v['stars'],'checked':v['checked'],'short':compact_count(v['stars']),'updated':(v.get('lastCommit') or '')[:10],'commits':v.get('commits')} for key,v in stars.items()}
 payload=json.dumps({'labels':plain_data(labels),'rows':plain_data(rows),'stars':star_counts,'marks':language_marks,'statusLanes':lanes},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
