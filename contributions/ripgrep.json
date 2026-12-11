@@ -1,0 +1,9 @@
+{
+  "project": "ripgrep",
+  "name": "ripgrep",
+  "category": "Shells & utilities",
+  "summary": "Command-line tool for recursively searching files using regular expressions.",
+  "repo": "https://github.com/BurntSushi/ripgrep",
+  "contributor": "",
+  "submitted": "2026-12-10"
+}

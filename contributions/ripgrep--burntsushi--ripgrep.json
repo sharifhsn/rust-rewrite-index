@@ -1,0 +1,9 @@
+{
+  "project": "ripgrep",
+  "name": "ripgrep",
+  "url": "https://github.com/BurntSushi/ripgrep",
+  "status": "native",
+  "note": "The original command-line search tool is written in Rust.",
+  "contributor": "",
+  "submitted": "2026-12-10"
+}
