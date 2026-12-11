@@ -4402,5 +4402,25 @@
   "gnumeric": {
     "source": "https://gitlab.gnome.org/GNOME/gnumeric/-/raw/70d37039e0b8331073aa838698693c60b56c394c/icons/256x256/apps/org.gnumeric.gnumeric.png",
     "sha256": "16fb49875bc203556019f8c743adab055e8b88bcedc360091a1265b8176091ad"
+  },
+  "sonobus": {
+    "source": "https://sonobus.net/assets/images/favicon.png",
+    "sha256": "00611927d5c808b19800ab4d1937f640fbd9637dfc6e51a21d02c9c1837f75f2"
+  },
+  "qcad": {
+    "source": "https://raw.githubusercontent.com/qcad/qcad/14047b788a2fe33ff0ff034d23e7624ae5e3efc4/support/logo/qcad_icon.svg",
+    "sha256": "2f0d1c7fbdc4be37140f216490c3d97409bcb58f06fe6333d4a9fe1748d6c956"
+  },
+  "muse-sequencer": {
+    "source": "https://muse-sequencer.github.io/img/muse_icon_64x64.png",
+    "sha256": "26e2b749d9fbd7bc7251a81d3b9bf78f3424d2c15dbe51edb635588d066ace1e"
+  },
+  "kstars": {
+    "source": "https://apps.kde.org/app-icons/org.kde.kstars.svg",
+    "sha256": "0d2637e63fd53a0624f7a5cdbdd1d80b150e9bce247f1a3c1d445183bb3e0802"
+  },
+  "kmymoney": {
+    "source": "https://apps.kde.org/app-icons/org.kde.kmymoney.svg",
+    "sha256": "ec67005adb8f8827b07dc2e5f957321379a41d692a9bb22fc65ca7c615eb123f"
   }
 }
