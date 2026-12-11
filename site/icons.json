@@ -4434,5 +4434,13 @@
   "mediawiki": {
     "source": "https://raw.githubusercontent.com/wikimedia/mediawiki/0caceaa1ed99ab9f85ac60bdf27bc155e5a880b7/mw-config/images/installer-logo.png",
     "sha256": "ce1365b28fd37d81b7b748a3c1e146b7da1d0398f6ec6dd6d74b46ea614e9376"
+  },
+  "wayland": {
+    "source": "https://wayland.freedesktop.org/wayland.png",
+    "sha256": "b66ae11cdad991951e7ff6e5367f092f6b327b3c1a9940b68cb59b4a329fd00d"
+  },
+  "gadgetbridge": {
+    "source": "https://gadgetbridge.org/assets/static/favicon-dark.png",
+    "sha256": "f24eee54720ca870f56f2cc9d7f94a50d381e27a43327b472f8c1de900a356c5"
   }
 }
