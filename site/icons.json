@@ -4214,5 +4214,17 @@
   "gemini-cli": {
     "source": "https://geminicli.com/icon.png",
     "sha256": "351e9f5b1bf863d738cd7be4ed040a625a1419450ae7fc490143e4042b7c2438"
+  },
+  "rea": {
+    "source": "https://raw.githubusercontent.com/morluto/rea/HEAD/website/public/assets/favicon.svg",
+    "sha256": "a7c75cf53a0918cfe7935d90de78b00695ed509e45cde19340c3118214325691"
+  },
+  "pi": {
+    "source": "https://raw.githubusercontent.com/earendil-works/pi/HEAD/apps/p2/public/icons/favicon.svg",
+    "sha256": "4c10f2caea2adf767b4a75a5951cc8fe0bb4aeb3ce6084b1a2fd68e5e279d125"
+  },
+  "frp": {
+    "source": "https://raw.githubusercontent.com/fatedier/frp/HEAD/web/frpc/public/favicon.ico",
+    "sha256": "1d9c02fd321d43ca52b8eb64f3a1388fa66b22d2085a60e25c1eb9b52183abfb"
   }
 }
