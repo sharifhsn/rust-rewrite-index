@@ -4258,5 +4258,17 @@
   "mimalloc": {
     "source": "https://raw.githubusercontent.com/microsoft/mimalloc/master/doc/mimalloc-logo-100.png",
     "sha256": "2b4c281b28f1f7dc8257c264d44bc6b4c90f975ecf49e1a21d761c522da758a0"
+  },
+  "tailcat": {
+    "source": "https://raw.githubusercontent.com/tailscale/tailcat/46d5d0656e42a4a46ce9779c8ed298ce877a9b00/tailcat.png",
+    "sha256": "2ae0cb2b6bd138f1c386dcb3ed19a71411c965e7e3af42853d0b6e7719d88a6c"
+  },
+  "eartrumpet": {
+    "source": "https://raw.githubusercontent.com/File-New-Project/EarTrumpet/00aaa164e9a2c7c3dffbabe7c6dfc2d286f23c39/.chocolatey/logo.png",
+    "sha256": "18e2adb6b9d119821156294695067c35db159c552c9dd3f14ada489eab204d35"
+  },
+  "kakoune": {
+    "source": "https://raw.githubusercontent.com/mawww/kakoune/45992271e91a4ba7b1b1826953259327c782ff6c/doc/kakoune_logo.svg",
+    "sha256": "2718481268e21ab8ac69aac0d6c5f501fccd8c73489bdc63c8fb3f9c6d6e2ff5"
   }
 }
