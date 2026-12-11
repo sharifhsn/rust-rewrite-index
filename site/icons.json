@@ -4314,5 +4314,13 @@
   "brl-cad": {
     "source": "https://raw.githubusercontent.com/BRL-CAD/brlcad/e3b08f7475d84d0f92869e2f25f7593336e8220a/misc/debian/icons/128x128/brlcad.png",
     "sha256": "17b57b58d858dc633bec2421a78f95b026ab807c6129b9f65de63cda1dbbd04b"
+  },
+  "museum-of-all-things": {
+    "source": "https://raw.githubusercontent.com/m4ym4y/museum-of-all-things/a3a6c5f39cf56e7cac1ec4a322cdff78d46db3fb/assets/logo/moat_logo_small.png",
+    "sha256": "31426a90054b18f7d9957db9ff824735641de133ff672a646f160192de6d3d84"
+  },
+  "cubicvr-js": {
+    "source": "https://raw.githubusercontent.com/cjcliffe/CubicVR.js/044e9dc37e30d1a25f2a12f931c2d0aa69b1e4cc/samples/images/cubic_logo.png",
+    "sha256": "ecb29369889ef17ddea578ca78a29eab9f90669addc7f7d7d9dc0306950f8f77"
   }
 }
