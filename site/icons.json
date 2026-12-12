@@ -4494,5 +4494,9 @@
   "fontypython": {
     "source": "https://raw.githubusercontent.com/larygwil/fontypython/64a3dd775cad70c3434b2f11cd1109bd6914f79f/icons/hicolor/scalable/apps/fontypython.svg",
     "sha256": "759c9257cf784b539e5ae404676c5885c4837ef645968a9eec7906669ee3c176"
+  },
+  "shadowsocks": {
+    "source": "https://avatars.githubusercontent.com/u/3006190?v=4",
+    "sha256": "43a748ddc8fb66ea0488602ac60c8e38c26d14837edac045dc0c1f94d2b37e10"
   }
 }

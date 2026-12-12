@@ -1,0 +1,9 @@
+{
+  "project": "shadowsocks",
+  "name": "loggerhead/shadowsocks-rust",
+  "url": "https://github.com/loggerhead/shadowsocks-rust",
+  "status": "implementation",
+  "note": "An independent Rust implementation presented on Show HN in 2017. Its last default-branch commit was in 2018. Compatibility with newer protocol versions is unverified.",
+  "contributor": "",
+  "submitted": "2026-12-12"
+}
