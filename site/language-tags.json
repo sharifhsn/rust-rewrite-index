@@ -4802,5 +4802,11 @@
    "C",
    "Primary language of meta/zstd on GitHub"
   ]
+ ],
+ "shadowsocks": [
+  [
+   "Python",
+   "GitHub primary language for shadowsocks/shadowsocks and the Python source in https://github.com/shadowsocks/shadowsocks/pull/1212/files"
+  ]
  ]
 }

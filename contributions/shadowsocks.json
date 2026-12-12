@@ -1,0 +1,9 @@
+{
+  "project": "shadowsocks",
+  "name": "Shadowsocks",
+  "category": "Servers & proxies",
+  "summary": "The original Python implementation of the Shadowsocks proxy protocol. The default branch now contains only a removal notice.",
+  "repo": "https://github.com/shadowsocks/shadowsocks",
+  "contributor": "",
+  "submitted": "2026-12-12"
+}

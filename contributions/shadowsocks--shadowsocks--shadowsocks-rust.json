@@ -1,0 +1,9 @@
+{
+  "project": "shadowsocks",
+  "name": "shadowsocks-rust",
+  "url": "https://github.com/shadowsocks/shadowsocks-rust",
+  "status": "implementation",
+  "note": "The Shadowsocks project maintains this Rust implementation of the client and server. It implements the protocol independently of the original Python code.",
+  "contributor": "",
+  "submitted": "2026-12-12"
+}
