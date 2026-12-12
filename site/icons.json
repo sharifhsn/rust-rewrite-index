@@ -4442,5 +4442,57 @@
   "gadgetbridge": {
     "source": "https://gadgetbridge.org/assets/static/favicon-dark.png",
     "sha256": "f24eee54720ca870f56f2cc9d7f94a50d381e27a43327b472f8c1de900a356c5"
+  },
+  "sigil": {
+    "source": "https://raw.githubusercontent.com/Sigil-Ebook/Sigil/029e0682cecee271d5b5fe9c5d3cea94f983c9cf/src/Resource_Files/icon/app_icons_alt/app_icon_scalable.svg",
+    "sha256": "0dff19672b84fe399bc8bd02a34bb1e09403c6a07caafa279d2ee3a800fe1ac5"
+  },
+  "qucs-s": {
+    "source": "https://raw.githubusercontent.com/ra3xdh/qucs_s/8547af3d71a9071b7a09920b5375397ffda518db/contrib/InnoSetup/misc/qucs.ico",
+    "sha256": "ec482cf8c724e42e9f13232895f4fe81b0fd5d2ec1334de67a6b3c8c41ea8ec0"
+  },
+  "bitsy": {
+    "source": "https://codeberg.org/adamledoux/bitsy/raw/commit/2f5eecf8b85b52a3e2e5546ee4f6b77e4ce2a3d7/editor/icons/bitsy.png",
+    "sha256": "997eb238691d49832d2e5eeec8e4217db9083a9f0d1131fc3aac67215fa864a5"
+  },
+  "marker-markdown": {
+    "source": "https://raw.githubusercontent.com/fabiocolacio/Marker/97ba59cc77a35b11197ba5f9a1e2e8db62725c62/data/com.github.fabiocolacio.marker.svg",
+    "sha256": "e06e7ff1b6753ad0544c44dab56533f36f6add2f9a8296c77cf4f43cce6c961b"
+  },
+  "freesewing": {
+    "source": "https://freesewing.eu/img/favicon.ico",
+    "sha256": "8e81ce6dc6a3ae3dd57175c0e374c231d6c49108a89bebbe7730df562ed38f39"
+  },
+  "lifelines-genealogy": {
+    "source": "https://lifelines.github.io/lifelines/images/boc.gif",
+    "sha256": "e6dab8844d8400243448c8076cfa8d573cff357d2fbe5f440223a77d1ab150f7"
+  },
+  "libxkbcommon": {
+    "source": "https://xkbcommon.org/favicon.ico",
+    "sha256": "860a552835d3b4139c69ed733e23cdbc6b4a822804a560ece0bae68fa24f52fb"
+  },
+  "ipset": {
+    "source": "https://ipset.netfilter.org/ipset.png",
+    "sha256": "8f36d1154084d3685661ec1d4f6d2f5b3a2111c3c77a11a0d0c5ffae90b22c72"
+  },
+  "mozjs128": {
+    "source": "https://spidermonkey.dev/favicon.svg",
+    "sha256": "d1715e5c558415b691e22c59e60b10148601382e2e67e8534fbc7b0e1a1ecdda"
+  },
+  "valentina-pattern": {
+    "source": "https://gitlab.com/smart-pattern/valentina/-/raw/ec902563f2af0eae526e38b5a99638969f64fc4e/dist/macos/valentina/valentina.xcassets/Valentina.appiconset/icon_128x128.png",
+    "sha256": "7502c71ae2e5667534e5f056c74fef11357525d1056ddb1a9c89b056e83dde6a"
+  },
+  "kazv": {
+    "source": "https://r.lily-is.land/api/v1/repos/the-kazv-project/kazv/raw/icons/kazvlogo-256.png?ref=5385395d417a84184c0f23682f3b1622ece856a6",
+    "sha256": "d218082c82be08353a0c3c0a8db04faefc903f600b3d935ec09628da0dd6eaec"
+  },
+  "libmicrohttpd": {
+    "source": "https://raw.githubusercontent.com/Karlson2k/libmicrohttpd/d2375954a17f8a2aca323691d55ce7aa3d0336b9/contrib/mhd_logo.png",
+    "sha256": "866d8f98f144d3bb5c7d073a76e6d9bdd9dd4274b6bce2db6a991df857b4a6c8"
+  },
+  "fontypython": {
+    "source": "https://raw.githubusercontent.com/larygwil/fontypython/64a3dd775cad70c3434b2f11cd1109bd6914f79f/icons/hicolor/scalable/apps/fontypython.svg",
+    "sha256": "759c9257cf784b539e5ae404676c5885c4837ef645968a9eec7906669ee3c176"
   }
 }
