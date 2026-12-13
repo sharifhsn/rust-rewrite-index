@@ -1,0 +1,9 @@
+{
+  "project": "localsend",
+  "name": "localsnd",
+  "url": "https://github.com/pepa65/localsnd",
+  "status": "implementation",
+  "note": "Rust command-line client for LocalSend. Its roadmap lists multicast discovery and sending and receiving files as implemented. HTTPS and sending clipboard data remain unchecked. Interoperability has not been independently tested.",
+  "contributor": "",
+  "submitted": "2026-12-13"
+}
