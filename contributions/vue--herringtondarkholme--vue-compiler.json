@@ -1,0 +1,9 @@
+{
+  "project": "vue",
+  "name": "vue-compiler",
+  "url": "https://github.com/HerringtonDarkholme/vue-compiler",
+  "status": "underway",
+  "note": "Rust template compiler for Vue. The project roadmap lists server-side rendering as unfinished, and the SSR crate has an empty library entry point. The project covers the compiler only. Output compatibility has not been verified.",
+  "contributor": "",
+  "submitted": "2026-12-13"
+}
