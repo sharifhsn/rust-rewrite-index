@@ -24,15 +24,18 @@
   const compact = n => n >= 1e6 ? (n / 1e6).toFixed(n < 1e7 ? 1 : 0).replace(/\.0$/, '') + 'm' : n >= 1e3 ? (n / 1e3).toFixed(n < 1e4 ? 1 : 0).replace(/\.0$/, '') + 'k' : String(n);
 
   // ---------------------------------------------------------------- index
+  const snapshot = ([stars, language, lastCommit, archived] = []) => ({ stars, language, lastCommit, archived: !!archived });
+  const byStars = (a, b) => (b.stars ?? -1) - (a.stars ?? -1);
+  const enrich = (saved, live) => live ? { ...saved, ...live, language: live.language || saved.language } : saved;
   let indexP = null, indexCache = null;
   const loadIndex = () => indexP || (indexP = fetch(INDEX).then(r => { if (!r.ok) throw 0; return r.json(); }).then(rows => {
     const byId = new Map(), byKey = new Map(), byCase = new Map();
     for (const p of rows) {
       byId.set(p.i, p);
       for (const k of [p.i, p.n, p.g && p.g.split('/')[1]]) { const n = norm(k); if (n.length > 1 && !byKey.has(n)) byKey.set(n, p); }
-      for (const [c, stars] of p.c || []) {
+      for (const [c, ...meta] of p.c || []) {
         const k = c.toLowerCase().replace(/\/$/, ''), had = byCase.get(k);
-        if (had) had.all.push(p); else byCase.set(k, { p, stars, all: [p] });
+        if (had) had.all.push(p); else byCase.set(k, { p, ...snapshot(meta), all: [p] });
       }
     }
     return (indexCache = { rows, byId, byKey, byCase });
@@ -106,15 +109,34 @@
   }
 
   const avatar = (src, size = 20) => h('img', { class: 'r-avatar', src: src ? src + (src.includes('?') ? '&' : '?') + 's=' + size * 2 : '/vendor/octicons/repo.svg', width: size, height: size, alt: '', loading: 'lazy' });
+  function repoMeta(r) {
+    const iso = r.pushed_at || r.lastCommit;
+    const date = iso && iso.slice(0, 10);
+    let updated;
+    if (date && Number.isFinite(Date.parse(date))) {
+      // Match the Rust GUI activity thresholds, measured in whole UTC days.
+      const months = (Math.floor(Date.now() / 864e5) - Date.parse(date) / 864e5) / 30.44;
+      const age = r.archived ? 'archived' : months <= 6 ? 'fresh' : months <= 24 ? 'slow' : 'stale';
+      const title = (r.pushed_at ? 'Last push' : 'Last commit') + ' · ' + date;
+      updated = h('time', { class: 'r-update ' + age, datetime: iso, title }, rel(iso));
+    }
+    return h('span', { class: 'r-meta' },
+      h('span', { class: 'r-facts' },
+        r.language ? h('span', { class: 'r-language', title: 'Primary language' }, r.language) : null,
+        r.stars == null ? null : h('span', { title: r.stars + ' stars' }, '★ ' + compact(r.stars))),
+      updated);
+  }
   const repoRow = r => h('span', { class: 'r-repo' }, avatar(r.owner_avatar),
     h('span', { class: 'r-repo-text' },
       h('span', { class: 'r-name' }, r.full_name, r.archived ? h('span', { class: 'r-flag' }, 'archived') : null, r.listed ? h('span', { class: 'r-flag r-flag-listed' }, 'listed') : null),
       r.description ? h('span', { class: 'r-desc' }, r.description) : null),
-    r.stars == null ? h('span', { class: 'r-meta' }) : h('span', { class: 'r-meta' }, h('span', { title: `${r.stars} stars` }, '★ ' + compact(r.stars)), h('span', { title: r.pushed_at || '' }, rel(r.pushed_at))));
-  const projectRow = (p, chip) => h('span', { class: 'r-repo' },
+    repoMeta(r));
+  const projectRow = (p, chip, repo = snapshot(p.r)) => h('span', { class: 'r-repo' },
     p.m ? h('img', { class: 'r-avatar r-mark', src: `/icons/${encodeURIComponent(p.i)}.png`, width: 20, height: 20, alt: '' }) : h('span', { class: 'r-avatar r-blank' }),
-    h('span', { class: 'r-repo-text' }, h('span', { class: 'r-name' }, p.n), p.g ? h('span', { class: 'r-desc' }, p.g) : null),
-    chip ? null : h('span', { class: 'r-meta' }, 'indexed'));
+    h('span', { class: 'r-repo-text' }, h('span', { class: 'r-name' }, p.n,
+      chip ? null : h('span', { class: 'r-flag r-flag-listed' }, 'indexed'),
+      repo.archived ? h('span', { class: 'r-flag' }, 'archived') : null), p.g ? h('span', { class: 'r-desc' }, p.g) : null),
+    repoMeta(repo));
 
   // ---------------------------------------------------------------- guessing the original
   const PATTERNS = [
@@ -186,18 +208,24 @@
   const rustCombo = combo({
     label: 'Rust repository', placeholder: 'Search GitHub',
     search: async (q, partial) => {
-      // Efforts the index already lists come first: GitHub's search skips owner names such as "uutils".
+      // Match owner names locally too. Rank the combined relevant set before truncating.
       let local = [];
       try {
         const idx = await loadIndex(), lq = q.toLowerCase().trim();
         if (lq.length > 1) local = [...idx.byCase.entries()].filter(([k]) => /^[\w.-]+\/[\w.-]+$/.test(k) && k.includes(lq))
-          .sort(([a, x], [b, y]) => (b.split('/')[1].startsWith(lq) - a.split('/')[1].startsWith(lq)) || (y.stars || 0) - (x.stars || 0))
-          .slice(0, 4).map(([k, x]) => ({ full_name: k, html_url: 'https://github.com/' + k, owner_avatar: `https://avatars.githubusercontent.com/${k.split("/")[0]}`, stars: x.stars, listed: x.all }));
+          .map(([k, { all, p, ...meta }]) => ({ ...meta, full_name: k, html_url: 'https://github.com/' + k, owner_avatar: `https://avatars.githubusercontent.com/${k.split("/")[0]}`, listed: all }));
       } catch {}
-      if (local.length) partial(local);
+      if (local.length) partial(local.sort(byStars).slice(0, 8));
       let remote = [];
       try { remote = await ghSearch(q, true); } catch (e) { if (!local.length) throw e; }
-      return local.concat(remote.filter(r => !local.some(l => l.full_name === r.full_name.toLowerCase()))).slice(0, 8);
+      const results = new Map(local.map(r => [r.full_name, r]));
+      for (const r of remote) {
+        const key = r.full_name.toLowerCase();
+        const saved = results.get(key);
+        const listed = indexCache?.byCase.get(key)?.all;
+        results.set(key, { ...enrich(saved || {}, r), listed: listed || saved?.listed });
+      }
+      return [...results.values()].sort(byStars).slice(0, 8);
     },
     render: repoRow, pick: r => pickRust(r),
   });
@@ -205,16 +233,22 @@
     label: 'Original project', placeholder: 'Search projects',
     search: async (q, partial) => {
       const idx = await loadIndex(), n = norm(q), lq = q.toLowerCase();
-      const local = idx.rows.filter(p => norm(p.n).includes(n) || p.i.includes(lq) || (p.g || '').includes(lq))
-        .sort((a, b) => (norm(b.n).startsWith(n) - norm(a.n).startsWith(n)) || a.n.length - b.n.length).slice(0, 5)
-        .map(p => ({ kind: 'p', p }));
-      partial(local);
+      const local = idx.rows.filter(p => (n && norm(p.n).includes(n)) || p.i.includes(lq) || (p.g || '').includes(lq))
+        .map(p => ({ kind: 'p', p, r: snapshot(p.r) }));
+      const rank = items => items.sort((a, b) => byStars(a.r, b.r)).slice(0, 10);
+      partial(rank(local));
       let remote = [];
-      try { remote = (await ghSearch(q, false)).filter(r => !local.some(l => l.p.g && l.p.g === r.full_name.toLowerCase())).slice(0, 5).map(r => ({ kind: 'r', r })); }
+      try { remote = await ghSearch(q, false); }
       catch (e) { if (!local.length) throw e; }
-      return local.concat(remote);
+      const byRepo = new Map(local.filter(it => it.p.g).map(it => [it.p.g.toLowerCase(), it]));
+      for (const r of remote) {
+        const match = byRepo.get(r.full_name.toLowerCase());
+        if (match) match.r = enrich(match.r, r);
+        else local.push({ kind: 'r', r });
+      }
+      return rank(local);
     },
-    render: it => it.kind === 'p' ? projectRow(it.p) : repoRow(it.r),
+    render: it => it.kind === 'p' ? projectRow(it.p, false, it.r) : repoRow(it.r),
     pick: it => { setOriginal(it.kind === 'p' ? { project: it.p } : { original: it.r }); },
   });
 

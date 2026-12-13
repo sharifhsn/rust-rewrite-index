@@ -28,13 +28,23 @@ print('Verified no Software Map links.')
 # Browser-cache compatibility: HTML must point to the JS/CSS for this release.
 import hashlib,re
 home=(root/'index.html').read_text()
-for name in ('style.css','directory.js','repo-preview.js'):
+for name in ('style.css','directory.js','repo-preview.js','report.js'):
     content=(root/name).read_bytes()
     base=Path(name)
     url=f"/assets/{base.stem}.{hashlib.sha256(content).hexdigest()[:16]}{base.suffix}"
     assert '"'+url+'"' in home,name
     assert (root/url.lstrip('/')).read_bytes()==content,name
     assert f'="{"/"+name}"' not in home,name
+report=(root/'report-index.json').read_bytes()
+assert '/report-index.json?v='+hashlib.sha256(report).hexdigest()[:16] in home
+repos=json.loads((root/'repo-previews.json').read_text())
+for item in json.loads(report):
+    for key,*facts in [[item.get('g'),*item.get('r',[])],*item.get('c',[])]:
+        repo=repos.get(key)
+        if repo:
+            assert facts==[repo['stars'],repo.get('language'),(repo.get('lastCommit') or '')[:10],int(bool(repo.get('archived')))],key
+        else:
+            assert not facts,key
 data=json.loads(re.search(r'id="directory-data">(.*?)</script>',home,re.S)[1])
 by_id={p['id']:p for p in projects}
 for row in data['rows']:
