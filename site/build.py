@@ -79,13 +79,20 @@ preview_data=json.dumps(stars,separators=(',',':'),ensure_ascii=False)
 put('repo-previews.json',preview_data)
 preview_version=hashlib.sha256(preview_data.encode()).hexdigest()[:16]
 def report_index():
+    # Keep the key and star count at their existing positions for the report bot.
+    def facts(key):
+        repo=stars.get(key)
+        if not repo:return []
+        return [repo['stars'],repo.get('language'),(repo.get('lastCommit') or '')[:10],int(bool(repo.get('archived')))]
     out=[]
     for p in ps:
         original=github_repo(p['upstream']) or (p.get('github_repo') or '').lower() or original_repos.get(p['id']) or ''
         keys=sorted({github_repo(c['url']) or effort_repos.get(c['url']) or c['url'].rstrip('/').lower() for c in p['cases']})
-        keys=[[k,stars[k]['stars']] if k in stars else [k] for k in keys]
+        keys=[[k,*facts(k)] for k in keys]
         row=dict(i=p['id'],n=p['name'])
-        if original:row['g']=original
+        if original:
+            row['g']=original
+            if original in stars:row['r']=facts(original)
         if p['upstream']:row['u']=p['upstream']
         if keys:row['c']=keys
         if p['id'] in marks:row['m']=1
