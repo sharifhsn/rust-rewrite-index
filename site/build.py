@@ -187,8 +187,7 @@ for p in ordered:
             effort=dict(name=case['name'],url=case['url'],updated=case['updated'],coverage=None,
                         repo=repo if repo in stars else None,owner=owner)
             others=[]
-            for other in p['cases']:
-                if other is case:continue
+            for _,other in group[1:]:
                 key=github_repo(other['url']) or effort_repos.get(other['url'])
                 others.append(dict(name=other['name'],url=other['url'],repo=key if key in stars else None))
             others.sort(key=lambda o:-stars.get(o['repo'],{}).get('stars',-1))
@@ -196,7 +195,7 @@ for p in ordered:
         anchor=attempt_anchor(case) if case else 'attempts'
         terms=[p['id'],p['name'],p['cat'],p['summary']]+[item['name'] for _,item in group if item]+[name for name,_ in tags]
         rows.append(dict(audited=bool(p.get('headline_review')),measured=bool(effort and effort['coverage']),
-                         attempts=len(p['cases']),scope=status,rank=rank,anchor=anchor,tags=tags,id=p['id'],
+                         attempts=len(group) if case else 0,scope=status,rank=rank,anchor=anchor,tags=tags,id=p['id'],
                          name=p['name'],cat=p['cat'],ai=p['cat'].casefold() in {'ai & machine learning','machine learning'},lane=lanes[status],icon=p['id'] in marks,
                          reviewed=bool(p.get('review')),original=original if original in stars else None,
                          upstream=original_url,effort=effort,terms=' '.join(terms).lower()))

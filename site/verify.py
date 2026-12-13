@@ -36,7 +36,17 @@ for name in ('style.css','directory.js','repo-preview.js'):
     assert (root/url.lstrip('/')).read_bytes()==content,name
     assert f'="{"/"+name}"' not in home,name
 data=json.loads(re.search(r'id="directory-data">(.*?)</script>',home,re.S)[1])
+by_id={p['id']:p for p in projects}
 for row in data['rows']:
+    # The badge, popup and optional attempt count all describe this status.
+    key=(row['id'],row['scope'])
+    cases=[c for c in by_id[row['id']]['cases'] if c['status']==row['scope']]
+    assert row['attempts']==len(cases),key
+    assert bool(row['effort'])==bool(cases),key
+    if cases:
+        effort=row['effort']
+        assert effort['url']==cases[0]['url'],key
+        assert sorted(o['url'] for o in effort['others'])==sorted(c['url'] for c in cases[1:]),key
     for peer in ([row['effort']] if row['effort'] else []):
         check=peer.get('coverage')
         if check:
