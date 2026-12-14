@@ -277,14 +277,11 @@
 
   // form parts
   const chipRow = h('div', { class: 'r-field' });
-  // /riir/effort accepts auto, native, alternative, implementation and
-  // underway (portfolia/feedback-worker/riir.js at 5f84d66). Bot PR #46
-  // consumes the same values and verifies them against repository evidence.
   const relation = h('select', { id: 'r-relation', onchange: () => {
     state.status = relation.value;
     if (state.status === 'native') { state.editing = false; origCombo.reset(); }
     sync();
-  }}, ...[['auto','Let RIIR check'],['alternative','Alternative'],['underway','Partial rewrite'],
+  }}, ...[['auto','Automatic'],['alternative','Alternative'],['underway','Partial rewrite'],
           ['implementation','Reimplementation'],['native','Rust-native project']].map(([value, text]) => h('option', {value}, text)));
   const originalLabel = h('div', { class: 'r-label' }, 'Original project');
   const hint = h('p', { class: 'r-hint' });
@@ -292,21 +289,21 @@
   const note = h('input', { type: 'text', id: 'r-note', maxlength: '400', placeholder: 'Note (optional)', autocomplete: 'off' });
   const user = h('input', { type: 'text', id: 'r-user', maxlength: '40', placeholder: 'GitHub username (optional)', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false' });
   const trap = h('input', { type: 'text', name: 'website', tabindex: '-1', autocomplete: 'off', class: 'r-hp', 'aria-hidden': 'true' });
-  const send = h('button', { type: 'submit', class: 'cta r-send' }, 'Send for review');
+  const send = h('button', { type: 'submit', class: 'cta r-send' }, 'Send');
   const err = h('p', { class: 'r-error', role: 'alert' });
   view.form.append(
     h('label', { class: 'r-label', for: 'r-relation' }, 'Relationship'), relation, hint,
     originalLabel, chipRow, duplicate,
     h('label', { class: 'screen', for: 'r-note' }, 'Note'), note,
     h('label', { class: 'screen', for: 'r-user' }, 'GitHub username'), h('div', { class: 'r-at' }, h('span', { 'aria-hidden': 'true' }, '@'), user),
-    trap, err, h('small', {class:'r-public'}, 'Reports are public GitHub issues.'), send);
+    trap, err, h('small', {class:'r-public'}, 'Public GitHub issue'), send);
   view.form.addEventListener('submit', e => { e.preventDefault(); submit(); });
 
   function show(...names) { for (const [k, el] of Object.entries(view)) el.hidden = !names.includes(k); }
 
   function reset() {
     state = { rust: null, project: fixed, original: null, status: 'auto', guessing: false, editing: false };
-    send.textContent = 'Send for review'; rustCombo.reset(); origCombo.reset(); note.value = ''; user.value = ''; trap.value = ''; err.textContent = '';
+    send.textContent = 'Send'; rustCombo.reset(); origCombo.reset(); note.value = ''; user.value = ''; trap.value = ''; err.textContent = '';
     show('find'); sync();
   }
 
@@ -385,7 +382,7 @@
     originalLabel.hidden = chipRow.hidden = native;
     originalLabel.textContent = state.status === 'auto' && !fixed && !state.another ? 'Original project (optional)' : 'Original project';
     hint.textContent = ({
-      auto:'RIIR checks the repository and its README. Unclear matches go to a maintainer.',
+      auto:'Original and relationship inferred from the repository.',
       alternative:'Same task, different interface.',
       underway:'Targets the original with compatibility gaps.',
       implementation:'Implements a specific interface, protocol or format.',
@@ -426,10 +423,10 @@
       data = await r.json().catch(() => ({}));
     } catch { r = null; }
     if (state !== submitting) return;
-    state.sending = false; send.textContent = 'Send for review'; sync();
+    state.sending = false; send.textContent = 'Send'; sync();
     if (r && (r.status === 201 || r.status === 202)) {
       view.done.replaceChildren(
-        h('strong', {}, r.status === 201 ? 'Submitted for review' : 'Queued for GitHub'),
+        h('strong', {}, r.status === 201 ? 'Sent' : 'Queued'),
         r.status === 201 && data.url ? h('a', { href: data.url }, `Issue #${data.number}`) : null,
         h('button', { type: 'button', class: 'cta-quiet', onclick: () => { reset(); rustCombo.input.focus(); } }, 'Report another'));
       show('picked', 'done');
