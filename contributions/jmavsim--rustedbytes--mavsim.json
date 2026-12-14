@@ -1,0 +1,9 @@
+{
+  "project": "jmavsim",
+  "contributor": "",
+  "submitted": "2026-12-14",
+  "url": "https://github.com/RustedBytes/mavsim",
+  "name": "MAVSim Rust",
+  "status": "underway",
+  "note": "MAVSim Rust rewrites jMAVSim in Rust and replaces the Java desktop interface with egui. It retains the original simulation assets. Full compatibility with the PX4 simulator interface and desktop behavior remains unverified."
+}

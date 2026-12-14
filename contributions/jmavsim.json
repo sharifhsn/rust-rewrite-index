@@ -1,0 +1,9 @@
+{
+  "project": "jmavsim",
+  "contributor": "",
+  "submitted": "2026-12-14",
+  "name": "jMAVSim",
+  "category": "Graphics & devices",
+  "repo": "https://github.com/PX4/jMAVSim",
+  "summary": "Java flight simulator with a graphical display and MAVLink support. PX4 maintains this fork of the discontinued DrTon project."
+}
