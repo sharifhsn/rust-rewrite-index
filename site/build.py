@@ -2,6 +2,7 @@
 from discovery import load_projects
 from research_records import apply_reviews, STATUS_ORDER
 import contributions as contrib
+from report_links import report_links
 from wording import plain_html, plain_data
 from attempt_records import ledger, apply_rankings, include_candidates
 from ownership import confirmations, url_key
@@ -331,18 +332,8 @@ for p in ps:
             extra+=link(repo.rstrip('/')+'/issues','Issue tracker')
         report=reports.get((k,repo.lower()))
         if report and github_repo(repo):
-            base='https://github.com/'+github_repo(repo)
-            rev=report.get('revision')
-            if isinstance(rev,str) and len(rev)==40 and all(ch in '0123456789abcdef' for ch in rev):
-                extra+=link(base+'/tree/'+rev,'Source revision')
-                document=report.get('document')
-                if isinstance(document,str) and document and '..' not in document.split('/'):
-                    extra+=link(base+'/blob/'+rev+'/'+quote(document,safe='/'),'Project documentation')
-            pull=str(report.get('pull') or '').lower()
-            if pull.startswith(base+'/pull/') and pull.removeprefix(base+'/pull/').isdigit():
-                extra+=link(pull,'Merged change')
-            if type(report.get('issue')) is int and report['issue']>0:
-                extra+=link('https://github.com/'+contrib.REPO+'/issues/'+str(report['issue']),'Report')
+            for title,url in report_links(github_repo(repo),report):
+                extra+=link(url,title)
         lineage=c.get('lineage')
         history=''
         key=github_repo(repo) or effort_repos.get(repo)
