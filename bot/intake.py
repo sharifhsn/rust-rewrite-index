@@ -3,6 +3,7 @@ import base64, hashlib, json, os, re, subprocess, time
 from pathlib import Path
 from datetime import datetime, timezone
 from urllib.parse import urlsplit, quote, urlencode
+import upstream
 
 SLUG = re.compile(r'[A-Za-z0-9-]+/(?!\.{1,2}$)[A-Za-z0-9_.-]+')
 KINDS = ('alternative', 'underway', 'implementation', 'native')
@@ -128,15 +129,47 @@ def prepare(rec, index, cats, gh):
     if not pid and not original and rec['status'] not in ('auto','native'):
         raise ValueError('Select an original project.')
     selected = targets[pid]['n'] if pid else (original or {}).get('name')
-    docs=None
-    if rec['status']!='native' and (not selected or selected.lower() not in (info['description']+text).lower()):
+    docs=origin=None
+    automatic=not selected and rec['status']=='auto'
+    current=info['description']+'\n'+text[:6200]
+    if rec['status']!='native' and ((not selected and not upstream.claims(current)[0]) or
+                                  (selected and selected.lower() not in current.lower())):
         docs=documentation(full,sha,selected,gh)
-    sources=info['description']+'\n'+(docs or {}).get('excerpt','')+'\n'+text
-    matches = candidates(sources,index,full) if not selected and rec['status']=='auto' else []
+    sources=current+'\n'+(docs or {}).get('excerpt','')
+    if automatic:
+        origin=upstream.resolve(info,sha,sources,index,gh)
+        if origin:
+            original=public(origin['repo'],gh)
+            canonical=original['full_name'].lower()
+            if canonical==full.lower() or original['archived'] or not original.get('id'):
+                raise ValueError('Original repository identity needs confirmation.')
+            if origin.get('objects') and canonical!=origin['repo'].lower():
+                raise ValueError('The original moved during source comparison.')
+            origin['id']=original['id']
+            known=by_repo.get(canonical) or by_repo.get(origin['repo'].lower())
+            pid=known['i'] if known else None
+            selected=known['n'] if known else original['name']
+            if origin.get('excerpt'):
+                docs=dict(path=origin['path'],revision=origin['revision'],excerpt=origin.pop('excerpt'))
+    matches=[]
+    if automatic and not selected:
+        names,_=upstream.claims(sources)
+        if names:
+            # Do not replace an unknown named project with an incidental mention.
+            matches=[{'id':p['i'],'name':p['n']} for p in index
+                     if (p.get('g') or '').lower()!=full.lower() and names.keys() & {
+                         p['n'].lower(),p['i'],(p.get('g') or '').lower().split('/')[-1]}]
+            if len(matches)!=1:
+                raise ValueError('The named original could not be verified. Confirm its public repository.')
+        else:
+            matches=candidates(sources,index,full)
     data = dict(repository=full,description=info['description'],language=info['language'],
                 requested=rec['status'],original=selected,original_repo=(original or {}).get('full_name'),
                 candidates=matches,categories=cats,reporter_hint=clean(rec.get('note')),sample=pr,documentation=docs,readme=text[:6200])
-    return dict(data=data, info=info, sha=sha, pid=pid, original=(original or {}).get('full_name'))
+    if origin:
+        data['attribution']=dict(method=origin['method'],matching_paths=sorted(origin.get('objects',{})))
+        data['readme']=text[:4800]+'\n'+text[-800:] if len(text)>5600 else text
+    return dict(data=data, info=info, sha=sha, pid=pid, original=(original or {}).get('full_name'),origin=origin)
 
 def checked(rec, index, cats, gh, state, number, dry=False):
     # One immutable request per issue version. Re-polling does not re-fetch or dispatch.
@@ -178,9 +211,11 @@ def checked(rec, index, cats, gh, state, number, dry=False):
         if len(excerpt)<12 or not any(excerpt in clean(source,10000) for source in sources):
             raise ValueError('No matching first-party description or README passage.')
         target=next((p for p in index if p['i']==packet['pid']),{})
-        if kind=='implementation' and not re.search(r'compatib|drop[- ]in|protocol|interoperab|conform|parity|specification',' '.join(sources),re.I):
+        if kind=='implementation' and not re.search(r'compatib|drop[- ]in|protocol|interoperab|conform|parity|specification',' '.join(sources[:2]),re.I):
             raise ValueError('No explicit evidence of interface compatibility.')
         names=[target.get('n'),target.get('i'),d.get('original'),(d.get('original_repo') or '').split('/')[-1]]
+        if packet.get('origin'):
+            names.append(packet['origin']['repo'].split('/')[-1])
         if not any(n and len(token(n))>=2 and re.search(r'(?<![a-z0-9])'+re.escape(n)+r'(?![a-z0-9])',excerpt,re.I) for n in names):
             raise ValueError('The cited passage does not identify the original.')
     note=clean(answer.get('note'))
@@ -260,6 +295,11 @@ def enrich(tree,pid,packet,original,gh,sandbox,number):
         result.update(logo(tree,pid,original,sandbox))
     result[path]=encode(stars,1,True,True)
     sources={'project':pid,'url':info['url'],'revision':packet['sha'],'issue':number}
+    if packet.get('origin'):
+        sources['origin']=packet['origin']
+        if packet['origin']['revision']!=packet['sha']:
+            sources['reviewed_revision']=packet['sha']
+            sources['revision']=packet['origin']['revision']
     if packet['data'].get('documentation'):sources['document']=packet['data']['documentation']['path']
     if packet['data']['sample']:sources['pull']=packet['data']['sample']['url']
     result[f'site/research/reports/{number}.json']=encode(sources)

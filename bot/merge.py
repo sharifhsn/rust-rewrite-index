@@ -277,6 +277,10 @@ def effort_files(rec, index, cats, number):
     def listed(p, key):
         return p and any(c[0].lower() in (key.lower(), 'https://github.com/'+key.lower()) for c in p.get('c', []))
     target = by_repo.get(full.lower()) if rec['status']=='native' else by_id.get(rec.get('project'))
+    if not target and rec['status']=='auto' and not rec.get('original') and not rec.get('project'):
+        existing=[p for p in index if listed(p,full)]
+        if len(existing)==1:return {},existing[0]['i'],None,None
+        if existing:raise ValueError('Already listed for multiple projects. Select the intended original.')
     if listed(target, full):
         return {}, target['i'], None, None
     packet, kind, note, category = intake.checked(rec,index,cats,gh_api,STATE,number,DRY)
@@ -293,6 +297,9 @@ def effort_files(rec, index, cats, number):
     key = packet['original'] or by_id.get(pid,{}).get('g')
     if key:
         original = intake.public(key,gh_api)
+        if packet.get('origin') and (original.get('id')!=packet['origin']['id'] or
+                                     original['full_name'].lower()!=key.lower() or original['archived']):
+            raise ValueError('Original identity changed after the evidence review.')
         known = by_repo.get(original['full_name'].lower()) or by_repo.get(key.lower())
         if known:
             if pid and pid!=known['i']:raise ValueError('Original identity changed during review.')
