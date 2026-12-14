@@ -34,6 +34,18 @@ effort_repos=json.loads((ROOT/'effort-repos.json').read_text())
 audits=ledger('headlines.json')
 include_candidates(ps,audits)
 credits=contrib.apply_contributions(ps)
+# bot/intake.py enrich() stores the public provenance of approved issues
+# under site/research/reports/<issue>.json. Only construct links to GitHub
+# using the actual effort repository, never an arbitrary submitted URL.
+reports={}
+for report in (ROOT/'research'/'reports').glob('*.json'):
+    try:
+        ref=json.loads(report.read_text())
+    except (ValueError,OSError):
+        continue
+    if isinstance(ref,dict) and isinstance(ref.get('project'),str) and isinstance(ref.get('url'),str):
+        reports[(ref['project'],ref['url'].lower())]=ref
+
 if any(p['status']=='unassessed' for p in ps):
     labels['unassessed']='Awaiting Rust assessment'
     definitions['unassessed']='This project meets the discovery criterion; its Rust relationship has yet to be assessed.'
@@ -317,6 +329,20 @@ for p in ps:
         if c.get('release'):extra+=link(c['release'],'4.0 release')
         if repo.startswith('https://github.com/') and len(repo.rstrip('/').split('/'))==5:
             extra+=link(repo.rstrip('/')+'/issues','Issue tracker')
+        report=reports.get((k,repo.lower()))
+        if report and github_repo(repo):
+            base='https://github.com/'+github_repo(repo)
+            rev=report.get('revision')
+            if isinstance(rev,str) and len(rev)==40 and all(ch in '0123456789abcdef' for ch in rev):
+                extra+=link(base+'/tree/'+rev,'Source revision')
+                document=report.get('document')
+                if isinstance(document,str) and document and '..' not in document.split('/'):
+                    extra+=link(base+'/blob/'+rev+'/'+quote(document,safe='/'),'Project documentation')
+            pull=str(report.get('pull') or '').lower()
+            if pull.startswith(base+'/pull/') and pull.removeprefix(base+'/pull/').isdigit():
+                extra+=link(pull,'Merged change')
+            if type(report.get('issue')) is int and report['issue']>0:
+                extra+=link('https://github.com/'+contrib.REPO+'/issues/'+str(report['issue']),'Report')
         lineage=c.get('lineage')
         history=''
         key=github_repo(repo) or effort_repos.get(repo)
