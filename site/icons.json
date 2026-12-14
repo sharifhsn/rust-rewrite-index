@@ -4498,5 +4498,9 @@
   "shadowsocks": {
     "source": "https://avatars.githubusercontent.com/u/3006190?v=4",
     "sha256": "43a748ddc8fb66ea0488602ac60c8e38c26d14837edac045dc0c1f94d2b37e10"
+  },
+  "slatedb": {
+    "source": "https://avatars.githubusercontent.com/u/165073571?v=4",
+    "sha256": "fa2650e4f94511f897f251d527f26b66f1014eacef7e14ff7998ecf6bc1717d1"
   }
 }

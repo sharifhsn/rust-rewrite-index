@@ -1,0 +1,10 @@
+{
+  "project": "slatedb",
+  "name": "SlateDB",
+  "category": "Databases & indexing",
+  "summary": "An embedded key-value database that stores its log and sorted tables in object storage.",
+  "repo": "https://github.com/slatedb/slatedb",
+  "upstream": "https://slatedb.io/",
+  "contributor": "",
+  "submitted": "2026-12-14"
+}
