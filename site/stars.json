@@ -37691,6 +37691,24 @@
   "stars": 3426,
   "url": "https://github.com/pwmt/zathura"
  },
+ "px4/jmavsim": {
+  "archived": false,
+  "branch": "main",
+  "checked": "2026-12-14T15:20:24+00:00",
+  "commits": 384,
+  "created": "2015-06-13T23:11:25Z",
+  "description": "Simple multirotor simulator with MAVLink protocol support",
+  "fork": true,
+  "forks": 221,
+  "fullName": "PX4/jMAVSim",
+  "language": "Java",
+  "lastCommit": "2026-01-29T03:34:12Z",
+  "license": "BSD-3-Clause",
+  "owner": "PX4",
+  "ownerType": "Organization",
+  "stars": 107,
+  "url": "https://github.com/PX4/jMAVSim"
+ },
  "py-pdf/pypdf": {
   "archived": false,
   "branch": "main",
@@ -41254,6 +41272,24 @@
   "ownerType": "Organization",
   "stars": 2437,
   "url": "https://github.com/RustCrypto/hashes"
+ },
+ "rustedbytes/mavsim": {
+  "archived": false,
+  "branch": "main",
+  "checked": "2026-12-14T15:20:24+00:00",
+  "commits": 60,
+  "created": "2026-06-02T10:21:16Z",
+  "description": "Rust native rewrite of MAVSim with MAVLink/PX4 SITL compatibility",
+  "fork": false,
+  "forks": 0,
+  "fullName": "RustedBytes/mavsim",
+  "language": "Rust",
+  "lastCommit": "2026-06-06T21:04:38Z",
+  "license": "BSD-3-Clause",
+  "owner": "RustedBytes",
+  "ownerType": "Organization",
+  "stars": 11,
+  "url": "https://github.com/RustedBytes/mavsim"
  },
  "rustedfirmware-a/rusted-firmware-a": {
   "archived": false,

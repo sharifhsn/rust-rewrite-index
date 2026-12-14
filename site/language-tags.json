@@ -4814,5 +4814,11 @@
    "Rust",
    "GitHub primary language for slatedb/slatedb and the Rust engine in https://github.com/slatedb/slatedb/tree/f2bebfad07ac1fd0403201cd639c23bec8d8d978/slatedb/src"
   ]
+ ],
+ "jmavsim": [
+  [
+   "Java",
+   "Primary language of PX4/jMAVSim on GitHub. Source at https://github.com/PX4/jMAVSim/tree/665b26d62d36a33b6bf01c5931c589beb812c6a2/src"
+  ]
  ]
 }
