@@ -289,21 +289,21 @@
   const note = h('input', { type: 'text', id: 'r-note', maxlength: '400', placeholder: 'Note (optional)', autocomplete: 'off' });
   const user = h('input', { type: 'text', id: 'r-user', maxlength: '40', placeholder: 'GitHub username (optional)', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false' });
   const trap = h('input', { type: 'text', name: 'website', tabindex: '-1', autocomplete: 'off', class: 'r-hp', 'aria-hidden': 'true' });
-  const send = h('button', { type: 'submit', class: 'cta r-send' }, 'Send');
+  const send = h('button', { type: 'submit', class: 'cta r-send' }, 'Create public issue');
   const err = h('p', { class: 'r-error', role: 'alert' });
   view.form.append(
     h('label', { class: 'r-label', for: 'r-relation' }, 'Relationship'), relation, hint,
     originalLabel, chipRow, duplicate,
     h('label', { class: 'screen', for: 'r-note' }, 'Note'), note,
     h('label', { class: 'screen', for: 'r-user' }, 'GitHub username'), h('div', { class: 'r-at' }, h('span', { 'aria-hidden': 'true' }, '@'), user),
-    trap, err, h('small', {class:'r-public'}, 'Public GitHub issue'), send);
+    trap, err, send);
   view.form.addEventListener('submit', e => { e.preventDefault(); submit(); });
 
   function show(...names) { for (const [k, el] of Object.entries(view)) el.hidden = !names.includes(k); }
 
   function reset() {
     state = { rust: null, project: fixed, original: null, status: 'auto', guessing: false, editing: false };
-    send.textContent = 'Send'; rustCombo.reset(); origCombo.reset(); note.value = ''; user.value = ''; trap.value = ''; err.textContent = '';
+    send.textContent = 'Create public issue'; rustCombo.reset(); origCombo.reset(); note.value = ''; user.value = ''; trap.value = ''; err.textContent = '';
     show('find'); sync();
   }
 
@@ -382,7 +382,7 @@
     originalLabel.hidden = chipRow.hidden = native;
     originalLabel.textContent = state.status === 'auto' && !fixed && !state.another ? 'Original project (optional)' : 'Original project';
     hint.textContent = ({
-      auto:'Original and relationship inferred from the repository.',
+      auto:'Choose an original below if known.',
       alternative:'Same task, different interface.',
       underway:'Targets the original with compatibility gaps.',
       implementation:'Implements a specific interface, protocol or format.',
@@ -423,7 +423,7 @@
       data = await r.json().catch(() => ({}));
     } catch { r = null; }
     if (state !== submitting) return;
-    state.sending = false; send.textContent = 'Send'; sync();
+    state.sending = false; send.textContent = 'Create public issue'; sync();
     if (r && (r.status === 201 || r.status === 202)) {
       view.done.replaceChildren(
         h('strong', {}, r.status === 201 ? 'Sent' : 'Queued'),

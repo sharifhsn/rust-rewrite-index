@@ -219,7 +219,7 @@ dialog.report::backdrop{background:rgba(36,40,42,.45)}
 @keyframes r-wait{from{width:12px}to{width:48px}}
 @media(prefers-reduced-motion:reduce){.r-dots{animation:none;width:36px}}
 .r-form select{min-width:0;width:100%;font-size:16px;color:inherit;background:var(--faint);padding:9px 10px;border-radius:4px;border:1px solid var(--line)}
-.r-hint,.r-public,.r-duplicate{font-size:13px;color:var(--muted);line-height:1.4;margin:0}
+.r-hint,.r-duplicate{font-size:13px;color:var(--muted);line-height:1.4;margin:0}
 .r-duplicate:empty{display:none}
 .r-form .r-field[hidden],.r-form .r-label[hidden]{display:none}
 .r-form .r-send:hover:enabled{background:#7d3518;border-color:#7d3518;color:#fff}
