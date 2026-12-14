@@ -1,0 +1,9 @@
+{
+  "project": "rocksdb",
+  "name": "SlateDB",
+  "url": "https://github.com/slatedb/slatedb",
+  "status": "alternative",
+  "note": "SlateDB is an embedded key-value store in Rust. Like RocksDB, it uses a log-structured merge tree. It has its own API and stores data in object storage, so switching requires application changes.",
+  "contributor": "",
+  "submitted": "2026-12-14"
+}
