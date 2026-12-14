@@ -34,6 +34,13 @@ effort_repos=json.loads((ROOT/'effort-repos.json').read_text())
 audits=ledger('headlines.json')
 include_candidates(ps,audits)
 credits=contrib.apply_contributions(ps)
+# Structured reports point to the inspected revision. Construct URLs only
+# from canonical repository keys and bounded identifiers.
+reports={}
+for report in (ROOT/'research'/'reports').glob('*.json'):
+    ref=json.loads(report.read_text())
+    reports[(ref['project'],ref['url'].lower())]=ref
+
 if any(p['status']=='unassessed' for p in ps):
     labels['unassessed']='Awaiting Rust assessment'
     definitions['unassessed']='This project meets the discovery criterion; its Rust relationship has yet to be assessed.'
@@ -317,6 +324,20 @@ for p in ps:
         if c.get('release'):extra+=link(c['release'],'4.0 release')
         if repo.startswith('https://github.com/') and len(repo.rstrip('/').split('/'))==5:
             extra+=link(repo.rstrip('/')+'/issues','Issue tracker')
+        report=reports.get((k,repo.lower()))
+        if report and github_repo(repo):
+            base='https://github.com/'+github_repo(repo)
+            rev=report['revision']
+            if len(rev)==40 and all(ch in '0123456789abcdef' for ch in rev):
+                extra+=link(base+'/tree/'+rev,'Source revision')
+                document=report.get('document')
+                if document and '..' not in document.split('/'):
+                    extra+=link(base+'/blob/'+rev+'/'+quote(document,safe='/'),'Project documentation')
+            pull=(report.get('pull') or '').lower()
+            if pull.startswith(base+'/pull/') and pull.removeprefix(base+'/pull/').isdigit():
+                extra+=link(pull,'Merged change')
+            if type(report['issue']) is int:
+                extra+=link('https://github.com/'+contrib.REPO+'/issues/'+str(report['issue']),'Report')
         lineage=c.get('lineage')
         history=''
         key=github_repo(repo) or effort_repos.get(repo)

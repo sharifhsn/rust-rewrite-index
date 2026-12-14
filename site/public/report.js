@@ -42,6 +42,14 @@
   }).catch(e => { indexP = null; throw e; }));
 
   // ---------------------------------------------------------------- GitHub search through the Worker
+  // Turn repository links into an exact lookup. Never send URL parameters or fragments.
+  function queryText(value) {
+    const clean = value.trim();
+    const m = clean.match(/^(?:(?:https?:\/\/)?(?:www\.)?github\.com\/)?([a-z0-9-]+\/[\w.-]+?)(?:\.git)?\/?(?:[?#].*)?$/i);
+    if (m) return m[1];
+    if (/:\/\/|^github\.com\//i.test(clean)) throw Error('Use a GitHub repository URL.');
+    return clean;
+  }
   const cache = new Map();
   async function ghSearch(q, rust) {
     const key = (rust ? 'r:' : 'a:') + q.toLowerCase().replace(/\s+/g, ' ');
@@ -81,7 +89,9 @@
       setActive(found.length ? 0 : -1);
     };
     async function go(force) {
-      const q = input.value.trim();
+      let q;
+      try { q = queryText(input.value); }
+      catch (e) { last = null; show([]); note.textContent = e.message; return; }
       if (!force && q === last) return;          // duplicate or still in flight
       last = q;
       const mine = ++seq;
@@ -98,14 +108,18 @@
         note.textContent = e && e.message ? e.message : 'Search failed.';
       } finally { if (mine === seq) list.removeAttribute('aria-busy'); }
     }
-    input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(go, delay); });
+    input.addEventListener('input', () => {
+      clearTimeout(timer); seq++; last = null; show([]); note.textContent = '';
+      list.removeAttribute('aria-busy');
+      timer = setTimeout(go, delay);
+    });
     input.addEventListener('keydown', e => {
       if (e.key === 'ArrowDown' && items.length) { e.preventDefault(); setActive((active + 1) % items.length); }
       else if (e.key === 'ArrowUp' && items.length) { e.preventDefault(); setActive((active - 1 + items.length) % items.length); }
       else if (e.key === 'Enter') { e.preventDefault(); clearTimeout(timer); if (active >= 0 && items[active]) pick(items[active]); else go(true); }
     });
     const wrap = h('div', { class: 'r-combo' }, h('label', { class: 'screen', for: id + 'i' }, label), input, note, list);
-    return { el: wrap, input, reset() { input.value = ''; last = null; seq++; show([]); note.textContent = ''; } };
+    return { el: wrap, input, reset() { clearTimeout(timer); input.value = ''; last = null; seq++; list.removeAttribute('aria-busy'); show([]); note.textContent = ''; } };
   }
 
   const avatar = (src, size = 20) => h('img', { class: 'r-avatar', src: src ? src + (src.includes('?') ? '&' : '?') + 's=' + size * 2 : '/vendor/octicons/repo.svg', width: size, height: size, alt: '', loading: 'lazy' });
@@ -162,7 +176,7 @@
   const stripRs = name => name.toLowerCase().replace(/^(?:rust|rs)[-_]|[-_](?:rust|rs)$|^rust(?=[a-z]{3})|(?<=[a-z]{3})rs$/g, '');
   async function readme(full) {
     try {
-      const r = await fetch(`https://raw.githubusercontent.com/${full}/HEAD/README.md`);
+      const r = await fetch(`https://raw.githubusercontent.com/${full}/HEAD/README.md`, {signal: AbortSignal.timeout(4000)});
       return r.ok ? (await r.text()).slice(0, 20000) : '';
     } catch { return ''; }
   }
@@ -198,7 +212,7 @@
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
   dlg.addEventListener('keydown', e => {   // keep Tab inside the dialog
     if (e.key !== 'Tab') return;
-    const f = [...dlg.querySelectorAll('a[href],button:not([disabled]),input:not([type=hidden]):not([tabindex="-1"])')].filter(el => el.offsetParent !== null);
+    const f = [...dlg.querySelectorAll('a[href],button:not([disabled]),select:not([disabled]),input:not([type=hidden]):not([tabindex="-1"])')].filter(el => el.offsetParent !== null);
     if (!f.length) return;
     const first = f[0], lastEl = f[f.length - 1];
     if (e.shiftKey && document.activeElement === first) { e.preventDefault(); lastEl.focus(); }
@@ -206,13 +220,13 @@
   });
 
   const rustCombo = combo({
-    label: 'Rust repository', placeholder: 'Search GitHub',
+    label: 'Rust repository', placeholder: 'Search or paste a GitHub URL',
     search: async (q, partial) => {
       // Match owner names locally too. Rank the combined relevant set before truncating.
       let local = [];
       try {
         const idx = await loadIndex(), lq = q.toLowerCase().trim();
-        if (lq.length > 1) local = [...idx.byCase.entries()].filter(([k]) => /^[\w.-]+\/[\w.-]+$/.test(k) && k.includes(lq))
+        if (lq.length > 1) local = [...idx.byCase.entries()].filter(([k]) => /^[\w.-]+\/[\w.-]+$/.test(k) && (lq.includes('/') ? k === lq : k.includes(lq)))
           .map(([k, { all, p, ...meta }]) => ({ ...meta, full_name: k, html_url: 'https://github.com/' + k, owner_avatar: `https://avatars.githubusercontent.com/${k.split("/")[0]}`, listed: all }));
       } catch {}
       if (local.length) partial(local.sort(byStars).slice(0, 8));
@@ -230,10 +244,10 @@
     render: repoRow, pick: r => pickRust(r),
   });
   const origCombo = combo({
-    label: 'Original project', placeholder: 'Search projects',
+    label: 'Original project', placeholder: 'Search projects or paste a GitHub URL',
     search: async (q, partial) => {
       const idx = await loadIndex(), n = norm(q), lq = q.toLowerCase();
-      const local = idx.rows.filter(p => (n && norm(p.n).includes(n)) || p.i.includes(lq) || (p.g || '').includes(lq))
+      const local = idx.rows.filter(p => lq.includes('/') ? p.g === lq : (n && norm(p.n).includes(n)) || p.i.includes(lq) || (p.g || '').includes(lq))
         .map(p => ({ kind: 'p', p, r: snapshot(p.r) }));
       const rank = items => items.sort((a, b) => byStars(a.r, b.r)).slice(0, 10);
       partial(rank(local));
@@ -263,27 +277,33 @@
 
   // form parts
   const chipRow = h('div', { class: 'r-field' });
-  const statusButtons = [['implementation', 'Full rewrite'], ['underway', 'Partial']].map(([v, t]) =>
-    h('button', { type: 'button', class: 'r-seg', 'data-status': v, 'aria-pressed': 'false', onclick: () => { state.status = v; sync(); } }, t));
+  const relation = h('select', { id: 'r-relation', onchange: () => {
+    state.status = relation.value;
+    if (state.status === 'native') { state.editing = false; origCombo.reset(); }
+    sync();
+  }}, ...[['auto','Let RIIR check'],['alternative','Alternative'],['underway','Partial rewrite'],
+          ['implementation','Reimplementation'],['native','Rust-native project']].map(([value, text]) => h('option', {value}, text)));
+  const originalLabel = h('div', { class: 'r-label' }, 'Original project');
+  const hint = h('p', { class: 'r-hint' });
+  const duplicate = h('div', { class: 'r-duplicate', role: 'status' });
   const note = h('input', { type: 'text', id: 'r-note', maxlength: '400', placeholder: 'Note (optional)', autocomplete: 'off' });
   const user = h('input', { type: 'text', id: 'r-user', maxlength: '40', placeholder: 'GitHub username (optional)', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false' });
   const trap = h('input', { type: 'text', name: 'website', tabindex: '-1', autocomplete: 'off', class: 'r-hp', 'aria-hidden': 'true' });
-  const send = h('button', { type: 'submit', class: 'cta r-send' }, 'Send');
+  const send = h('button', { type: 'submit', class: 'cta r-send' }, 'Send for review');
   const err = h('p', { class: 'r-error', role: 'alert' });
   view.form.append(
-    h('div', { class: 'r-label' }, 'Rewrite of'), chipRow,
-    h('div', { class: 'r-label', id: 'r-status-label' }, 'Status'),
-    h('div', { class: 'r-segs', role: 'group', 'aria-labelledby': 'r-status-label' }, statusButtons),
+    h('label', { class: 'r-label', for: 'r-relation' }, 'Relationship'), relation, hint,
+    originalLabel, chipRow, duplicate,
     h('label', { class: 'screen', for: 'r-note' }, 'Note'), note,
     h('label', { class: 'screen', for: 'r-user' }, 'GitHub username'), h('div', { class: 'r-at' }, h('span', { 'aria-hidden': 'true' }, '@'), user),
-    trap, err, send);
+    trap, err, h('small', {class:'r-public'}, 'Reports are public GitHub issues.'), send);
   view.form.addEventListener('submit', e => { e.preventDefault(); submit(); });
 
   function show(...names) { for (const [k, el] of Object.entries(view)) el.hidden = !names.includes(k); }
 
   function reset() {
-    state = { rust: null, project: fixed, original: null, status: null, guessing: false, editing: false };
-    rustCombo.reset(); origCombo.reset(); note.value = ''; user.value = ''; trap.value = ''; err.textContent = '';
+    state = { rust: null, project: fixed, original: null, status: 'auto', guessing: false, editing: false };
+    send.textContent = 'Send for review'; rustCombo.reset(); origCombo.reset(); note.value = ''; user.value = ''; trap.value = ''; err.textContent = '';
     show('find'); sync();
   }
 
@@ -297,8 +317,11 @@
   }
 
   async function pickRust(r) {
-    state.rust = r; state.original = null; state.project = fixed; state.status = null; state.editing = false;
-    view.picked.replaceChildren(repoRow(r), h('button', { type: 'button', class: 'r-change', onclick: () => { show('find'); rustCombo.input.focus(); rustCombo.input.select(); } }, 'Change'));
+    state.rust = r; state.original = null; state.project = fixed; state.status = 'auto'; state.editing = false;
+    origCombo.reset(); note.value = ''; err.textContent = ''; state.guessing = false; state.another = false;
+    relation.querySelector('[value=native]').hidden = !!fixed;
+    relation.querySelector('[value=native]').disabled = !!fixed;
+    view.picked.replaceChildren(repoRow(r), h('button', { type: 'button', class: 'r-change', onclick: () => { state.rust = null; show('find'); rustCombo.input.focus(); rustCombo.input.select(); } }, 'Change'));
     let idx;
     try { idx = await loadIndex(); } catch { idx = { byCase: new Map(), byKey: new Map(), byId: new Map(), rows: [] }; }
     if (state.rust !== r) return;
@@ -309,19 +332,25 @@
       const own = norm(r.full_name.split('/')[1]);
       listed = [...listed].sort((a, b) => (norm(b.i) === own) - (norm(a.i) === own)).slice(0, 4);
       view.listed.replaceChildren(h('strong', {}, 'Already listed'), ...listed.map(p => h('a', { href: `/projects/${encodeURIComponent(p.i)}/` }, p.n)));
+      if (!fixed) view.listed.append(h('button', {type:'button', class:'r-change', onclick: () => {
+        show('picked','form'); state.another = true; state.editing = true; sync(); relation.focus();
+      }}, 'Add another relationship'));
       show('picked', 'listed');
       view.listed.querySelector('a').focus();
       return;
     }
+    begin(r, idx);
+  }
+  async function begin(r, idx) {
     show('picked', 'form');
     if (!fixed) {
       state.guessing = true; sync();
       const g = await guessOriginal(r, idx).catch(() => null);
       if (state.rust !== r) return;
       state.guessing = false;
-      if (g) setOriginal(g, true); else { state.editing = true; sync(); origCombo.input.focus(); return; }
+      if (!state.editing && state.status !== 'native' && g) setOriginal(g, true); else sync();
     } else sync();
-    statusButtons[0].focus();
+    relation.focus();
   }
 
   function setOriginal(g, quiet) {
@@ -330,7 +359,7 @@
     state.editing = false;
     origCombo.reset();
     sync();
-    if (!quiet) statusButtons[0].focus();
+    if (!quiet) relation.focus();
   }
 
   function chip() {
@@ -347,17 +376,43 @@
   function sync() {
     if (!state) return;
     const c = (state.editing || (!state.guessing && !state.project && !state.original)) ? null : chip();
-    chipRow.replaceChildren(...(c ? [c] : [origCombo.el]));
-    for (const b of statusButtons) b.setAttribute('aria-pressed', b.dataset.status === state.status ? 'true' : 'false');
-    send.disabled = !(state.rust && (state.project || state.original) && state.status) || state.sending;
+    if (c || chipRow.firstChild !== origCombo.el) chipRow.replaceChildren(c || origCombo.el);
+    const native = state.status === 'native';
+    relation.value = state.status;
+    originalLabel.hidden = chipRow.hidden = native;
+    originalLabel.textContent = state.status === 'auto' && !fixed && !state.another ? 'Original project (optional)' : 'Original project';
+    hint.textContent = ({
+      auto:'RIIR checks the repository and its README. Unclear matches go to a maintainer.',
+      alternative:'Same task, different interface.',
+      underway:'Targets the original with compatibility gaps.',
+      implementation:'Implements a specific interface, protocol or format.',
+      native:'The project itself is written in Rust.'
+    })[state.status];
+    const chosen = !state.editing && (state.project || state.original);
+    const key = state.rust?.full_name.toLowerCase();
+    const existing = key && indexCache?.byCase.get(key)?.all;
+    const origKey = state.original?.full_name.toLowerCase();
+    const already = existing?.find(p => native ? p.g === key : chosen && (p.i === state.project || (origKey && p.g === origKey)));
+    const self = key && !native && chosen && (indexCache?.byId.get(state.project)?.g || state.original?.full_name.toLowerCase()) === key;
+    duplicate.replaceChildren();
+    if (already) duplicate.append('Already listed under ', h('a', {href:'/projects/'+encodeURIComponent(already.i)+'/'}, already.n));
+    else if (self) duplicate.textContent = 'Choose a different original project.';
+    const unresolved = !native && !chosen && (state.another || state.status !== 'auto' || origCombo.input.value.trim());
+    send.disabled = !state.rust || already || self || unresolved || state.sending || (state.guessing && !native);
+    relation.disabled = !!state.sending;
+    for (const btn of dlg.querySelectorAll('.r-change')) btn.disabled = !!state.sending;
+    note.disabled = user.disabled = !!state.sending;
   }
 
+  origCombo.input.addEventListener('input', sync);
   async function submit() {
     if (send.disabled) return;
     err.textContent = '';
-    const o = state.original;
+    const submitting = state;
+    const native = state.status === 'native';
+    const o = native || state.editing ? null : state.original;
     const payload = {
-      v: 1, rust: { full_name: state.rust.full_name }, project: state.project || null,
+      v: 1, rust: { full_name: state.rust.full_name }, project: native || state.editing ? null : state.project || null,
       original: state.project ? null : o ? { full_name: o.full_name, url: o.html_url, name: o.full_name.split('/')[1] } : null,
       status: state.status, note: note.value.trim(), contributor: user.value.trim().replace(/^@/, ''), website: trap.value,
     };
@@ -367,11 +422,11 @@
       r = await fetch(`${API}/riir/effort`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
       data = await r.json().catch(() => ({}));
     } catch { r = null; }
-    state.sending = false; send.textContent = 'Send'; sync();
+    if (state !== submitting) return;
+    state.sending = false; send.textContent = 'Send for review'; sync();
     if (r && (r.status === 201 || r.status === 202)) {
-      const proj = state.project && indexCache && indexCache.byId.get(state.project);
       view.done.replaceChildren(
-        h('strong', {}, r.status === 201 ? 'Sent' : 'Received'),
+        h('strong', {}, r.status === 201 ? 'Submitted for review' : 'Queued for GitHub'),
         r.status === 201 && data.url ? h('a', { href: data.url }, `Issue #${data.number}`) : null,
         h('button', { type: 'button', class: 'cta-quiet', onclick: () => { reset(); rustCombo.input.focus(); } }, 'Report another'));
       show('picked', 'done');
@@ -381,6 +436,7 @@
     const e = data.error;
     err.textContent = !r ? 'Could not reach the server.'
       : e === 'not rust' ? 'This repository is not a Rust project.'
+      : e === 'archived' ? 'This repository is archived.'
       : e === 'not found' ? 'Repository not found.'
       : r.status === 429 ? 'Too many reports. Try again later.'
       : r.status === 503 ? 'GitHub is busy. Try again shortly.'
