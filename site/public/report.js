@@ -277,6 +277,9 @@
 
   // form parts
   const chipRow = h('div', { class: 'r-field' });
+  // /riir/effort accepts auto, native, alternative, implementation and
+  // underway (portfolia/feedback-worker/riir.js at 5f84d66). Bot PR #46
+  // consumes the same values and verifies them against repository evidence.
   const relation = h('select', { id: 'r-relation', onchange: () => {
     state.status = relation.value;
     if (state.status === 'native') { state.editing = false; origCombo.reset(); }
