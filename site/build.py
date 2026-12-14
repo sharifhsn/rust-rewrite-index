@@ -2,6 +2,7 @@
 from discovery import load_projects
 from research_records import apply_reviews, STATUS_ORDER
 import contributions as contrib
+from report_links import report_links
 from wording import plain_html, plain_data
 from attempt_records import ledger, apply_rankings, include_candidates
 from ownership import confirmations, url_key
@@ -34,6 +35,18 @@ effort_repos=json.loads((ROOT/'effort-repos.json').read_text())
 audits=ledger('headlines.json')
 include_candidates(ps,audits)
 credits=contrib.apply_contributions(ps)
+# bot/intake.py enrich() stores the public provenance of approved issues
+# under site/research/reports/<issue>.json. Only construct links to GitHub
+# using the actual effort repository, never an arbitrary submitted URL.
+reports={}
+for report in (ROOT/'research'/'reports').glob('*.json'):
+    try:
+        ref=json.loads(report.read_text())
+    except (ValueError,OSError):
+        continue
+    if isinstance(ref,dict) and isinstance(ref.get('project'),str) and isinstance(ref.get('url'),str):
+        reports[(ref['project'],ref['url'].lower())]=ref
+
 if any(p['status']=='unassessed' for p in ps):
     labels['unassessed']='Awaiting Rust assessment'
     definitions['unassessed']='This project meets the discovery criterion; its Rust relationship has yet to be assessed.'
@@ -317,6 +330,10 @@ for p in ps:
         if c.get('release'):extra+=link(c['release'],'4.0 release')
         if repo.startswith('https://github.com/') and len(repo.rstrip('/').split('/'))==5:
             extra+=link(repo.rstrip('/')+'/issues','Issue tracker')
+        report=reports.get((k,repo.lower()))
+        if report and github_repo(repo):
+            for title,url in report_links(github_repo(repo),report):
+                extra+=link(url,title)
         lineage=c.get('lineage')
         history=''
         key=github_repo(repo) or effort_repos.get(repo)
