@@ -1,0 +1,9 @@
+{
+  "project": "slatedb",
+  "name": "SlateDB",
+  "url": "https://github.com/slatedb/slatedb",
+  "status": "native",
+  "note": "The database engine is written in async Rust. A single writer and multiple readers can share the same database through object storage.",
+  "contributor": "",
+  "submitted": "2026-12-14"
+}

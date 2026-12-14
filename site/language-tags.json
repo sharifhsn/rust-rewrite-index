@@ -4808,5 +4808,11 @@
    "Python",
    "GitHub primary language for shadowsocks/shadowsocks and the Python source in https://github.com/shadowsocks/shadowsocks/pull/1212/files"
   ]
+ ],
+ "slatedb": [
+  [
+   "Rust",
+   "GitHub primary language for slatedb/slatedb and the Rust engine in https://github.com/slatedb/slatedb/tree/f2bebfad07ac1fd0403201cd639c23bec8d8d978/slatedb/src"
+  ]
  ]
 }
