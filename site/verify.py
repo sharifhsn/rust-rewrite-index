@@ -38,9 +38,13 @@ for name in ('style.css','directory.js','repo-preview.js','report.js'):
 report=(root/'report-index.json').read_bytes()
 assert '/report-index.json?v='+hashlib.sha256(report).hexdigest()[:16] in home
 repos=json.loads((root/'repo-previews.json').read_text())
+by_full_name={repo['fullName'].lower():repo for repo in repos.values()}
 for item in json.loads(report):
+    for old,new in item.get('aliases',{}).items():
+        assert repos[old]['fullName'].lower()==new and old!=new
+        assert new==item.get('g') or new in [c[0] for c in item.get('c',[])]
     for key,*facts in [[item.get('g'),*item.get('r',[])],*item.get('c',[])]:
-        repo=repos.get(key)
+        repo=repos.get(key) or by_full_name.get(key)
         if repo:
             assert facts==[repo['stars'],repo.get('language'),(repo.get('lastCommit') or '')[:10],int(bool(repo.get('archived')))],key
         else:

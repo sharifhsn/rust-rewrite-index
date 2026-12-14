@@ -29,16 +29,18 @@
   const enrich = (saved, live) => live ? { ...saved, ...live, language: live.language || saved.language } : saved;
   let indexP = null, indexCache = null;
   const loadIndex = () => indexP || (indexP = fetch(INDEX).then(r => { if (!r.ok) throw 0; return r.json(); }).then(rows => {
-    const byId = new Map(), byKey = new Map(), byCase = new Map();
+    const byId = new Map(), byKey = new Map(), byCase = new Map(), aliases = new Map(), byRepo = new Map();
     for (const p of rows) {
       byId.set(p.i, p);
+      if (p.g) byRepo.set(p.g, p);
+      for (const [old, current] of Object.entries(p.aliases || {})) aliases.set(old, current);
       for (const k of [p.i, p.n, p.g && p.g.split('/')[1]]) { const n = norm(k); if (n.length > 1 && !byKey.has(n)) byKey.set(n, p); }
       for (const [c, ...meta] of p.c || []) {
         const k = c.toLowerCase().replace(/\/$/, ''), had = byCase.get(k);
         if (had) had.all.push(p); else byCase.set(k, { p, ...snapshot(meta), all: [p] });
       }
     }
-    return (indexCache = { rows, byId, byKey, byCase });
+    return (indexCache = { rows, byId, byKey, byCase, aliases, byRepo });
   }).catch(e => { indexP = null; throw e; }));
 
   // ---------------------------------------------------------------- GitHub search through the Worker
@@ -225,7 +227,9 @@
       // Match owner names locally too. Rank the combined relevant set before truncating.
       let local = [];
       try {
-        const idx = await loadIndex(), lq = q.toLowerCase().trim();
+        const idx = await loadIndex();
+        q = idx.aliases.get(q.toLowerCase()) || q;
+        const lq = q.toLowerCase().trim();
         if (lq.length > 1) local = [...idx.byCase.entries()].filter(([k]) => /^[\w.-]+\/[\w.-]+$/.test(k) && (lq.includes('/') ? k === lq : k.includes(lq)))
           .map(([k, { all, p, ...meta }]) => ({ ...meta, full_name: k, html_url: 'https://github.com/' + k, owner_avatar: `https://avatars.githubusercontent.com/${k.split("/")[0]}`, listed: all }));
       } catch {}
@@ -246,7 +250,9 @@
   const origCombo = combo({
     label: 'Original project', placeholder: 'Search projects or paste a GitHub URL',
     search: async (q, partial) => {
-      const idx = await loadIndex(), n = norm(q), lq = q.toLowerCase();
+      const idx = await loadIndex();
+      q = idx.aliases.get(q.toLowerCase()) || q;
+      const n = norm(q), lq = q.toLowerCase();
       const local = idx.rows.filter(p => lq.includes('/') ? p.g === lq : (n && norm(p.n).includes(n)) || p.i.includes(lq) || (p.g || '').includes(lq))
         .map(p => ({ kind: 'p', p, r: snapshot(p.r) }));
       const rank = items => items.sort((a, b) => byStars(a.r, b.r)).slice(0, 10);
@@ -256,9 +262,16 @@
       catch (e) { if (!local.length) throw e; }
       const byRepo = new Map(local.filter(it => it.p.g).map(it => [it.p.g.toLowerCase(), it]));
       for (const r of remote) {
-        const match = byRepo.get(r.full_name.toLowerCase());
+        const key = r.full_name.toLowerCase();
+        const canonical = idx.aliases.get(key) || key;
+        const match = byRepo.get(canonical);
         if (match) match.r = enrich(match.r, r);
-        else local.push({ kind: 'r', r });
+        else {
+          const p = idx.byRepo.get(canonical);
+          const item = p ? { kind: 'p', p, r: enrich(snapshot(p.r), r) } : { kind: 'r', r };
+          byRepo.set(canonical, item);
+          local.push(item);
+        }
       }
       return rank(local);
     },

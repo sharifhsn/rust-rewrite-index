@@ -93,19 +93,24 @@ put('repo-previews.json',preview_data)
 preview_version=hashlib.sha256(preview_data.encode()).hexdigest()[:16]
 def report_index():
     # Keep the key and star count at their existing positions for the report bot.
+    by_full_name={repo['fullName'].lower():repo for repo in stars.values()}
     def facts(key):
-        repo=stars.get(key)
+        repo=stars.get(key) or by_full_name.get(key)
         if not repo:return []
         return [repo['stars'],repo.get('language'),(repo.get('lastCommit') or '')[:10],int(bool(repo.get('archived')))]
+    def canonical(key):
+        return stars[key]['fullName'].lower() if key in stars else key
     out=[]
     for p in ps:
         original=github_repo(p['upstream']) or (p.get('github_repo') or '').lower() or original_repos.get(p['id']) or ''
         keys=sorted({github_repo(c['url']) or effort_repos.get(c['url']) or c['url'].rstrip('/').lower() for c in p['cases']})
-        keys=[[k,*facts(k)] for k in keys]
+        aliases={k:canonical(k) for k in [original,*keys] if k and canonical(k)!=k}
+        keys=[[k,*facts(k)] for k in sorted({canonical(k) for k in keys})]
         row=dict(i=p['id'],n=p['name'])
+        if aliases:row['aliases']=aliases
         if original:
-            row['g']=original
-            if original in stars:row['r']=facts(original)
+            row['g']=canonical(original)
+            if facts(row['g']):row['r']=facts(row['g'])
         if p['upstream']:row['u']=p['upstream']
         if keys:row['c']=keys
         if p['id'] in marks:row['m']=1
