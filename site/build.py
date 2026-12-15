@@ -6,6 +6,7 @@ from report_links import report_links
 from wording import plain_html, plain_data
 from attempt_records import ledger, apply_rankings, include_candidates
 from ownership import confirmations, url_key
+from datetime import date
 from html import escape
 from repo_stats import github_repo, upstream_repos
 from pathlib import Path
@@ -269,8 +270,18 @@ for row in rows:
         continue
     repo = row['effort']['repo']
     release = hot_releases.get(repo)
-    if release and release['likes'] >= 100:
-        row['hot'] = dict(release, url=f"https://github.com/{repo}/releases/tag/{quote(release['version'])}")
+    if not release:
+        continue
+    popular_post = release.get('post') and release.get('likes', 0) >= 100
+    rising = release.get('stars', 0) >= 100 and 0 <= (
+        date.fromisoformat(release['observed']) - date.fromisoformat(release['created'])
+    ).days < 90
+    if popular_post or rising:
+        base = 'https://github.com/' + release.get('repo', repo)
+        row['hot'] = dict(release, url=base + '/releases/tag/' + quote(release['version']))
+        if rising:
+            row['hot']['stargazers'] = base + '/stargazers'
+
 
 visible_rows=[r for r in rows if not r['ai']]
 counts={lane:sum(row['lane']==lane for row in visible_rows) for lane in ('green','yellow','blue','red')}
@@ -283,7 +294,7 @@ def lane_button(lane):
     current=' aria-current="true"' if lane=='next' else ''
     return f'<a class="lane lane-{lane}" data-lane="{lane}"{current} href="{filt(lane=lane)}">{esc(lane_labels[lane])} <span>{counts[lane]}</span></a>'
 quick='<nav class="work-filters" aria-label="Filter by rewrite progress">'+''.join(lane_button(lane) for lane in lane_labels)+'</nav>'
-quick += '<p id="hot-info" hidden>Partial rewrites released in the past 90 days with 100+ likes on an X post about the rewrite.</p>'
+quick += '<p id="hot-info" hidden>Partial rewrites released in the past 90 days with 100+ likes on X or 100+ GitHub stars in the repository’s first 90 days.</p>'
 hero=f'<div class="boardhead"><div><h1>Leaderboard</h1>{statbox}</div><a class="cta" href="/contribute/#report" data-report>Report a Rust effort</a></div>'
 extra_columns={'rustUpdated':('Rust last updated','latest first','oldest first'),'originalUpdated':('Original last updated','latest first','oldest first'),'attempts':('Attempt count','most first','fewest first'),'rustCommits':('Rust commits','most first','fewest first')}
 def choices(attr,items):

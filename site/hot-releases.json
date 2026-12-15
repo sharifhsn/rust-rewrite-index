@@ -12,5 +12,36 @@
     "post": "https://x.com/mmalisper/status/2097381009704771699",
     "likes": 462,
     "observed": "2026-12-14"
+  },
+  "anomalyco/opencode-rune": {
+    "version": "v0.0.0-dev-610",
+    "released": "2026-12-13",
+    "post": "https://x.com/LukeParkerDev/status/2121026117129973896",
+    "likes": 594,
+    "observed": "2026-12-14"
+  },
+  "obs-rust/obs-studio": {
+    "version": "obs-studio-rust-v1.0.0",
+    "released": "2026-11-01",
+    "post": "https://x.com/Perpetualmaniac/status/2122791411397657077",
+    "likes": 51,
+    "created": "2026-10-08",
+    "stars": 328,
+    "observed": "2026-12-14"
+  },
+  "yungsnat/reformed-agent": {
+    "version": "v0.24.0",
+    "released": "2026-12-14",
+    "created": "2026-11-09",
+    "stars": 569,
+    "observed": "2026-12-14"
+  },
+  "ragtux/scoria": {
+    "version": "v0.8.1",
+    "released": "2026-12-13",
+    "created": "2026-10-15",
+    "stars": 111,
+    "observed": "2026-12-14",
+    "repo": "RAGTUX-COM/Scoria"
   }
 }

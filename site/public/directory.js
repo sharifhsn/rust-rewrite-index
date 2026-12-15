@@ -70,14 +70,22 @@
       badge.title='Verified upstream effort · '+effort.owner.maintainer+'. '+effort.owner.note;
       badge.setAttribute('aria-label',badge.title);badge.append(make('span',''));node.append(badge);
     }
-    addStars(node, effort.repo);
+    if (lane !== 'hot' || !project.hot.stargazers) addStars(node, effort.repo);
     if (lane === 'hot') {
       const release = project.hot;
       const links = make('small', '');
       links.className = 'release-links';
-      const post = anchor(release.post, release.likes.toLocaleString('en-US') + ' likes on X');
-      post.title = 'Likes on ' + release.observed;
-      links.append(anchor(release.url, release.version + ' · ' + release.released), post);
+      links.append(anchor(release.url, release.version + ' · ' + release.released));
+      if (release.post) {
+        const post = anchor(release.post, release.likes.toLocaleString('en-US') + ' likes on X');
+        post.title = 'Likes on ' + release.observed;
+        links.append(post);
+      }
+      if (release.stargazers) {
+        const stars = anchor(release.stargazers, release.stars.toLocaleString('en-US') + ' stars');
+        stars.title = 'Repository created ' + release.created + ' · Stars on ' + release.observed;
+        links.append(stars);
+      }
       node.append(links);
     }
     const others=effort.others||[];
