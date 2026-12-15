@@ -1,0 +1,9 @@
+{
+  "project": "typescript",
+  "name": "tsrs",
+  "url": "https://github.com/oxc-project/tsrs",
+  "status": "underway",
+  "note": "A Rust replacement for the TypeScript 7 compiler and language server; full conformance remains a goal, with unsupported features and runtime differences noted.",
+  "contributor": "",
+  "submitted": "2026-12-14"
+}
