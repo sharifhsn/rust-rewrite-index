@@ -263,25 +263,35 @@ def tablerow(p,number):
     state=f'<a class="record-link" href="{path(p)}#{p["anchor"]}" aria-label="{esc(p["name"])} research record">{tag(st)}</a>'
     if st=='searched':details+=f'<a class="claim-link" href="{path(p)}#contribute" aria-label="Add a Rust rewrite of {esc(p["name"])}">Add rewrite</a>'
     return f'<tr class="rowlinked"><td class="rownum">{number}</td><td><div class="project-cell">{project_link(p,p["upstream"])}{starlink(p["original"])}</div>{compact}{rowlink(p)}</td><td>{effort_html}</td><td>{state}{details}</td><td>{esc(p["cat"])}</td>{tag_cell(p["tags"])}</tr>'
-# Pin evidence to the displayed Rust repository, even if a project's leading effort changes.
+# A project may have several partial rewrites. Each qualifying release gets
+# its own Hot row without changing the ordinary one-row-per-status directory.
 hot_releases = json.loads((ROOT/'hot-releases.json').read_text())
-for row in rows:
-    if row['scope'] != 'underway':
-        continue
-    repo = row['effort']['repo']
-    release = hot_releases.get(repo)
-    if not release:
-        continue
-    popular_post = release.get('post') and release.get('likes', 0) >= 100
-    rising = release.get('stars', 0) >= 100 and 0 <= (
-        date.fromisoformat(release['observed']) - date.fromisoformat(release['created'])
-    ).days < 90
-    if popular_post or rising:
+partial_rows = {row['id']: row for row in rows if row['scope'] == 'underway'}
+hot_rows = []
+for project in ordered:
+    for case in project['cases']:
+        if case['status'] != 'underway' or case.get('archived'):
+            continue
+        repo = github_repo(case['url']) or effort_repos.get(case['url'])
+        release = hot_releases.get(repo)
+        if not release:
+            continue
+        popular_post = release.get('post') and release.get('likes', 0) >= 100
+        rising = release.get('stars', 0) >= 100 and 0 <= (
+            date.fromisoformat(release['observed']) - date.fromisoformat(release['created'])
+        ).days < 90
+        if not popular_post and not rising:
+            continue
         base = 'https://github.com/' + release.get('repo', repo)
-        row['hot'] = dict(release, url=base + '/releases/tag/' + quote(release['version']))
+        hot = dict(release, url=base + '/releases/tag/' + quote(release['version']))
         if rising:
-            row['hot']['stargazers'] = base + '/stargazers'
-
+            hot['stargazers'] = base + '/stargazers'
+        row = partial_rows[project['id']]
+        effort = dict(name=case['name'], url=case['url'], updated=case['updated'], repo=repo,
+                      owner=verified_owners.get((project['id'],url_key(case['url']))))
+        terms = ' '.join([project['name'], project['id'], project['cat'], case['name'], repo,
+                          *[tag[0] for tag in row['tags']]]).lower()
+        hot_rows.append(dict(row, effort=effort, terms=terms, anchor=attempt_anchor(case), hot=hot))
 
 visible_rows=[r for r in rows if not r['ai']]
 counts={lane:sum(row['lane']==lane for row in visible_rows) for lane in ('green','yellow','blue','red')}
@@ -308,7 +318,7 @@ directory=f'''<section class="dir" id="directory">{quick}<form class="filterbar"
 <div class="table-tools">{language_menu}{column_menu}<label class="include-ai"><input type="checkbox" id="include-ai"> Include AI related</label><span id="language-chips" aria-live="polite"></span></div><div class="listinfo"><span id="result" aria-live="polite">1–{min(30,len(default_rows))} of {len(default_rows)}</span><button id="clear" hidden>Clear filters</button></div>
 <div class="table-scroll"><table class="directory"><thead><tr><th scope="col" class="rownum">#</th><th scope="col"><button type="button" class="sort-head" data-sort-by="original" aria-label="Sort by original project stars">Original project <span aria-hidden="true">↕</span></button></th><th scope="col"><button type="button" class="sort-head" data-sort-by="rust" aria-label="Sort by Rust effort stars">Rust effort <span aria-hidden="true">↕</span></button></th><th scope="col">Status</th><th scope="col">Category</th><th scope="col">Tags</th>{extra_headers}</tr></thead><tbody id="rows">{''.join(tablerow(r,n) for n,r in enumerate(default_rows[:30],1))}</tbody></table></div><p id="empty" class="empty" hidden>No matches</p><div class="pager"><a href="/all/">Full list</a><button id="previous" disabled>Previous</button><span id="page"></span><button id="next">Next</button></div><noscript>{link('/all/','Full list')}</noscript></section>'''
 star_counts={key:{'url':v['url'],'stars':v['stars'],'checked':v['checked'],'short':compact_count(v['stars']),'updated':(v.get('lastCommit') or '')[:10],'commits':v.get('commits')} for key,v in stars.items()}
-payload=json.dumps({'labels':plain_data(labels),'rows':plain_data(rows),'stars':star_counts,'marks':language_marks,'statusLanes':lanes},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+payload=json.dumps({'labels':plain_data(labels),'rows':plain_data(rows),'hotRows':plain_data(hot_rows),'stars':star_counts,'marks':language_marks,'statusLanes':lanes},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
 page('index.html','Rust Rewrite Index · Software rewrites and alternatives',summary,hero+directory+'<script type="application/json" id="directory-data">'+payload+f'</script><script src="{js_url}" defer></script>','Leaderboard')
 def contribute_bar(p):
     k=p['id']

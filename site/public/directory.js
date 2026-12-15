@@ -200,7 +200,8 @@
     const today = Date.now();
     document.querySelector('#hot-info').hidden = lane !== 'hot';
     const q = search.value.trim().toLowerCase();
-    const filtered = data.rows.filter(p =>
+    const source = lane === 'hot' ? data.hotRows : data.rows;
+    const filtered = source.filter(p =>
       (includeAI.checked || !p.ai) &&
       matchesLane(p, lane, today) &&
       (!languages.size || p.tags.some(([name])=>languages.has(name))) &&
@@ -210,7 +211,8 @@
     const eligible = data.rows.filter(p => includeAI.checked || !p.ai);
     for (const a of lanes) {
       const key=a.dataset.lane;
-      const count=eligible.filter(p=>matchesLane(p, key, today)).length;
+      const candidates = key === 'hot' ? data.hotRows.filter(p => includeAI.checked || !p.ai) : eligible;
+      const count=candidates.filter(p=>matchesLane(p, key, today)).length;
       if (key === 'hot') a.hidden = false;
       a.querySelector('span').textContent=count;
     }
