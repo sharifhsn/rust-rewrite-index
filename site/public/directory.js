@@ -27,7 +27,9 @@
   let savedColumns = '';
   try { savedColumns = localStorage.getItem('riir.columns') || ''; } catch {}
   const columns = new Set((params.get('cols') ?? savedColumns).split(',').filter(key=>columnKeys.includes(key)));
-  const defaultSort = () => 'original-desc';
+  const hotSort = 'release-desc';
+  const defaultSort = () => lane === 'hot' ? hotSort : 'original-desc';
+  if (params.get('sort') === hotSort) lane = 'hot';
   sort.value = [...sort.options].some(o => o.value === params.get('sort')) ? params.get('sort') : defaultSort();
   if (columnKeys.includes(sort.value.split('-')[0])) columns.add(sort.value.split('-')[0]);
   search.value = params.get('q') || '';
@@ -69,6 +71,15 @@
       badge.setAttribute('aria-label',badge.title);badge.append(make('span',''));node.append(badge);
     }
     addStars(node, effort.repo);
+    if (lane === 'hot') {
+      const release = project.hot;
+      const links = make('small', '');
+      links.className = 'release-links';
+      const post = anchor(release.post, release.likes.toLocaleString('en-US') + ' likes on X');
+      post.title = 'Likes on ' + release.observed;
+      links.append(anchor(release.url, release.version + ' · ' + release.released), post);
+      node.append(links);
+    }
     const others=effort.others||[];
     if (others.length) {
       const more=make('button','+'+others.length);
@@ -105,6 +116,7 @@
     const effort=p.effort;
     const original=data.stars[p.original], rust=data.stars[effort?.repo];
     switch (field) {
+      case 'release': return p.hot?.released;
       case 'coverage': return effort?.coverage?.checked;
       case 'original': return original?.stars;
       case 'rust': return rust?.stars;
@@ -168,11 +180,21 @@
     if (check.gap) value.append(make('small',check.gap));
     return value;
   }
+  function matchesLane(project, key, today) {
+    if (key === 'hot') {
+      if (!project.hot) return false;
+      const age = today - Date.parse(project.hot.released);
+      return age >= 0 && age < 90 * 86400000;
+    }
+    return key === 'all' || key === project.lane || (key === 'next' && ['red','yellow'].includes(project.lane));
+  }
   function render(updateUrl) {
+    const today = Date.now();
+    document.querySelector('#hot-info').hidden = lane !== 'hot';
     const q = search.value.trim().toLowerCase();
     const filtered = data.rows.filter(p =>
       (includeAI.checked || !p.ai) &&
-      (lane === 'all' || lane === p.lane || (lane === 'next' && ['red','yellow'].includes(p.lane))) &&
+      matchesLane(p, lane, today) &&
       (!languages.size || p.tags.some(([name])=>languages.has(name))) &&
       (!q || p.terms.includes(q)) &&
       (!category.value || category.value === p.cat) &&
@@ -180,7 +202,8 @@
     const eligible = data.rows.filter(p => includeAI.checked || !p.ai);
     for (const a of lanes) {
       const key=a.dataset.lane;
-      const count=eligible.filter(p=>key==='all' || key===p.lane || (key==='next' && ['red','yellow'].includes(p.lane))).length;
+      const count=eligible.filter(p=>matchesLane(p, key, today)).length;
+      if (key === 'hot') a.hidden = false;
       a.querySelector('span').textContent=count;
     }
     sortRows(filtered);
@@ -354,11 +377,23 @@
   }
   for (const control of [search, category, status, sort, includeAI]) {
     control.addEventListener(control === search ? 'input' : 'change', () => {
-      if (control === sort) { enableSortedColumn(); saveColumns(); }
+      if (control === sort) {
+        if (sort.value === hotSort) {
+          lane = 'hot';
+          status.value = '';
+        }
+        enableSortedColumn();
+        saveColumns();
+      }
       if (control === category && data.rows.some(p => p.ai && p.cat === category.value)) includeAI.checked = true;
       if (control === status && status.value) {
         const group = data.statusLanes[status.value];
-        if (lane !== group && !(lane === 'next' && ['red','yellow'].includes(group))) lane = 'all';
+        if (lane === 'hot' && group !== 'yellow') {
+          lane = 'all';
+          sort.value = defaultSort();
+        } else if (lane !== 'hot' && lane !== group && !(lane === 'next' && ['red','yellow'].includes(group))) {
+          lane = 'all';
+        }
       }
       page = 1;
       render(true);

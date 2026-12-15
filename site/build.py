@@ -53,7 +53,7 @@ if any(p['status']=='unassessed' for p in ps):
 apply_rankings(ps,audits,stars,effort_repos,{})
 byid={p['id']:p for p in ps}
 lanes={'ported':'green','implementation':'green','native':'green','underway':'yellow','component':'blue','alternative':'blue','searched':'red','research':'gray','unassessed':'unassessed'}
-lane_labels={'next':'Next projects','yellow':'Partial rewrite','red':'No attempt found','blue':'Alternatives & components','green':'Rust implemented','all':'All rows'}
+lane_labels={'next':'Next projects','hot':'Hot','yellow':'Partial rewrite','red':'No attempt found','blue':'Alternatives & components','green':'Rust implemented','all':'All rows'}
 language_tags=json.loads((ROOT/'language-tags.json').read_text())
 language_marks=json.loads((ROOT/'language-marks.json').read_text())
 survey=json.loads((ROOT/'survey.json').read_text())
@@ -262,15 +262,28 @@ def tablerow(p,number):
     state=f'<a class="record-link" href="{path(p)}#{p["anchor"]}" aria-label="{esc(p["name"])} research record">{tag(st)}</a>'
     if st=='searched':details+=f'<a class="claim-link" href="{path(p)}#contribute" aria-label="Add a Rust rewrite of {esc(p["name"])}">Add rewrite</a>'
     return f'<tr class="rowlinked"><td class="rownum">{number}</td><td><div class="project-cell">{project_link(p,p["upstream"])}{starlink(p["original"])}</div>{compact}{rowlink(p)}</td><td>{effort_html}</td><td>{state}{details}</td><td>{esc(p["cat"])}</td>{tag_cell(p["tags"])}</tr>'
+# Pin evidence to the displayed Rust repository, even if a project's leading effort changes.
+hot_releases = json.loads((ROOT/'hot-releases.json').read_text())
+for row in rows:
+    if row['scope'] != 'underway':
+        continue
+    repo = row['effort']['repo']
+    release = hot_releases.get(repo)
+    if release and release['likes'] >= 100:
+        row['hot'] = dict(release, url=f"https://github.com/{repo}/releases/tag/{quote(release['version'])}")
+
 visible_rows=[r for r in rows if not r['ai']]
 counts={lane:sum(row['lane']==lane for row in visible_rows) for lane in ('green','yellow','blue','red')}
 default_rows=sorted((r for r in visible_rows if r['lane'] in ('yellow','red')),
                     key=lambda r:-stars.get(r['original'],{}).get('stars',-1))
 counts.update(next=len(default_rows),all=len(visible_rows))
 def lane_button(lane):
+    if lane == 'hot':
+        return f'<a class="lane lane-hot" data-lane="hot" href="{filt(lane=lane)}" hidden>Hot <span></span></a>'
     current=' aria-current="true"' if lane=='next' else ''
     return f'<a class="lane lane-{lane}" data-lane="{lane}"{current} href="{filt(lane=lane)}">{esc(lane_labels[lane])} <span>{counts[lane]}</span></a>'
 quick='<nav class="work-filters" aria-label="Filter by rewrite progress">'+''.join(lane_button(lane) for lane in lane_labels)+'</nav>'
+quick += '<p id="hot-info" hidden>Partial rewrites released in the past 90 days with 100+ likes on an X post about the rewrite.</p>'
 hero=f'<div class="boardhead"><div><h1>Leaderboard</h1>{statbox}</div><a class="cta" href="/contribute/#report" data-report>Report a Rust effort</a></div>'
 extra_columns={'rustUpdated':('Rust last updated','latest first','oldest first'),'originalUpdated':('Original last updated','latest first','oldest first'),'attempts':('Attempt count','most first','fewest first'),'rustCommits':('Rust commits','most first','fewest first')}
 def choices(attr,items):
@@ -280,7 +293,7 @@ language_menu='<details class="table-menu" id="lang-menu"><summary>Languages</su
 column_menu='<details class="table-menu" id="column-menu"><summary>Columns</summary><fieldset><legend>Show additional columns</legend>'+choices('data-column',[(key,v[0]) for key,v in extra_columns.items()])+'</fieldset></details>'
 extra_sorts=''.join(option(key+'-'+direction,spec[0]+' · '+caption) for key,spec in extra_columns.items() for direction,caption in [('desc',spec[1]),('asc',spec[2])])
 extra_headers=''.join(f'<th hidden scope="col" data-extra="{key}"><button class="sort-head" data-sort-by="{key}">{esc(v[0])} <span aria-hidden="true">↕</span></button></th>' for key,v in extra_columns.items())
-directory=f'''<section class="dir" id="directory">{quick}<form class="filterbar" role="search" onsubmit="return false"><label class="search"><span class="screen">Search projects or Rust efforts</span><input type="search" id="query" placeholder="Search" autocomplete="off"><kbd aria-hidden="true">/</kbd></label><label class="select"><span class="screen">Category</span><select id="category">{option('','All categories')}{''.join(option(c,c) for c in cats)}</select></label><label class="select"><span class="screen">Rewrite status</span><select id="status">{option('','All statuses')}{option('wins','Ports and reimplementations')}{''.join(option(k,v) for k,v in labels.items())}</select></label><label class="select sort-picker"><span class="screen">Sort projects</span><select id="sort">{option('index','Index order')}{option('original-desc','Original stars · most first',True)}{option('original-asc','Original stars · fewest first')}{option('rust-desc','Rust stars · most first')}{option('rust-asc','Rust stars · fewest first')}{extra_sorts}</select></label></form>
+directory=f'''<section class="dir" id="directory">{quick}<form class="filterbar" role="search" onsubmit="return false"><label class="search"><span class="screen">Search projects or Rust efforts</span><input type="search" id="query" placeholder="Search" autocomplete="off"><kbd aria-hidden="true">/</kbd></label><label class="select"><span class="screen">Category</span><select id="category">{option('','All categories')}{''.join(option(c,c) for c in cats)}</select></label><label class="select"><span class="screen">Rewrite status</span><select id="status">{option('','All statuses')}{option('wins','Ports and reimplementations')}{''.join(option(k,v) for k,v in labels.items())}</select></label><label class="select sort-picker"><span class="screen">Sort projects</span><select id="sort">{option('release-desc','Hot · newest release')}{option('index','Index order')}{option('original-desc','Original stars · most first',True)}{option('original-asc','Original stars · fewest first')}{option('rust-desc','Rust stars · most first')}{option('rust-asc','Rust stars · fewest first')}{extra_sorts}</select></label></form>
 <div class="table-tools">{language_menu}{column_menu}<label class="include-ai"><input type="checkbox" id="include-ai"> Include AI related</label><span id="language-chips" aria-live="polite"></span></div><div class="listinfo"><span id="result" aria-live="polite">1–{min(30,len(default_rows))} of {len(default_rows)}</span><button id="clear" hidden>Clear filters</button></div>
 <div class="table-scroll"><table class="directory"><thead><tr><th scope="col" class="rownum">#</th><th scope="col"><button type="button" class="sort-head" data-sort-by="original" aria-label="Sort by original project stars">Original project <span aria-hidden="true">↕</span></button></th><th scope="col"><button type="button" class="sort-head" data-sort-by="rust" aria-label="Sort by Rust effort stars">Rust effort <span aria-hidden="true">↕</span></button></th><th scope="col">Status</th><th scope="col">Category</th><th scope="col">Tags</th>{extra_headers}</tr></thead><tbody id="rows">{''.join(tablerow(r,n) for n,r in enumerate(default_rows[:30],1))}</tbody></table></div><p id="empty" class="empty" hidden>No matches</p><div class="pager"><a href="/all/">Full list</a><button id="previous" disabled>Previous</button><span id="page"></span><button id="next">Next</button></div><noscript>{link('/all/','Full list')}</noscript></section>'''
 star_counts={key:{'url':v['url'],'stars':v['stars'],'checked':v['checked'],'short':compact_count(v['stars']),'updated':(v.get('lastCommit') or '')[:10],'commits':v.get('commits')} for key,v in stars.items()}
