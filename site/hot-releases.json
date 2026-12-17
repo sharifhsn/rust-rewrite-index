@@ -30,11 +30,11 @@
     "observed": "2026-12-14"
   },
   "yungsnat/reformed-agent": {
-    "version": "v0.25.0",
-    "released": "2026-12-16",
+    "version": "v0.25.2",
+    "released": "2026-12-17",
     "created": "2026-11-09",
-    "stars": 868,
-    "observed": "2026-12-16",
+    "stars": 872,
+    "observed": "2026-12-17",
     "repo": "yungSNAT/reformed-agent"
   },
   "ragtux/scoria": {
