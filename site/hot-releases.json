@@ -46,13 +46,13 @@
     "repo": "RAGTUX-COM/Scoria"
   },
   "oxc-project/tsrs": {
-    "version": "v7.1.0-rc.4",
-    "released": "2026-12-12",
+    "version": "v7.1.0-rc.5",
+    "released": "2026-12-15",
     "repo": "oxc-project/tsrs",
     "post": "https://x.com/voidzerodev/status/2112531443591020965",
     "likes": 5080,
     "created": "2026-10-01",
-    "stars": 3701,
-    "observed": "2026-12-14"
+    "stars": 3728,
+    "observed": "2026-12-17"
   }
 }
