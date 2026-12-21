@@ -21,13 +21,14 @@
     "observed": "2026-12-14"
   },
   "obs-rust/obs-studio": {
-    "version": "obs-studio-rust-v1.0.0",
-    "released": "2026-11-01",
+    "version": "obs-studio-rust-v1.1.0",
+    "released": "2026-12-19",
     "post": "https://x.com/Perpetualmaniac/status/2122791411397657077",
     "likes": 51,
     "created": "2026-10-08",
-    "stars": 328,
-    "observed": "2026-12-14"
+    "stars": 388,
+    "observed": "2026-12-21",
+    "repo": "obs-rust/obs-studio"
   },
   "yungsnat/reformed-agent": {
     "version": "v0.25.2",
