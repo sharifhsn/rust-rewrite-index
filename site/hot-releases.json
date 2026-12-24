@@ -55,5 +55,13 @@
     "created": "2026-10-01",
     "stars": 3753,
     "observed": "2026-12-19"
+  },
+  "pingdotgg/ts-rust": {
+    "version": "v0.9.0",
+    "released": "2026-12-22",
+    "repo": "pingdotgg/ts-rust",
+    "created": "2026-10-07",
+    "stars": 1747,
+    "observed": "2026-12-24"
   }
 }

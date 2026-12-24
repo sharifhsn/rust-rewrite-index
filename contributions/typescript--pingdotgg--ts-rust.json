@@ -1,0 +1,9 @@
+{
+  "project": "typescript",
+  "name": "ts-rust",
+  "url": "https://github.com/pingdotgg/ts-rust",
+  "status": "underway",
+  "note": "A Rust port of the TypeScript compiler and language server is in early release; newer Effect diagnostic rules are not yet implemented.",
+  "contributor": "",
+  "submitted": "2026-12-24"
+}
