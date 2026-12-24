@@ -49,7 +49,11 @@ for item in json.loads(report):
             assert facts==[repo['stars'],repo.get('language'),(repo.get('lastCommit') or '')[:10],int(bool(repo.get('archived')))],key
         else:
             assert not facts,key
-data=json.loads(re.search(r'id="directory-data">(.*?)</script>',home,re.S)[1])
+payload=(root/'directory-data.json').read_bytes()
+data_url=re.search(r'data-directory="([^"]+)"',home)[1]
+assert data_url=='/directory-data.json?v='+hashlib.sha256(payload).hexdigest()[:16]
+assert f'<link rel="preload" href="{data_url}" as="fetch"' in home
+data=json.loads(payload)
 by_id={p['id']:p for p in projects}
 for row in data['rows']:
     # The badge, popup and optional attempt count all describe this status.

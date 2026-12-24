@@ -319,7 +319,10 @@ directory=f'''<section class="dir" id="directory">{quick}<form class="filterbar"
 <div class="table-scroll"><table class="directory"><thead><tr><th scope="col" class="rownum">#</th><th scope="col"><button type="button" class="sort-head" data-sort-by="original" aria-label="Sort by original project stars">Original project <span aria-hidden="true">↕</span></button></th><th scope="col"><button type="button" class="sort-head" data-sort-by="rust" aria-label="Sort by Rust effort stars">Rust effort <span aria-hidden="true">↕</span></button></th><th scope="col">Status</th><th scope="col">Category</th><th scope="col">Tags</th>{extra_headers}</tr></thead><tbody id="rows">{''.join(tablerow(r,n) for n,r in enumerate(default_rows[:30],1))}</tbody></table></div><p id="empty" class="empty" hidden>No matches</p><div class="pager"><a href="/all/">Full list</a><button id="previous" disabled>Previous</button><span id="page"></span><button id="next">Next</button></div><noscript>{link('/all/','Full list')}</noscript></section>'''
 star_counts={key:{'url':v['url'],'stars':v['stars'],'checked':v['checked'],'short':compact_count(v['stars']),'updated':(v.get('lastCommit') or '')[:10],'commits':v.get('commits')} for key,v in stars.items()}
 payload=json.dumps({'labels':plain_data(labels),'rows':plain_data(rows),'hotRows':plain_data(hot_rows),'stars':star_counts,'marks':language_marks,'statusLanes':lanes},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
-page('index.html','Rust Rewrite Index · Software rewrites and alternatives',summary,hero+directory+'<script type="application/json" id="directory-data">'+payload+f'</script><script src="{js_url}" defer></script>','Leaderboard')
+# The rows are a file of their own: the page shows its first 30 rows without reading 1.9 MB, and a return visit reuses them.
+data_url='/directory-data.json?v='+hashlib.sha256(payload.encode()).hexdigest()[:16]
+put('directory-data.json',payload)
+page('index.html','Rust Rewrite Index · Software rewrites and alternatives',summary,f'<link rel="preload" href="{data_url}" as="fetch" crossorigin>'+hero+directory+f'<script src="{js_url}" data-directory="{data_url}" defer></script>','Leaderboard')
 def contribute_bar(p):
     k=p['id']
     lead=f'<p>{tag("searched")}</p>' if p['status']=='searched' else ''
@@ -479,6 +482,19 @@ for stale in (OUT/'icons').glob('*.png'):
 for k in marks:
     shutil.copyfile(ROOT/'public/icons'/(k+'.png'),OUT/'icons'/(k+'.png'))
 put('catalog.json',json.dumps(ps,ensure_ascii=False,separators=(',',':'))+'\n')
+put('_headers','''/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/directory-data.json
+  Cache-Control: public, max-age=86400
+/icons/*
+  Cache-Control: public, max-age=86400
+/languages/*
+  Cache-Control: public, max-age=86400
+/vendor/*
+  Cache-Control: public, max-age=86400
+/og/*
+  Cache-Control: public, max-age=86400
+''')
 put('robots.txt',f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')
 put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+xml(BASE+r)+'</loc></url>' for r in ['/','/all/','/scoreboard/','/contribute/']+stat_routes+[path(p) for p in ps])+'</urlset>')
 print(f'{len(ps)} pages, {len(cats)} categories, {len(wins)} ports and implementations, {len(work)} open tasks')

@@ -1,5 +1,14 @@
-(() => {
-  const data = JSON.parse(document.querySelector('#directory-data').textContent);
+(async () => {
+  const dataUrl = document.currentScript.dataset.directory;
+  // Filters used before the rows arrive are applied once they do.
+  const early = new Map();
+  const remember = e => {
+    if (e.target.matches('input,select')) early.set(e.target, e.target.type === 'checkbox' ? e.target.checked : e.target.value);
+  };
+  const directory = document.querySelector('#directory');
+  for (const type of ['input','change']) directory.addEventListener(type, remember);
+  const data = await (await fetch(dataUrl)).json();
+  for (const type of ['input','change']) directory.removeEventListener(type, remember);
   const search = document.querySelector('#query');
   const category = document.querySelector('#category');
   const includeAI = document.querySelector('#include-ai');
@@ -429,4 +438,10 @@
     render(false);
   }).observe(frame);
   render(false);
+  for (const [control, value] of early) {
+    const key = control.type === 'checkbox' ? 'checked' : 'value';
+    if (control[key] === value) continue;
+    control[key] = value;
+    control.dispatchEvent(new Event(control === search ? 'input' : 'change', {bubbles:true}));
+  }
 })();
