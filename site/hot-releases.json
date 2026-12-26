@@ -57,11 +57,11 @@
     "observed": "2026-12-19"
   },
   "pingdotgg/ts-rust": {
-    "version": "v0.9.0",
-    "released": "2026-12-22",
+    "version": "v0.9.1",
+    "released": "2026-12-25",
     "repo": "pingdotgg/ts-rust",
     "created": "2026-10-07",
-    "stars": 1747,
-    "observed": "2026-12-24"
+    "stars": 1755,
+    "observed": "2026-12-26"
   }
 }
