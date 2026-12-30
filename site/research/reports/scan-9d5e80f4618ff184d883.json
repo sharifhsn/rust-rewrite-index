@@ -1,0 +1,12 @@
+{
+  "project": "pi",
+  "url": "https://github.com/yannelli/pi-rust",
+  "revision": "924bba4993e6a62184c54a4baf764050b9f8afdd",
+  "origin": {
+    "repo": "earendil-works/pi",
+    "method": "direct-link",
+    "revision": "924bba4993e6a62184c54a4baf764050b9f8afdd",
+    "id": 1035029907
+  },
+  "pull": "https://github.com/yannelli/pi-rust/pull/638"
+}

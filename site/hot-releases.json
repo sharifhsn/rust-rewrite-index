@@ -63,5 +63,13 @@
     "created": "2026-10-07",
     "stars": 1755,
     "observed": "2026-12-26"
+  },
+  "yannelli/pi-rust": {
+    "version": "v1.4.7",
+    "released": "2026-12-30",
+    "repo": "yannelli/pi-rust",
+    "created": "2026-10-12",
+    "stars": 125,
+    "observed": "2026-12-30"
   }
 }

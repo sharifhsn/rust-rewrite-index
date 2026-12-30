@@ -1,0 +1,9 @@
+{
+  "project": "pi",
+  "name": "pi-rust",
+  "url": "https://github.com/yannelli/pi-rust",
+  "status": "underway",
+  "note": "A Rust port of the pi coding agent harness with a CLI and extension support. Its embedded QuickJS runtime cannot load native npm addons.",
+  "contributor": "",
+  "submitted": "2026-12-30"
+}
