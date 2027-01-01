@@ -31,11 +31,11 @@
     "repo": "obs-rust/obs-studio"
   },
   "yungsnat/reformed-agent": {
-    "version": "v0.25.11",
-    "released": "2026-12-30",
+    "version": "v1.0.0",
+    "released": "2026-12-31",
     "created": "2026-11-09",
-    "stars": 2301,
-    "observed": "2026-12-31",
+    "stars": 2340,
+    "observed": "2027-01-01",
     "repo": "yungSNAT/reformed-agent"
   },
   "ragtux/scoria": {
